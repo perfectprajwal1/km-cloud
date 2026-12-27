@@ -1,0 +1,47 @@
+STYLE: tea
+ID: RV_20261228_69faa2
+HEADLINE: मधेशका मुख्यमन्त्री यादवलाई ९३ मतको विश्वास, एमालेको पनि साथ
+Y: काका, मधेशका मुख्यमन्त्रीले विश्वासको मत पाए भन्ने सुनें, कति मत आयो?
+U: मधेश प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले आइतबार प्रदेश सभामा विश्वासको मत लिए।
+Y: अनि नतिजा के आयो?
+U: उपस्थित चौरानब्बे सांसदमध्ये त्रियानब्बे जनाले उनको पक्षमा मत दिए। विपक्षमा एक पनि मत परेन।
+Y: सभामुखले नै घोषणा गर्नुभयो?
+U: हो, सभामुख रामहसिस यादवले मुख्यमन्त्री यादवले सिंगो सदनको विश्वास पाएको घोषणा गरे। नेकपा एमालेले पनि विश्वासको मत दियो।
+Y: उनी मुख्यमन्त्री कहिले बनेका थिए?
+U: पुस नौ गते उनी मुख्यमन्त्री नियुक्त भएका थिए। त्यतिबेला उनलाई छयत्तर जना सांसदको हस्ताक्षरसहित समर्थन थियो।
+Y: अब मधेशमा स्थिर सरकार बन्ला? तपाईं के भन्नुहुन्छ?
+CARD 1: मधेश प्रदेश सभा | मुख्यमन्त्री सरोजकुमार यादव | विश्वासको मत
+CARD 3: ९४ सांसद उपस्थित | ९३ पक्षमा | विपक्षमा शून्य
+CARD 5: सभामुख रामहसिस यादव | सिंगो सदनको विश्वास | एमालेको पनि मत
+CARD 7: पुस ९ मा नियुक्त | ७६ सांसदको हस्ताक्षर | अहिले ९३ मत
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "मधेशका मुख्यमन्त्री यादवलाई ९३ मतको विश्वास, एमालेको पनि साथ",
+  "youtube_description": "मधेश प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेश सभाबाट विश्वासको मत पाएका छन्। उपस्थित ९४ सांसदमध्ये ९३ जनाले पक्षमा मत दिए, विपक्षमा एक पनि मत परेन। नेकपा एमालेले पनि विश्वासको मत दियो।",
+  "youtube_tags": [
+    "मधेश प्रदेश",
+    "विश्वासको मत",
+    "सरोजकुमार यादव",
+    "नेपाल राजनीति"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Madhesh",
+    "#NepalPolitics",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "मधेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेश सभाबाट विश्वासको मत पाए। उपस्थित ९४ सांसदमध्ये ९३ जनाले पक्षमा मत दिए, विपक्षमा एक पनि मत परेन। #NepalNews #Madhesh #NepalPolitics #khabarminutenepal",
+  "instagram_caption": "मधेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेश सभाबाट विश्वासको मत पाए। उपस्थित ९४ सांसदमध्ये ९३ जनाले पक्षमा मत दिए, विपक्षमा एक पनि मत परेन। #NepalNews #Madhesh #NepalPolitics #khabarminutenepal",
+  "facebook_post": "मधेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेश सभाबाट विश्वासको मत पाए। उपस्थित ९४ सांसदमध्ये ९३ जनाले पक्षमा मत दिए, विपक्षमा एक पनि मत परेन। #NepalNews #Madhesh #NepalPolitics #khabarminutenepal",
+  "threads_post": "मधेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेश सभाबाट विश्वासको मत पाए। उपस्थित ९४ सांसदमध्ये ९३ जनाले पक्षमा मत दिए। #NepalNews #Madhesh #khabarminutenepal",
+  "linkedin_post": "मधेश प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेश सभाबाट विश्वासको मत पाएका छन्। उपस्थित ९४ सांसदमध्ये ९३ जनाले पक्षमा मत दिए, विपक्षमा एक पनि मत परेन। #NepalNews #Madhesh #NepalPolitics #khabarminutenepal"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Two publishers fetched Dec 27: Onlinekhabar and News of Nepal; both give 94 present, 93 in favour, zero against/neutral, Speaker Ramhasis Yadav's announcement, UML support, appointment on Poush 9 under Article 168(5) with 76 MLAs' signatures. RONB Post and Bizmandu headlines agree on the unanimous result. No claim beyond the vote count. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- FACT-CHECK SOURCES ---
+https://www.onlinekhabar.com/2026/12/2085531/madhesh-chief-minister-yadav-receives-vote-of-confidence-2
+https://newsofnepal.com/2026/12/27/802740/
+https://www.ronbpost.com/2026/12/22500/

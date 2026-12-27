@@ -1,0 +1,46 @@
+STYLE: tea
+ID: RV_20261228_00f9f3
+HEADLINE: कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठारालाई
+Y: काका, कमेडी च्याम्पियनको विजेता को बने?
+U: कमेडी च्याम्पियन सिजन चारको उपाधि बझाङका सन्तोष जेठाराले जिते।
+Y: बझाङको कता हुन् उनी?
+U: उनी बझाङको मष्टा गाउँपालिका सात नम्बर वडाका हुन्। ग्रान्ड फिनालेमा उपाधिका लागि पाँच जना प्रतिस्पर्धी थिए।
+Y: अरू को को थिए फाइनलमा?
+U: बाराका शुभम सिंह, पर्वतका अभिषेक काफ्ले, नुवाकोटका जतन अधिकारी र गोरखाका आशिष न्यौपाने पनि फाइनलमा थिए।
+Y: विजेताले के पाए?
+U: विजेता जेठाराले प्रोटोन ई.मास पाँच कार पुरस्कार पाए। उनले राजनीतिक र सामाजिक विषयलाई सरल रूपमा प्रस्तुत गर्दै दर्शकको मन जितेका थिए।
+Y: तपाईंलाई कुन प्रतिस्पर्धीको प्रस्तुति मन पर्‍यो? कमेन्टमा भन्नुहोस्।
+CARD 1: कमेडी च्याम्पियन सिजन ४ | विजेता: सन्तोष जेठारा | बझाङ
+CARD 3: मष्टा गाउँपालिका–७, बझाङ | ग्रान्ड फिनालेमा ५ प्रतिस्पर्धी | उपाधि जिते
+CARD 7: पुरस्कार | प्रोटोन ई.मास ५ कार | विजेता सन्तोष जेठारा
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठारालाई",
+  "youtube_description": "कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठाराले जितेका छन्। ग्रान्ड फिनालेमा पाँच प्रतिस्पर्धी थिए। विजेताले प्रोटोन ई.मास ५ कार पुरस्कार पाए।",
+  "youtube_tags": [
+    "कमेडी च्याम्पियन",
+    "सन्तोष जेठारा",
+    "बझाङ",
+    "नेपाल मनोरञ्जन"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#ComedyChampion",
+    "#Bajhang",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठाराले जिते। ग्रान्ड फिनालेमा पाँच प्रतिस्पर्धी थिए, विजेताले प्रोटोन ई.मास ५ कार पाए। #NepalNews #ComedyChampion #Bajhang #khabarminutenepal",
+  "instagram_caption": "कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठाराले जिते। ग्रान्ड फिनालेमा पाँच प्रतिस्पर्धी थिए, विजेताले प्रोटोन ई.मास ५ कार पाए। #NepalNews #ComedyChampion #Bajhang #khabarminutenepal",
+  "facebook_post": "कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठाराले जिते। ग्रान्ड फिनालेमा पाँच प्रतिस्पर्धी थिए, विजेताले प्रोटोन ई.मास ५ कार पाए। #NepalNews #ComedyChampion #Bajhang #khabarminutenepal",
+  "threads_post": "कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठाराले जिते। विजेताले प्रोटोन ई.मास ५ कार पाए। #NepalNews #ComedyChampion #khabarminutenepal",
+  "linkedin_post": "कमेडी च्याम्पियन सिजन ४ को उपाधि बझाङका सन्तोष जेठाराले जितेका छन्। ग्रान्ड फिनालेमा पाँच प्रतिस्पर्धी थिए, विजेताले प्रोटोन ई.मास ५ कार पुरस्कार पाए। #NepalNews #ComedyChampion #Bajhang #khabarminutenepal"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Three publishers fetched Dec 27: Ratopati, Deshsanchar and RONB Post. Cross-checked: Santosh Jethara of Mashta-7, Bajhang won Comedy Champion season 4; five finalists (Shubham Singh/Bara, Abhishek Kafle/Parbat, Jatan Adhikari/Nuwakot, Ashish Neupane/Gorkha); winner received a Proton e.Mas 5 car. Dropped RONB's Rs 25 lakh cash + TVS motorcycle line: Deshsanchar gives the motorcycle to the first runner-up, so that detail is conflicting and single-source. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- FACT-CHECK SOURCES ---
+https://www.ratopati.com/story/614555/santosh-jethara-from-bajhang-becomes-the-winner-of-comedy-champion-4
+https://deshsanchar.com/2026/12/27/1269020/
+https://www.ronbpost.com/2026/12/22503/
