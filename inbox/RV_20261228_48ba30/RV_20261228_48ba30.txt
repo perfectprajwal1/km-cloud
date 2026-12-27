@@ -1,0 +1,49 @@
+STYLE: tea
+ID: RV_20261228_48ba30
+HEADLINE: दोलखामा सिम्रिक एयरको हेलिकप्टर दुर्घटना, चार जनाको मृत्यु
+Y: काका, दोलखामा हेलिकप्टर दुर्घटना भयो भन्ने सुनें, के भयो?
+U: आइतबार बिहान सिम्रिक एयरको हेलिकप्टर दोलखाको लामाबगरमा दुर्घटनाग्रस्त भयो।
+Y: कति बजे भयो? कहाँ जाँदै थियो?
+U: बिहान करिब दस बजेर पन्ध्र मिनेटमा दुर्घटना भयो। हेलिकप्टरमा सिप्रिङ हाइड्रोपावरको प्लान्ट म्यानेजर र प्राविधिक टोली जाँदै थिए।
+Y: अनि उनीहरूको अवस्था के भयो?
+U: हेलिकप्टरमा सवार चारै जनाको मृत्यु भयो। पाइलट क्याप्टेन विमल शर्मा पनि सोही दुर्घटनामा परे।
+Y: दुर्घटना कसरी भयो त?
+U: प्रारम्भिक अनुमानअनुसार झोलुङ्गे पुलको तारमा ठोक्किएर हेलिकप्टर दुर्घटनाग्रस्त भएको हो। चारै जनाको शव काठमाडौं ल्याइएको छ।
+Y: यस्ता दुर्घटना रोक्न के गर्नुपर्ला? कमेन्टमा भन्नुहोस्।
+CARD 1: दोलखा, लामाबगर | सिम्रिक एयरको हेलिकप्टर दुर्घटना | चार जनाको मृत्यु
+CARD 3: बिहान १०:१५ | सिप्रिङ हाइड्रोपावर जाँदै | प्लान्ट म्यानेजर र प्राविधिक टोली
+CARD 5: पाइलट क्याप्टेन विमल शर्मा | चारै जनाको मृत्यु | हेलिकप्टरमा आगलागी
+CARD 7: शव काठमाडौं ल्याइयो | प्रारम्भिक अनुमान: तारमा ठोक्कियो | कारण खुल्न बाँकी
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "दोलखामा सिम्रिक एयरको हेलिकप्टर दुर्घटना, चार जनाको मृत्यु",
+  "youtube_description": "दोलखाको लामाबगरमा आइतबार बिहान सिम्रिक एयरको हेलिकप्टर दुर्घटनाग्रस्त हुँदा पाइलटसहित चार जनाको मृत्यु भयो। हेलिकप्टर सिप्रिङ हाइड्रोपावरको टोली लिएर जाँदै थियो। चारै जनाको शव काठमाडौं ल्याइएको छ।",
+  "youtube_tags": [
+    "दोलखा",
+    "हेलिकप्टर दुर्घटना",
+    "सिम्रिक एयर",
+    "नेपाल समाचार"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Dolakha",
+    "#Helicopter",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "दोलखाको लामाबगरमा सिम्रिक एयरको हेलिकप्टर दुर्घटनाग्रस्त हुँदा पाइलटसहित चार जनाको मृत्यु भयो। हेलिकप्टर सिप्रिङ हाइड्रोपावरको टोली लिएर जाँदै थियो। #NepalNews #Dolakha #Helicopter #khabarminutenepal",
+  "instagram_caption": "दोलखाको लामाबगरमा सिम्रिक एयरको हेलिकप्टर दुर्घटनाग्रस्त हुँदा पाइलटसहित चार जनाको मृत्यु भयो। हेलिकप्टर सिप्रिङ हाइड्रोपावरको टोली लिएर जाँदै थियो। #NepalNews #Dolakha #Helicopter #khabarminutenepal",
+  "facebook_post": "दोलखाको लामाबगरमा सिम्रिक एयरको हेलिकप्टर दुर्घटनाग्रस्त हुँदा पाइलटसहित चार जनाको मृत्यु भयो। हेलिकप्टर सिप्रिङ हाइड्रोपावरको टोली लिएर जाँदै थियो। #NepalNews #Dolakha #Helicopter #khabarminutenepal",
+  "threads_post": "दोलखाको लामाबगरमा सिम्रिक एयरको हेलिकप्टर दुर्घटनाग्रस्त हुँदा पाइलटसहित चार जनाको मृत्यु भयो। #NepalNews #Dolakha #khabarminutenepal",
+  "linkedin_post": "दोलखाको लामाबगरमा सिम्रिक एयरको हेलिकप्टर दुर्घटनाग्रस्त हुँदा पाइलटसहित चार जनाको मृत्यु भयो। हेलिकप्टर सिप्रिङ हाइड्रोपावरको टोली लिएर जाँदै थियो। #NepalNews #Dolakha #Helicopter #khabarminutenepal"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Four publishers fetched Dec 27: RONB Post, Bizmandu, News of Nepal and Deshsanchar (plus Onlinekhabar's crash list). Cross-checked: Simrik Air helicopter, Bigu-1 Lamabagar (Chhyot-Chhyot) to Sipring Hydropower in Gaurishankar-9, crash ~10:15, police informed 10:20, four aboard, all four dead including captain Bimal Sharma, helicopter burnt, bodies taken to Kathmandu. Cause kept as preliminary suspicion (wire-bridge cable) because Bizmandu calls it an estimate and no inquiry report exists; the inquiry-commission line was dropped as single-source. The three non-pilot victims are not named. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- FACT-CHECK SOURCES ---
+https://www.ronbpost.com/2026/12/22491/
+https://www.ronbpost.com/2026/12/22488/
+https://bizmandu.com/content/20261227121122.html
+https://newsofnepal.com/2026/12/27/802743/
+https://deshsanchar.com/2026/12/27/1268943/
