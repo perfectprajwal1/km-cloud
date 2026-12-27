@@ -1,9 +1,9 @@
 {
-  "attempt_id": "eacb6db4-1627-42a1-b13d-6f236684717e",
+  "attempt_id": "dd74574d-4dca-49ed-878e-e70ca03bf362",
   "channel_id": "6acd0462778b240e2fe87ac5",
   "media_url": "https://perfectprajwal1.github.io/km-media/RV_20261228_00f9f3.mp4",
   "platform": "youtube",
   "reason": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
-  "state": "rejected",
+  "state": "pending",
   "story_id": "RV_20261228_00f9f3"
 }
