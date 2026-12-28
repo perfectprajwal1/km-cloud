@@ -1,0 +1,11 @@
+tutorial ep04 platform pack
+
+--- PLATFORM PACK (JSON) ---
+{
+ "title": "SUM: छुटेको लाइन जोड्ने (Excel बेसिक्स ०४)",
+ "tiktok_caption": "जोड्दा हजार रुपैयाँ हरायो? SUM ले छानिएको लाइन मात्र जोड्छ। =SUM(B2:B5) लेख्नुहोस्, दीपेश पनि जोडिन्छ। Excel बेसिक्स, खबर मिनेट।\n#Excel #ExcelNepali #KhabarMinute #SUM",
+ "instagram_caption": "जोड्दा हजार रुपैयाँ हरायो? SUM ले छानिएको लाइन मात्र जोड्छ। =SUM(B2:B5) लेख्नुहोस्, दीपेश पनि जोडिन्छ। Excel बेसिक्स, खबर मिनेट।\n#Excel #ExcelNepali #KhabarMinute #SUM",
+ "facebook_post": "जोड्दा हजार रुपैयाँ हरायो? SUM ले छानिएको लाइन मात्र जोड्छ। =SUM(B2:B5) लेख्नुहोस्, दीपेश पनि जोडिन्छ। Excel बेसिक्स, खबर मिनेट।\n#Excel #ExcelNepali #KhabarMinute #SUM",
+ "youtube_title": "SUM: छुटेको लाइन जोड्ने (Excel बेसिक्स ०४)",
+ "hashtags": []
+}
