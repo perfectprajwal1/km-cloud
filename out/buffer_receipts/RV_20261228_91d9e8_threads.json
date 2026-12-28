@@ -6,7 +6,7 @@
   "platform": "threads",
   "previous_state": "unknown",
   "reason": "container 17904433578529659 reported status ERROR and the publish call never ran (run 52228019093 was cancelled at 2026-12-28T10:49:02Z mid-container); the public profile had no such post when checked at 2026-12-28T17:18Z, so nothing was published. Reset to failed for one clean retry.",
-  "stage": "processing",
+  "stage": "before_publish",
   "state": "pending",
   "state_note": "not a Buffer refusal: Threads container 17904433578529659 reported ERROR and never published",
   "story_id": "RV_20261228_91d9e8",
