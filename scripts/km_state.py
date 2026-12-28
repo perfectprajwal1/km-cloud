@@ -11,6 +11,12 @@ class StateError(Exception):
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BRANCH = 'main'
 
+# Reels that must never enter the publish path. A news reel is only worth posting
+# on its own day; one that missed its day is dropped rather than posted stale.
+# 2026-12-28: RV_20261228_a2fb87 (parliamentary committee meetings of 28 Dec) was
+# built and saved to Drive but never published; owner's call was to drop it.
+PUBLISH_BLOCKED = {'RV_20261228_a2fb87'}
+
 def git(*args, input=None, env=None, check=True):
     p = subprocess.run(['git', *args], cwd=ROOT, input=input, capture_output=True,
                        env={**os.environ, **(env or {})}, timeout=180)
@@ -221,6 +227,7 @@ def publish_candidates():
     for p in names:
         obj = decode(read_at(head,p), {})
         sid = obj.get('story_id','')
+        if sid in PUBLISH_BLOCKED: continue
         if obj.get('publisher_version') not in ('5.7','5.8') or not re.fullmatch(r'[A-Za-z0-9_-]+',sid): continue
         enabled = ('tiktok','youtube','linkedin') + (('facebook','instagram','threads') if os.environ.get('META_ENABLE','false').lower() == 'true' else ())
         if any(decode(read_at(head,'out/buffer_receipts/'+sid+'_'+n+'.json'),{}).get('state') not in ('accepted','pending','unknown','skipped') for n in enabled):
