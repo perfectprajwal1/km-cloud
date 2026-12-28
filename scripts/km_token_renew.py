@@ -14,6 +14,15 @@ WRITER = os.environ.get('META_SECRETS_PAT', '').strip()
 GITHUB_API = 'https://api.github.com/repos/' + REPO
 ALLOWED = {'IG_TOKEN','THREADS_TOKEN','FB_PAGE_TOKEN'}
 
+# Mirror: the tutorial repo needs live IG and FB tokens but has no renewal job of its own.
+# Best effort only. If the writer PAT has not been widened to this repo yet, the renewal
+# still succeeds here and the mirror says so instead of failing the run.
+MIRROR_REPO = os.environ.get('MIRROR_REPO', 'perfectprajwal1/khabar-tutorial').strip()
+MIRROR_SECRETS = tuple(s.strip() for s in os.environ.get('MIRROR_SECRETS', 'IG_TOKEN,FB_PAGE_TOKEN').split(',') if s.strip())
+MIRROR_NAMES = {'IG_TOKEN', 'FB_PAGE_TOKEN'}
+MIRROR_API = 'https://api.github.com/repos/' + MIRROR_REPO
+_MIRROR_KEY = {}
+
 class SafeError(Exception):
     pass
 
@@ -73,6 +82,51 @@ def save_secret(name, value, key):
             time.sleep(5)
 
 
+def mirror_public_key():
+    if not MIRROR_REPO or MIRROR_REPO == REPO:
+        raise SafeError('mirror repository not configured')
+    if not WRITER:
+        raise SafeError('META_SECRETS_PAT missing')
+    data = http(MIRROR_API + '/actions/secrets/public-key', 'GET', WRITER, headers={
+        'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'})
+    if not data.get('key_id') or not data.get('key'):
+        raise SafeError('mirror public key not returned')
+    return data
+
+
+def mirror_key():
+    """Public key of the mirror repo, or None when the PAT cannot see it yet."""
+    if 'key' not in _MIRROR_KEY:
+        try:
+            _MIRROR_KEY['key'] = mirror_public_key()
+        except Exception as e:
+            detail = str(e) if isinstance(e, SafeError) else type(e).__name__
+            print('Mirror public key unavailable (' + detail + '); ' + MIRROR_REPO + ' skipped this run')
+            _MIRROR_KEY['key'] = None
+    return _MIRROR_KEY['key']
+
+
+def mirror_secret(name, value):
+    """Copy one secret into the mirror repo. Never raises: an unwidened PAT must not
+    fail the renewal, it must say so and let the next run try again."""
+    if name not in MIRROR_NAMES or name not in MIRROR_SECRETS:
+        return 'not a mirror target'
+    if not value:
+        return 'no value to mirror'
+    key = mirror_key()
+    if not key:
+        return MIRROR_REPO + ' skipped (PAT not widened to it yet)'
+    try:
+        encrypted = SealedBox(PublicKey(key['key'].encode(), encoder=Base64Encoder)).encrypt(value.encode())
+        body = {'encrypted_value':base64.b64encode(encrypted).decode(), 'key_id':key['key_id']}
+        http(MIRROR_API + '/actions/secrets/' + name, 'PUT', WRITER, body=body, headers={
+            'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'})
+        return 'mirrored ' + name + ' to ' + MIRROR_REPO
+    except Exception as e:
+        detail = str(e) if isinstance(e, SafeError) else type(e).__name__
+        return 'mirror of ' + name + ' skipped (' + detail + '); ' + MIRROR_REPO + ' needs the PAT widened'
+
+
 def identity(network, token):
     if network == 'instagram':
         r = http('https://graph.instagram.com/v25.0/me', token=token, params={'fields':'user_id,username'})
@@ -108,7 +162,10 @@ def renew(network, key):
         raise SafeError('refresh did not return a token and expiry')
     identity(network, new)
     save_secret(name, new, key)
-    return 'refreshed and repository secret saved; expires_in=' + str(expires) + 's'
+    extra = ''
+    if name in MIRROR_NAMES:
+        extra = '; ' + mirror_secret(name, new)
+    return 'refreshed and repository secret saved; expires_in=' + str(expires) + 's' + extra
 
 
 def bootstrap_facebook(key):
@@ -181,6 +238,9 @@ def main():
             detail = str(e) if isinstance(e,SafeError) else type(e).__name__
             lines.append('FAIL: facebook bootstrap (' + detail + ')')
             failed = True
+    fb = os.environ.get('FB_PAGE_TOKEN','').strip()
+    if fb and not PREFLIGHT:
+        lines.append('MIRROR: ' + mirror_secret('FB_PAGE_TOKEN', fb))
     for line in lines:
         print(line)
     # WhatsApp business text requires an open conversation window; failures remain visible in Actions.
