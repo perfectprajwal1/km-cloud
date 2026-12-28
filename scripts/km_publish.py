@@ -10,7 +10,7 @@ Result: lines in /tmp/km_publish_result.txt: accepted/failed/skipped/dry_run <id
 An accepted post is not proof of final delivery. Pending submissions are never automatically retried.
 Always exits 0: a publishing problem must never fail the render or lose the Drive copy.
 """
-import base64, glob, json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata
+import base64, datetime, glob, json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata
 import urllib.error, urllib.request
 import uuid
 import km_state
@@ -313,6 +313,71 @@ def channels(key):
     return found
 
 
+YOUTUBE_GAP_HOURS = 24
+YOUTUBE_LIVE_STATES = ("sent", "sending", "scheduled", "buffer", "pending")
+
+
+def _when(text):
+    if not text:
+        return None
+    try:
+        at = datetime.datetime.fromisoformat(str(text).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return at if at.tzinfo else at.replace(tzinfo=datetime.timezone.utc)
+
+
+# Temporary hold: the tutorial's ep03 upload takes the YouTube slot at 23:05 NPT on
+# 28 Dec 2026. News reels skip YouTube until this passes, then the normal
+# one-a-day rule resumes. Self-expiring, so a forgotten constant cannot block later.
+YOUTUBE_HOLD_UNTIL = _when("2026-12-28T17:25:00Z")  # 23:10 NPT
+YOUTUBE_HOLD_REASON = "held for the tutorial ep03 YouTube upload until 23:10 NPT"
+
+
+def youtube_hold_active():
+    if YOUTUBE_HOLD_UNTIL is None:
+        return False, ""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    if now < YOUTUBE_HOLD_UNTIL:
+        return True, YOUTUBE_HOLD_REASON
+    return False, ""
+
+
+def youtube_slot_taken(key, channel_id):
+    """(taken, why) for this YouTube channel inside Buffer's one-post-per-24-hours window.
+
+    Buffer accepts a createPost and only later refuses it for the daily limit, so a
+    second reel inside the window records an error. The day's lead reel (first built)
+    takes the slot; later reels skip YouTube instead of attempting it.
+    """
+    now = datetime.datetime.now(datetime.timezone.utc)
+    floor = now - datetime.timedelta(hours=YOUTUBE_GAP_HOURS)
+    try:
+        orgs = gql("query { account { organizations { id } } }", key)["account"]["organizations"]
+    except Exception as e:
+        # Never let the slot check block the other platforms or the post itself.
+        print("youtube slot check unavailable (%s); attempting as before" % type(e).__name__)
+        return False, ""
+    for o in orgs:
+        q = ('query { posts(input: {organizationId: "%s", filter: {channelIds: ["%s"]}}) '
+             '{ edges { node { id status sentAt dueAt } } } }') % (o["id"], channel_id)
+        try:
+            edges = gql(q, key)["posts"]["edges"]
+        except Exception as e:
+            print("youtube slot check unavailable (%s); attempting as before" % type(e).__name__)
+            return False, ""
+        for edge in edges:
+            node = edge.get("node") or {}
+            status = str(node.get("status", "")).lower()
+            if status not in YOUTUBE_LIVE_STATES:
+                continue
+            at = _when(node.get("sentAt")) if status in ("sent", "sending") else _when(node.get("dueAt"))
+            if at and floor <= at <= now + datetime.timedelta(hours=YOUTUBE_GAP_HOURS):
+                return True, ("already has a post at %s UTC (id %s, %s); one YouTube post per %d hours"
+                              % (at.strftime("%Y-%m-%dT%H:%M:%SZ"), node.get("id", "?"), status, YOUTUBE_GAP_HOURS))
+    return False, ""
+
+
 def platform_caption(pack, network):
     if network == "tiktok":
         return build_caption(pack)
@@ -439,6 +504,8 @@ def main():
             rec = load_receipt(sid, network)
             if rec.get("state") == "accepted":
                 result("skipped", sid, network + " already accepted")
+            elif rec.get("state") == "skipped":
+                result("skipped", sid, network + " skipped earlier by design: " + str(rec.get("reason", ""))[:160])
             elif rec.get("state") in ("pending", "unknown"):
                 result("unknown", sid, network + " uncertain previous submission; inspect Buffer, do not blindly retry")
             elif not discovered[network]:
@@ -446,7 +513,15 @@ def main():
             elif len(discovered[network]) != 1:
                 result("failed", sid, network + " expected 1 channel, found " + str(len(discovered[network])))
             else:
-                pending.append(network)
+                held, hold_why = youtube_hold_active() if network == "youtube" else (False, "")
+                taken, why = (False, "") if held else (youtube_slot_taken(key, discovered[network][0]["id"]) if network == "youtube" else (False, ""))
+                why = hold_why or why
+                if taken or held:
+                    save_receipt(sid, "youtube", state="skipped",
+                                 channel_id=discovered[network][0]["id"], reason=why)
+                    result("skipped", sid, "youtube " + why)
+                else:
+                    pending.append(network)
         if not pending:
             return
         try:

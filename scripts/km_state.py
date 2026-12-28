@@ -91,7 +91,7 @@ def receipt(sid, network):
     raw = current(path)
     if raw is not None:
         obj = decode(raw)
-        if obj.get('state') not in ('pending','unknown','accepted','rejected'):
+        if obj.get('state') not in ('pending','unknown','accepted','rejected','skipped'):
             raise StateError('unrecognized receipt state; manual inspection required')
         return obj
     if network == 'tiktok':
@@ -223,7 +223,7 @@ def publish_candidates():
         sid = obj.get('story_id','')
         if obj.get('publisher_version') not in ('5.7','5.8') or not re.fullmatch(r'[A-Za-z0-9_-]+',sid): continue
         enabled = ('tiktok','youtube','linkedin') + (('facebook','instagram','threads') if os.environ.get('META_ENABLE','false').lower() == 'true' else ())
-        if any(decode(read_at(head,'out/buffer_receipts/'+sid+'_'+n+'.json'),{}).get('state') not in ('accepted','pending','unknown') for n in enabled):
+        if any(decode(read_at(head,'out/buffer_receipts/'+sid+'_'+n+'.json'),{}).get('state') not in ('accepted','pending','unknown','skipped') for n in enabled):
             ids.append(sid)
     return sorted(ids)[:5]
 
@@ -255,7 +255,7 @@ def published_candidates():
                 continue
         notice = decode(read_at(head,'out/notifications/'+sid+'_published.json'),{})
         if notice and notice.get('state') != 'failed': continue
-        if all(decode(read_at(head,'out/buffer_receipts/'+sid+'_'+network+'.json'),{}).get('state') == 'accepted' for network in enabled):
+        if all(decode(read_at(head,'out/buffer_receipts/'+sid+'_'+network+'.json'),{}).get('state') in ('accepted','skipped') for network in enabled):
             ids.append(sid)
     return sorted(ids)
 

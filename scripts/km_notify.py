@@ -42,7 +42,7 @@ def summaries():
         groups = {}
         for n,k in rows.get(sid,{}).items(): groups.setdefault(k,[]).append(n)
         for k,label in [('accepted','Submission accepted (final delivery not checked)'),
-                        ('skipped','Previously accepted; not sent again'),
+                        ('skipped','Skipped by design, not a failure (already accepted, or YouTube one-a-day)'),
                         ('failed','Not submitted; safety/connection check needed'),('unknown','Submission outcome uncertain; inspect before retry'),('dry_run','Read-only check')]:
             if groups.get(k): lines.append(label+': '+', '.join(groups[k])+'.')
         if not rows.get(sid): lines.append('Posting deferred or reel incomplete. Check the saved run/state logs first.')
