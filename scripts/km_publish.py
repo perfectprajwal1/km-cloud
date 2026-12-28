@@ -327,11 +327,12 @@ def _when(text):
     return at if at.tzinfo else at.replace(tzinfo=datetime.timezone.utc)
 
 
-# Temporary hold: the tutorial's ep03 upload takes the YouTube slot at 23:05 NPT on
-# 28 Dec 2026. News reels skip YouTube until this passes, then the normal
-# one-a-day rule resumes. Self-expiring, so a forgotten constant cannot block later.
-YOUTUBE_HOLD_UNTIL = _when("2026-12-28T17:25:00Z")  # 23:10 NPT
-YOUTUBE_HOLD_REASON = "held for the tutorial ep03 YouTube upload until 23:10 NPT"
+# Temporary hold: the tutorial's ep04 upload takes the YouTube slot at 23:11 NPT on
+# 29 Dec 2026 (ep03 used the slot on 28 Dec). News reels skip YouTube until this
+# passes, then the normal one-a-day rule resumes. Self-expiring, so a forgotten
+# constant cannot block later.
+YOUTUBE_HOLD_UNTIL = _when("2026-12-29T17:30:00Z")  # 23:15 NPT on 29 Dec
+YOUTUBE_HOLD_REASON = "held for the tutorial ep04 YouTube upload until 23:15 NPT on 29 Dec"
 
 
 def youtube_hold_active():
