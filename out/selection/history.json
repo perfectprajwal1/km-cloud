@@ -1,127 +1,6 @@
 {
   "reels": [
     {
-      "content_hash": "43bf11db925f760c1ba202a0cf097df8a5591dffc3aca974f53e9ec8bdcca65e",
-      "eligible": [
-        "main:bignum",
-        "main:engage",
-        "main:hook",
-        "main:points_plain",
-        "main:scale",
-        "strip:evidence",
-        "strip:phrase",
-        "strip:place",
-        "strip:stat"
-      ],
-      "id": "RV_20261016_ea43c8",
-      "missed": {
-        "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
-        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
-      },
-      "plan_hash": "6d0219a1afb1bba3e94a21c7e4fba4105bd2b1011c7688912751299682fe383e",
-      "rendered_at": 1792171203.7701056,
-      "selected": [
-        "main:hook",
-        "strip:place",
-        "main:points_plain",
-        "strip:place",
-        "main:scale",
-        "strip:stat",
-        "main:points_plain",
-        "strip:evidence",
-        "main:points_plain",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:place",
-        "main:engage"
-      ]
-    },
-    {
-      "content_hash": "4d3c2676458c3484d9c3f7d49d2423b2244ee1010c27ba5d7606a5daf105ada3",
-      "eligible": [
-        "main:bignum",
-        "main:date",
-        "main:engage",
-        "main:hook",
-        "main:points_plain",
-        "main:scale",
-        "strip:calendar",
-        "strip:evidence",
-        "strip:phrase",
-        "strip:schedule",
-        "strip:stat",
-        "strip:units"
-      ],
-      "id": "RV_20261017_qcxti8",
-      "missed": {
-        "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
-        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
-        "main:scale": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:schedule": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:stat": "fit/repetition/rarity: another legal pair scored higher"
-      },
-      "plan_hash": "cd99683a01d1a73b72bf3248f98c92fb7441672557cab30280985a25982979d2",
-      "rendered_at": 1792224549.7988086,
-      "selected": [
-        "main:hook",
-        "strip:stat",
-        "main:date",
-        "strip:calendar",
-        "main:scale",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:evidence",
-        "main:scale",
-        "strip:units",
-        "main:points_plain",
-        "strip:phrase",
-        "main:engage"
-      ]
-    },
-    {
-      "content_hash": "bbe4adadb197bf5a9e005a38f36c71717bef0b321e5f7cd1229c9dc5cee6ea61",
-      "eligible": [
-        "main:bignum",
-        "main:engage",
-        "main:hook",
-        "main:points_plain",
-        "main:scale",
-        "strip:evidence",
-        "strip:phrase",
-        "strip:stat",
-        "strip:waffle"
-      ],
-      "id": "RV_20261017_y0fizy",
-      "missed": {
-        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
-        "main:scale": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:stat": "fit/repetition/rarity: another legal pair scored higher"
-      },
-      "plan_hash": "9c9bb791f70d0a8e0d8652dd23f1019352cea8e8db34e83995b8a03eb57a6fed",
-      "rendered_at": 1792260454.7271152,
-      "selected": [
-        "main:hook",
-        "strip:stat",
-        "main:points_plain",
-        "strip:evidence",
-        "main:scale",
-        "strip:phrase",
-        "main:bignum",
-        "strip:waffle",
-        "main:scale",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:evidence",
-        "main:engage"
-      ]
-    },
-    {
       "content_hash": "4c4684e22a328eeffa19d79f8872f952ee9a83fbb2e1a615ce5e5c470bb8ba0f",
       "eligible": [
         "main:engage",
@@ -722,6 +601,115 @@
         "strip:phrase",
         "main:engage"
       ]
+    },
+    {
+      "content_hash": "66cb9cd6677ff7ac936fdc94c1460140dc0c67f43cbe95f0769bc8ea19f02472",
+      "eligible": [
+        "main:bignum",
+        "main:engage",
+        "main:hook",
+        "main:points_plain",
+        "strip:evidence",
+        "strip:phrase",
+        "strip:place",
+        "strip:units"
+      ],
+      "id": "RV_20261228_91d9e8",
+      "missed": {
+        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+      },
+      "plan_hash": "3440e9268b928f36026689ad51ca3cf2d73bdec2403bcfc1ca37924c53d764dd",
+      "rendered_at": 1798441485.67004,
+      "selected": [
+        "main:hook",
+        "strip:phrase",
+        "main:points_plain",
+        "strip:place",
+        "main:bignum",
+        "strip:units",
+        "main:bignum",
+        "strip:phrase",
+        "main:bignum",
+        "strip:evidence",
+        "main:bignum",
+        "strip:phrase",
+        "main:points_plain",
+        "strip:evidence",
+        "main:engage"
+      ]
+    },
+    {
+      "content_hash": "bee5ca75ce0c8d857288f858621a741cc71fc7ec7db705ad3fd7575ebdc03d6a",
+      "eligible": [
+        "main:bignum",
+        "main:engage",
+        "main:hook",
+        "main:points_plain",
+        "strip:evidence",
+        "strip:incident",
+        "strip:phrase",
+        "strip:place"
+      ],
+      "id": "RV_20261228_0dd0d0",
+      "missed": {
+        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:place": "fit/repetition/rarity: another legal pair scored higher"
+      },
+      "plan_hash": "378d4e8b1b242d844632c7a7d933751131fd676ef7eabb0c2cfd2973490a1cff",
+      "rendered_at": 1798448654.1981559,
+      "selected": [
+        "main:hook",
+        "strip:phrase",
+        "main:points_plain",
+        "strip:incident",
+        "main:points_plain",
+        "strip:place",
+        "main:points_plain",
+        "strip:place",
+        "main:points_plain",
+        "strip:place",
+        "main:bignum",
+        "strip:phrase",
+        "main:engage"
+      ]
+    },
+    {
+      "content_hash": "6e68af75b0bb623aaed7e04bfd3e20c7898218d38f5e1b1da339d4673c4adb52",
+      "eligible": [
+        "main:bignum",
+        "main:engage",
+        "main:hook",
+        "main:points_plain",
+        "main:scale",
+        "strip:evidence",
+        "strip:phrase",
+        "strip:stat",
+        "strip:units"
+      ],
+      "id": "RV_20261228_a2fb87",
+      "missed": {
+        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+      },
+      "plan_hash": "66d24f71942dee487f83e52b3441bc87da8864c4653e2cdffdf3ffb785705581",
+      "rendered_at": 1798454261.7069829,
+      "selected": [
+        "main:hook",
+        "strip:stat",
+        "main:bignum",
+        "strip:units",
+        "main:points_plain",
+        "strip:evidence",
+        "main:scale",
+        "strip:units",
+        "main:points_plain",
+        "strip:phrase",
+        "main:engage"
+      ]
     }
   ],
   "seen": {
@@ -755,29 +743,32 @@
     "RV_20261023_acuxu0:485921c60d7d3a40e1a63cd9fbe4a119b5a4f522d12eabe1541b74612c5d251f": "8cd52c8c4f8c32e9e7fa00ab1a6a98976e569afbff88cde6ea4cca84f3509057",
     "RV_20261023_l8xe0y:63b681399a3fbe4a026e04d8bcc10d305586386342c0232b2d4ede25039f4689": "31233295d7b081b031c622eecd7288491569da4d7eeb77bfc867c75d736ec1c0",
     "RV_20261024_ue6c2i:985bddadd9e1415ad2940ef5c6796d391dc8bb7c3f352844bb7eae4958858bdf": "be879b6d945a209e5d94b2f5c1718e3b13abcf11a0bb5d8b5226ea87362a2aa0",
-    "RV_20261027_1ynpfs:955cb8e86a58b5cc59cdd6f1f660528f2694af7aae569439122e1660918bafcf": "dd1284e2c8f09a9822a48c5477e8185c7462f337772bcd4885a5b03fd90c960c"
+    "RV_20261027_1ynpfs:955cb8e86a58b5cc59cdd6f1f660528f2694af7aae569439122e1660918bafcf": "dd1284e2c8f09a9822a48c5477e8185c7462f337772bcd4885a5b03fd90c960c",
+    "RV_20261228_0dd0d0:bee5ca75ce0c8d857288f858621a741cc71fc7ec7db705ad3fd7575ebdc03d6a": "378d4e8b1b242d844632c7a7d933751131fd676ef7eabb0c2cfd2973490a1cff",
+    "RV_20261228_91d9e8:66cb9cd6677ff7ac936fdc94c1460140dc0c67f43cbe95f0769bc8ea19f02472": "3440e9268b928f36026689ad51ca3cf2d73bdec2403bcfc1ca37924c53d764dd",
+    "RV_20261228_a2fb87:6e68af75b0bb623aaed7e04bfd3e20c7898218d38f5e1b1da339d4673c4adb52": "66d24f71942dee487f83e52b3441bc87da8864c4653e2cdffdf3ffb785705581"
   },
   "used_total": {
-    "main:bignum": 14,
+    "main:bignum": 20,
     "main:date": 4,
-    "main:engage": 31,
-    "main:hook": 31,
+    "main:engage": 34,
+    "main:hook": 34,
     "main:place": 4,
-    "main:points_plain": 113,
-    "main:scale": 17,
+    "main:points_plain": 121,
+    "main:scale": 18,
     "main:versus": 1,
     "strip:calendar": 1,
     "strip:compare": 1,
-    "strip:evidence": 62,
-    "strip:incident": 2,
+    "strip:evidence": 65,
+    "strip:incident": 3,
     "strip:money": 1,
-    "strip:phrase": 46,
-    "strip:place": 22,
+    "strip:phrase": 52,
+    "strip:place": 26,
     "strip:quote": 3,
     "strip:schedule": 5,
-    "strip:stat": 22,
+    "strip:stat": 23,
     "strip:track": 2,
-    "strip:units": 8,
+    "strip:units": 11,
     "strip:voiceprint": 2,
     "strip:waffle": 4,
     "strip:who": 3
