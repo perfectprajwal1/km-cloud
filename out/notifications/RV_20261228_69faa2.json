@@ -1,7 +1,6 @@
 {
-  "attempt_id": "d21e29a0-97d0-45ce-a425-bcc7037d4291",
-  "body": "Reel RV_20261228_69faa2 - मधेशका मुख्यमन्त्री यादवलाई ९३ मतको विश्वास, एमालेको पनि साथ\nPreviously accepted; not sent again: tiktok, youtube, facebook, instagram, threads.\nDetails: GitHub Actions summary and km-state artifact.",
-  "message_id": "",
-  "state": "failed",
+  "attempt_id": "5bcdbaec-2f4a-4a63-b789-9a37b93020a5",
+  "body": "Reel RV_20261228_69faa2 - मधेशका मुख्यमन्त्री यादवलाई ९३ मतको विश्वास, एमालेको पनि साथ\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): tiktok, youtube, facebook, instagram, threads.\nDetails: GitHub Actions summary and km-state artifact.",
+  "state": "claimed",
   "story_id": "RV_20261228_69faa2"
 }
