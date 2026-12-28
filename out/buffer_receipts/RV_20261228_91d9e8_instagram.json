@@ -1,13 +1,13 @@
 {
-  "attempt_id": "8981c5f2-3124-4931-862e-31e9490c2baa",
+  "attempt_id": "e07da011-f735-462e-9b23-3b330870616b",
   "channel_id": "17841423978484959",
   "container_id": "18141151669799283",
   "media_url": "https://perfectprajwal1.github.io/km-media/RV_20261228_91d9e8.mp4",
   "platform": "instagram",
-  "stage": "processing",
-  "state": "rejected",
-  "story_id": "RV_20261228_91d9e8",
-  "state_note": "not a Meta refusal: the run was cancelled before publish; no post on the profile at 2026-12-28T17:28Z",
   "reason": "container 18141151669799283 was left at stage processing when run 52228019093 was cancelled at 2026-12-28T10:49:02Z and the publish call never ran; the public Instagram profile showed no Jumla reel at 2026-12-28T17:28Z, so nothing was published. Reset for one clean retry.",
+  "stage": "before_create",
+  "state": "pending",
+  "state_note": "not a Meta refusal: the run was cancelled before publish; no post on the profile at 2026-12-28T17:28Z",
+  "story_id": "RV_20261228_91d9e8",
   "verified_absent_at": "2026-12-28T17:28:00Z"
 }
