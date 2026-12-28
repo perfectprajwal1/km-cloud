@@ -1,0 +1,11 @@
+tutorial ep03 platform pack
+
+--- PLATFORM PACK (JSON) ---
+{
+ "title": "IF: अंक हेरेर पास/फेल (Excel बेसिक्स ०३)",
+ "tiktok_caption": "अंक हेरेर पास कि फेल? IF ले आफैं लेख्छ।\n=IF(B2>=40,\"पास\",\"फेल\"), >= लेख्नुहोस्, > ले बराबर अंक छुट्छ।\nExcel बेसिक्स, खबर मिनेट।\n#Excel #ExcelNepali #KhabarMinute #IF",
+ "instagram_caption": "अंक हेरेर पास कि फेल? IF ले आफैं लेख्छ।\n=IF(B2>=40,\"पास\",\"फेल\"), >= लेख्नुहोस्, > ले बराबर अंक छुट्छ।\nExcel बेसिक्स, खबर मिनेट।\n#Excel #ExcelNepali #KhabarMinute #IF",
+ "facebook_post": "अंक हेरेर पास कि फेल? IF ले आफैं लेख्छ।\n=IF(B2>=40,\"पास\",\"फेल\"), >= लेख्नुहोस्, > ले बराबर अंक छुट्छ।\nExcel बेसिक्स, खबर मिनेट।\n#Excel #ExcelNepali #KhabarMinute #IF",
+ "youtube_title": "IF: अंक हेरेर पास/फेल (Excel बेसिक्स ०३)",
+ "hashtags": []
+}
