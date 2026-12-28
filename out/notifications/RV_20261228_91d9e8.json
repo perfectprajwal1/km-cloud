@@ -1,7 +1,6 @@
 {
-  "attempt_id": "c975f62c-b68d-4bb5-8f1a-13e1a6878875",
-  "body": "Reel RV_20261228_91d9e8 - जुम्लाको एउटै वडामा ६० लाख रुपैयाँको सिमी उत्पादन\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): tiktok, youtube, facebook.\nSubmission outcome uncertain; inspect before retry: instagram, threads.\nDetails: GitHub Actions summary and km-state artifact.",
-  "message_id": "",
-  "state": "failed",
+  "attempt_id": "0dd449c1-127e-44de-9c10-a62be441c236",
+  "body": "Reel RV_20261228_91d9e8 - जुम्लाको एउटै वडामा ६० लाख रुपैयाँको सिमी उत्पादन\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): tiktok, youtube, facebook, instagram, threads.\nDetails: GitHub Actions summary and km-state artifact.",
+  "state": "claimed",
   "story_id": "RV_20261228_91d9e8"
 }
