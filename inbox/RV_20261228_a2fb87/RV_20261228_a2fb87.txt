@@ -1,0 +1,304 @@
+REVIEW ID: RV_20261228_a2fb87
+TOPIC: आज संसद्का तीन समितिका बैठक, के छन् एजेन्डामा
+MODEL: assistant_draft
+STORY ID: ST_719652f3e3
+DATE: 2026-12-28T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2085733/three-parliamentary-committees-are-meeting-today-6
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+आज संसद्का तीन वटा समितिका बैठक बस्दै छन्। बिहान नौ बजे बस्ने अर्थ समितिमा लगानी बोर्डको कामकारबाही र नेपालमा लगानी परिचालनको अवस्थाबारे छलफल हुनेछ। कानुन, न्याय तथा मानव अधिकार समितिमा मेलमिलापसम्बन्धी दोस्रो संशोधन विधेयकमाथि दफवार छलफल हुनेछ। साढे एघार बजे बस्ने सार्वजनिक नीति तथा प्रत्यायोजित विधायन समितिमा गैरआवासीय नेपालीसम्बन्धी ऐनको कार्यान्वयनका समस्याबारे छलफल हुनेछ। यी बैठक संसद् सचिवालयको तालिकाअनुसार बस्ने भएका हुन्।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "आज तीन समितिका बैठक",
+      "on_screen_data": [
+        {
+          "label": "समितिका बैठक आज",
+          "value": "३"
+        }
+      ]
+    },
+    "caption_text": "आज तीन समितिका बैठक",
+    "big_hook_text": "आज तीन समितिका बैठक",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "अर्थ समितिमा लगानी बोर्ड",
+      "on_screen_data": [
+        {
+          "label": "बजे बिहान, अर्थ समिति",
+          "value": "९"
+        }
+      ]
+    },
+    "caption_text": "अर्थ समितिमा लगानी बोर्ड",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "मेलमिलाप विधेयकमाथि दफवार छलफल"
+    },
+    "caption_text": "मेलमिलाप विधेयकमाथि दफवार छलफल",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "गैरआवासीय नेपाली ऐनको कार्यान्वयन",
+      "on_screen_data": [
+        {
+          "label": "बजे, राष्ट्रिय सभा समिति",
+          "value": "११:३०"
+        }
+      ]
+    },
+    "caption_text": "गैरआवासीय नेपाली ऐनको कार्यान्वयन",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सचिवालयको तालिकाअनुसार"
+    },
+    "caption_text": "सचिवालयको तालिकाअनुसार",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261228_a2fb87",
+  "story_id": "ST_719652f3e3",
+  "comment_prompt": "संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्।"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Two publishers fetched Dec 28: Onlinekhabar (committee-by-committee agenda and times from the Parliament Secretariat) and Ratopati (headline confirms three committees, Investment Board and NRN). The agenda wording follows the Secretariat note; nothing beyond it was added. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+आज तीन संसदीय समिति बैठक बस्दै, एजेन्डामा लगानी बोर्ड र मेलमिलाप विधेयक
+
+--- PINNED COMMENT (Nepali question) ---
+संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्।
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "आज संसद्का तीन वटा समितिका बैठक बस्दै छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "आज तीन समितिका बैठक",
+      "on_screen_data": [
+        {
+          "label": "समितिका बैठक आज",
+          "value": "३"
+        }
+      ]
+    }
+  },
+  {
+    "text": "बिहान नौ बजे बस्ने अर्थ समितिमा लगानी बोर्डको कामकारबाही र नेपालमा लगानी परिचालनको अवस्थाबारे छलफल हुनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "अर्थ समितिमा लगानी बोर्ड",
+      "on_screen_data": [
+        {
+          "label": "बजे बिहान, अर्थ समिति",
+          "value": "९"
+        }
+      ]
+    }
+  },
+  {
+    "text": "कानुन, न्याय तथा मानव अधिकार समितिमा मेलमिलापसम्बन्धी दोस्रो संशोधन विधेयकमाथि दफवार छलफल हुनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "मेलमिलाप विधेयकमाथि दफवार छलफल"
+    }
+  },
+  {
+    "text": "साढे एघार बजे बस्ने सार्वजनिक नीति तथा प्रत्यायोजित विधायन समितिमा गैरआवासीय नेपालीसम्बन्धी ऐनको कार्यान्वयनका समस्याबारे छलफल हुनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "गैरआवासीय नेपाली ऐनको कार्यान्वयन",
+      "on_screen_data": [
+        {
+          "label": "बजे, राष्ट्रिय सभा समिति",
+          "value": "११:३०"
+        }
+      ]
+    }
+  },
+  {
+    "text": "यी बैठक संसद् सचिवालयको तालिकाअनुसार बस्ने भएका हुन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सचिवालयको तालिकाअनुसार"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: आज तीन समितिका बैठक"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: अर्थ समितिमा लगानी बोर्ड"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: मेलमिलाप विधेयकमाथि दफवार छलफल"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: गैरआवासीय नेपाली ऐनको कार्यान्वयन"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: सचिवालयको तालिकाअनुसार"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "आज संसद्का तीन समितिका बैठक, के छन् एजेन्डामा",
+  "youtube_description": "आज अर्थ समिति, कानुन, न्याय तथा मानव अधिकार समिति र सार्वजनिक नीति तथा प्रत्यायोजित विधायन समितिको बैठक बस्दै छ। अर्थ समितिमा लगानी बोर्डको कामकारबाही, कानुन समितिमा मेलमिलापसम्बन्धी विधेयक र राष्ट्रिय सभा समितिमा गैरआवासीय नेपालीसम्बन्धी ऐन कार्यान्वयनका विषयमा छलफल हुनेछ।",
+  "youtube_tags": [
+    "संसद्",
+    "समिति",
+    "लगानी बोर्ड",
+    "नेपाल राजनीति"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Parliament",
+    "#NepalPolitics",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "आज संसद्का तीन समितिका बैठक बस्दै छन्। अर्थ समितिमा लगानी बोर्ड, कानुन समितिमा मेलमिलाप विधेयक र राष्ट्रिय सभा समितिमा गैरआवासीय नेपाली ऐनका विषयमा छलफल हुनेछ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "instagram_caption": "आज संसद्का तीन समितिका बैठक बस्दै छन्। अर्थ समितिमा लगानी बोर्ड, कानुन समितिमा मेलमिलाप विधेयक र राष्ट्रिय सभा समितिमा गैरआवासीय नेपाली ऐनका विषयमा छलफल हुनेछ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "facebook_post": "आज संसद्का तीन समितिका बैठक बस्दै छन्। अर्थ समितिमा लगानी बोर्ड, कानुन समितिमा मेलमिलाप विधेयक र राष्ट्रिय सभा समितिमा गैरआवासीय नेपाली ऐनका विषयमा छलफल हुनेछ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "threads_post": "आज संसद्का तीन समितिका बैठक बस्दै छन्, अर्थ समितिमा लगानी बोर्ड र कानुन समितिमा मेलमिलाप विधेयकबारे छलफल हुनेछ। #NepalNews #Parliament #khabarminutenepal",
+  "linkedin_post": "आज अर्थ समिति, कानुन, न्याय तथा मानव अधिकार समिति र सार्वजनिक नीति तथा प्रत्यायोजित विधायन समितिको बैठक बस्दै छ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+https://www.onlinekhabar.com/2026/12/2085733/three-parliamentary-committees-are-meeting-today-6
+https://www.ratopati.com/story/614585/three-parliamentary-committees-meet-today-investment-board-and-nrn-issues-being-discussed

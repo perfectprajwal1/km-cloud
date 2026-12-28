@@ -1,0 +1,408 @@
+REVIEW ID: RV_20261228_91d9e8
+TOPIC: जुम्लाको एउटै वडामा ६० लाख रुपैयाँको सिमी उत्पादन
+MODEL: assistant_draft
+STORY ID: ST_a59b732a20
+DATE: 2026-12-28T07:20:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2085760/bean-production-worth-6-million-in-a-single-ward-of-jumla-tilagufa
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+जुम्लाको एउटै वडाबाट यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भएको छ। जुम्लाको तिला गाउँपालिका–१ को रारागाउँ जिल्लाकै सिमी उत्पादनको भण्डारका रूपमा चिनिन्छ। यस वर्ष बढी खेती गर्ने किसानले आठ क्विन्टल र कम खेती गर्नेले तीन क्विन्टलसम्म सिमी फलाएका छन्। स्थानीय व्यापारीले प्रतिकिलो दुई सय रुपैयाँमा सिमी खरिद गर्ने गरेका छन्। यहाँका करिब एक सय सत्तरी घरपरिवार कृषि पेसामा सक्रिय छन्। प्रधानमन्त्री कृषि आधुनिकीकरण परियोजनाले तिला–१ लाई सिमी जोन बनाएर वडा १, २, ८ र ९ को आठ सय हेक्टरमा व्यावसायिक उत्पादन तथा प्रशोधन केन्द्र विकास गर्दै छ। उत्पादन गत वर्षभन्दा केही घटे पनि मूल्य बढेकाले किसानले राम्रो आम्दानी पाएको वडाध्यक्ष जङ्गबहादुर बस्नेतले बताए।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "जुम्लाको एउटै वडाबाट ६० लाखको सिमी",
+      "on_screen_data": [
+        {
+          "label": "रुपैयाँ बराबरको सिमी",
+          "value": "६० लाख"
+        }
+      ]
+    },
+    "caption_text": "जुम्लाको एउटै वडाबाट ६० लाखको सिमी",
+    "big_hook_text": "जुम्लाको एउटै वडाबाट ६० लाखको सिमी",
+    "pip_mode": "off",
+    "source_evidence": "RSS copy carried by Onlinekhabar and Ratopati, Dec 28, citing Rastriya Samachar Samiti: Rara Gaun, Tila-1, Jumla, about Rs 6 million of simi (kidney bean) this year.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "रारागाउँ, जिल्लाकै सिमी भण्डार"
+    },
+    "caption_text": "रारागाउँ, जिल्लाकै सिमी भण्डार",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "RSS copy carried by Onlinekhabar and Ratopati, Dec 28, citing Rastriya Samachar Samiti: Rara Gaun, Tila-1, Jumla, about Rs 6 million of simi (kidney bean) this year.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "बढी खेती गर्नेले ८ क्विन्टल",
+      "on_screen_data": [
+        {
+          "label": "क्विन्टल (बढी खेती गर्ने)",
+          "value": "८"
+        }
+      ]
+    },
+    "caption_text": "बढी खेती गर्नेले ८ क्विन्टल",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "RSS copy carried by Onlinekhabar and Ratopati, Dec 28, citing Rastriya Samachar Samiti: Rara Gaun, Tila-1, Jumla, about Rs 6 million of simi (kidney bean) this year.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "प्रतिकिलो २०० रुपैयाँ",
+      "on_screen_data": [
+        {
+          "label": "रुपैयाँ प्रतिकिलो",
+          "value": "२००"
+        }
+      ]
+    },
+    "caption_text": "प्रतिकिलो २०० रुपैयाँ",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "RSS copy carried by Onlinekhabar and Ratopati, Dec 28, citing Rastriya Samachar Samiti: Rara Gaun, Tila-1, Jumla, about Rs 6 million of simi (kidney bean) this year.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "१७० घरपरिवार",
+      "on_screen_data": [
+        {
+          "label": "घरपरिवार कृषिमा",
+          "value": "१७०"
+        }
+      ]
+    },
+    "caption_text": "१७० घरपरिवार",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "RSS copy carried by Onlinekhabar and Ratopati, Dec 28, citing Rastriya Samachar Samiti: Rara Gaun, Tila-1, Jumla, about Rs 6 million of simi (kidney bean) this year.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "८०० हेक्टरमा सिमी जोन",
+      "on_screen_data": [
+        {
+          "label": "हेक्टरमा सिमी जोन",
+          "value": "८००"
+        }
+      ]
+    },
+    "caption_text": "८०० हेक्टरमा सिमी जोन",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "RSS copy carried by Onlinekhabar and Ratopati, Dec 28, citing Rastriya Samachar Samiti: Rara Gaun, Tila-1, Jumla, about Rs 6 million of simi (kidney bean) this year.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 7,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "मूल्य बढ्दा किसानलाई फाइदा"
+    },
+    "caption_text": "मूल्य बढ्दा किसानलाई फाइदा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "RSS copy carried by Onlinekhabar and Ratopati, Dec 28, citing Rastriya Samachar Samiti: Rara Gaun, Tila-1, Jumla, about Rs 6 million of simi (kidney bean) this year.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261228_91d9e8",
+  "story_id": "ST_a59b732a20",
+  "comment_prompt": "तपाईंको गाउँमा सबैभन्दा राम्रो बाली कुन हो? कमेन्टमा भन्नुस्।"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Both publishers (Onlinekhabar, Ratopati) carry the same wire copy, credited to Rastriya Samachar Samiti, so this is one underlying source read twice, not two independent checks; every line here comes from that copy and nothing was added. Named people (ward chair Jang Bahadur Basnet, farmer Parane Basnet, mayor Motilal Rokaya) appear only through their own quoted statements. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+जुम्लाको एउटा वडाले एक वर्षमै ६० लाखको सिमी बेच्यो
+
+--- PINNED COMMENT (Nepali question) ---
+तपाईंको गाउँमा सबैभन्दा राम्रो बाली कुन हो? कमेन्टमा भन्नुस्।
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "जुम्लाको एउटै वडाबाट यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "जुम्लाको एउटै वडाबाट ६० लाखको सिमी",
+      "on_screen_data": [
+        {
+          "label": "रुपैयाँ बराबरको सिमी",
+          "value": "६० लाख"
+        }
+      ]
+    }
+  },
+  {
+    "text": "जुम्लाको तिला गाउँपालिका–१ को रारागाउँ जिल्लाकै सिमी उत्पादनको भण्डारका रूपमा चिनिन्छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "रारागाउँ, जिल्लाकै सिमी भण्डार"
+    }
+  },
+  {
+    "text": "यस वर्ष बढी खेती गर्ने किसानले आठ क्विन्टल र कम खेती गर्नेले तीन क्विन्टलसम्म सिमी फलाएका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "बढी खेती गर्नेले ८ क्विन्टल",
+      "on_screen_data": [
+        {
+          "label": "क्विन्टल (बढी खेती गर्ने)",
+          "value": "८"
+        }
+      ]
+    }
+  },
+  {
+    "text": "स्थानीय व्यापारीले प्रतिकिलो दुई सय रुपैयाँमा सिमी खरिद गर्ने गरेका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "प्रतिकिलो २०० रुपैयाँ",
+      "on_screen_data": [
+        {
+          "label": "रुपैयाँ प्रतिकिलो",
+          "value": "२००"
+        }
+      ]
+    }
+  },
+  {
+    "text": "यहाँका करिब एक सय सत्तरी घरपरिवार कृषि पेसामा सक्रिय छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "१७० घरपरिवार",
+      "on_screen_data": [
+        {
+          "label": "घरपरिवार कृषिमा",
+          "value": "१७०"
+        }
+      ]
+    }
+  },
+  {
+    "text": "प्रधानमन्त्री कृषि आधुनिकीकरण परियोजनाले तिला–१ लाई सिमी जोन बनाएर वडा १, २, ८ र ९ को आठ सय हेक्टरमा व्यावसायिक उत्पादन तथा प्रशोधन केन्द्र विकास गर्दै छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "८०० हेक्टरमा सिमी जोन",
+      "on_screen_data": [
+        {
+          "label": "हेक्टरमा सिमी जोन",
+          "value": "८००"
+        }
+      ]
+    }
+  },
+  {
+    "text": "उत्पादन गत वर्षभन्दा केही घटे पनि मूल्य बढेकाले किसानले राम्रो आम्दानी पाएको वडाध्यक्ष जङ्गबहादुर बस्नेतले बताए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 7,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "मूल्य बढ्दा किसानलाई फाइदा"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: जुम्लाको एउटै वडाबाट ६० लाखको सिमी"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: रारागाउँ, जिल्लाकै सिमी भण्डार"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: बढी खेती गर्नेले ८ क्विन्टल"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: प्रतिकिलो २०० रुपैयाँ"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: १७० घरपरिवार"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: ८०० हेक्टरमा सिमी जोन"
+  },
+  {
+    "line_id": 7,
+    "shot": "text plate: मूल्य बढ्दा किसानलाई फाइदा"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "जुम्लाको एउटै वडामा ६० लाख रुपैयाँको सिमी उत्पादन",
+  "youtube_description": "जुम्लाको तिला गाउँपालिका–१ को रारागाउँ यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भएको छ। बढी खेती गर्ने किसानले आठ क्विन्टलसम्म सिमी फलाएका छन् र स्थानीय व्यापारीले प्रतिकिलो दुई सय रुपैयाँमा खरिद गर्छन्।",
+  "youtube_tags": [
+    "जुम्ला",
+    "सिमी",
+    "कृषि",
+    "नेपाल समाचार"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Jumla",
+    "#Simi",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "जुम्लाको एउटै वडाबाट यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भयो। बढी खेती गर्ने किसानले आठ क्विन्टलसम्म फलाए, व्यापारीले प्रतिकिलो दुई सयमा किन्छन्। #NepalNews #Jumla #Simi #khabarminutenepal",
+  "instagram_caption": "जुम्लाको एउटै वडाबाट यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भयो। बढी खेती गर्ने किसानले आठ क्विन्टलसम्म फलाए, व्यापारीले प्रतिकिलो दुई सयमा किन्छन्। #NepalNews #Jumla #Simi #khabarminutenepal",
+  "facebook_post": "जुम्लाको एउटै वडाबाट यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भयो। बढी खेती गर्ने किसानले आठ क्विन्टलसम्म फलाए, व्यापारीले प्रतिकिलो दुई सयमा किन्छन्। #NepalNews #Jumla #Simi #khabarminutenepal",
+  "threads_post": "जुम्लाको एउटै वडाबाट यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भयो। #NepalNews #Jumla #khabarminutenepal",
+  "linkedin_post": "जुम्लाको तिला गाउँपालिका–१ को रारागाउँमा यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भएको छ। #NepalNews #Jumla #Simi #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+https://www.onlinekhabar.com/2026/12/2085760/bean-production-worth-6-million-in-a-single-ward-of-jumla-tilagufa
+https://www.ratopati.com/story/614589/bean-production-worth-rs-6-million-in-rara-gaun-jumla

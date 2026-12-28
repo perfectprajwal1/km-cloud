@@ -1,0 +1,492 @@
+{
+ "id": "RV_20261228_a2fb87",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्।",
+ "pinned_comment": "संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्।",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "आज तीन समितिका बैठक",
+   "sub": "समितिका बैठक आज",
+   "km_default": true,
+   "vo": "आज संसद्का तीन वटा समितिका बैठक बस्दै छन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_a2fb87_01_249264.png",
+    "anim": {
+     "kind": "stat",
+     "stat": {
+      "prefix": "",
+      "num": 3.0,
+      "numText": "३",
+      "unit": "",
+      "decimals": 0,
+      "comma": false,
+      "percent": null,
+      "label": "समितिका बैठक आज",
+      "at": 0.03
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "num": 210,
+      "label": 76
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "bignum",
+   "dark": true,
+   "label": "बजे बिहान, अर्थ समिति",
+   "prefix": "",
+   "value": 9,
+   "sub": "अर्थ समितिमा लगानी बोर्ड",
+   "km_default": true,
+   "vo": "बिहान नौ बजे बस्ने अर्थ समितिमा लगानी बोर्डको कामकारबाही र नेपालमा लगानी परिचालनको अवस्थाबारे छलफल हुनेछ।",
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_a2fb87_02_ec81e3.png",
+    "anim": {
+     "kind": "units",
+     "units": {
+      "n": 9,
+      "icon": "calendar",
+      "label": "बजे बिहान, अर्थ समिति",
+      "at": 0.04,
+      "layout": {
+       "cols": 5,
+       "rows": 2,
+       "step": 165.0,
+       "size": 129,
+       "x0": 127.5,
+       "y0": 97,
+       "capY": 461
+      }
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "label": 68
+     },
+     "icons": {
+      "calendar": "<rect pathLength=\"1\" x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path pathLength=\"1\" d=\"M3 10h18M8 3v4M16 3v4\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "मेलमिलाप विधेयकमाथि दफवार छलफल",
+   "points": [
+    "कानुन, न्याय तथा मानव अधिकार समितिमा मेलमिलापसम्बन्धी"
+   ],
+   "km_default": true,
+   "vo": "कानुन, न्याय तथा मानव अधिकार समितिमा मेलमिलापसम्बन्धी दोस्रो संशोधन विधेयकमाथि दफवार छलफल हुनेछ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_a2fb87_03_98f1f4.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "कानुन, न्याय तथा मानव अधिकार समितिमा "
+       },
+       {
+        "t": "मेलमिलापसम्बन्धी",
+        "hl": true,
+        "at": 0.358
+       },
+       {
+        "t": " दोस्रो संशोधन "
+       },
+       {
+        "t": "विधेयकमाथि दफवार छलफल",
+        "hl": true,
+        "at": 0.617
+       },
+       {
+        "t": " हुनेछ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "scale",
+   "number": "११:३०",
+   "headline": "गैरआवासीय नेपाली ऐनको कार्यान्वयन",
+   "sub": "बजे, राष्ट्रिय सभा समिति",
+   "km_default": true,
+   "vo": "साढे एघार बजे बस्ने सार्वजनिक नीति तथा प्रत्यायोजित विधायन समितिमा गैरआवासीय नेपालीसम्बन्धी ऐनको कार्यान्वयनका समस्याबारे छलफल हुनेछ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_a2fb87_04_5a8496.png",
+    "anim": {
+     "kind": "units",
+     "units": {
+      "n": 11,
+      "icon": "doc",
+      "label": "बजे, राष्ट्रिय सभा समिति",
+      "at": 0.04,
+      "layout": {
+       "cols": 6,
+       "rows": 2,
+       "step": 150.0,
+       "size": 117,
+       "x0": 90.0,
+       "y0": 112,
+       "capY": 446
+      }
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "label": 68
+     },
+     "icons": {
+      "doc": "<path pathLength=\"1\" d=\"M6 2h9l4 4v16H6z\"/><path pathLength=\"1\" d=\"M15 2v4h4M9 11h7M9 15h7M9 19h4\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "सचिवालयको तालिकाअनुसार",
+   "points": [
+    "यी बैठक संसद् सचिवालयको तालिकाअनुसार बस्ने भएका हुन्"
+   ],
+   "km_default": true,
+   "vo": "यी बैठक संसद् सचिवालयको तालिकाअनुसार बस्ने भएका हुन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_a2fb87_05_31241b.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "सचिवालयको",
+        "key": false,
+        "at": 0.203
+       },
+       {
+        "t": "तालिकाअनुसार",
+        "key": true,
+        "at": 0.305
+       }
+      ],
+      "icon": "star",
+      "at": 0.203
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 84
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्।",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्। कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "6e68af75b0bb623aaed7e04bfd3e20c7898218d38f5e1b1da339d4673c4adb52",
+  "plan_hash": "66d24f71942dee487f83e52b3441bc87da8864c4653e2cdffdf3ffb785705581",
+  "selected": [
+   "main:hook",
+   "strip:stat",
+   "main:bignum",
+   "strip:units",
+   "main:points_plain",
+   "strip:evidence",
+   "main:scale",
+   "strip:units",
+   "main:points_plain",
+   "strip:phrase",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:bignum",
+   "main:engage",
+   "main:hook",
+   "main:points_plain",
+   "main:scale",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:stat",
+   "strip:units"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "stat",
+    "score": 185.996,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence",
+     "strip:phrase",
+     "strip:stat"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 2,
+    "selected_main": "bignum",
+    "selected_strip": "units",
+    "score": 171.315,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase",
+     "strip:units"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": true,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 105.154,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 4,
+    "selected_main": "scale",
+    "selected_strip": "units",
+    "score": 171.024,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "main:scale",
+     "strip:evidence",
+     "strip:units"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": true,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 105.174,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 6,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:date": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:place": "source structure absent or extractor could not prove required meaning",
+   "strip:calendar": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:waffle": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:schedule": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "55788b733cffacbad58e939da51fdf64d5e1a6e22002bc8a7afcd76efcdbc4c2"
+ }
+}

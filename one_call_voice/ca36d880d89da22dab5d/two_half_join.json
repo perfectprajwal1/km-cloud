@@ -1,0 +1,214 @@
+{
+  "design": "line_sync_v2",
+  "half_ranges": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      6
+    ]
+  ],
+  "cuts_sec": [
+    3.971625,
+    13.710875000000001,
+    24.370958333333334,
+    37.707375,
+    43.83833333333334
+  ],
+  "diagnostics": [
+    {
+      "half": 1,
+      "card_count": 3,
+      "sync_method": "ctc_boundaries",
+      "original_master_sha256": "18d4575603f396c6d6ceafde72e1dfcb5547ec5c5fa2244eb1ab9ce6d5cb325e",
+      "used_master_sha256": "18d4575603f396c6d6ceafde72e1dfcb5547ec5c5fa2244eb1ab9ce6d5cb325e",
+      "seconds": 23.370958333333334,
+      "ctc": {
+        "spoken_form_version": "numbers-english-unverified-v4",
+        "alignment_targets": [
+          {
+            "original": "आज संसद्का तीन वटा समितिका बैठक बस्दै छन्।",
+            "spoken": "आज संसद्का तीन वटा समितिका बैठक बस्दै छन्।",
+            "mapping": []
+          },
+          {
+            "original": "बिहान नौ बजे बस्ने अर्थ समितिमा लगानी बोर्डको कामकारबाही र नेपालमा लगानी परिचालनको अवस्थाबारे छलफल हुनेछ।",
+            "spoken": "बिहान नौ बजे बस्ने अर्थ समितिमा लगानी बोर्डको कामकारबाही र नेपालमा लगानी परिचालनको अवस्थाबारे छलफल हुनेछ।",
+            "mapping": []
+          },
+          {
+            "original": "कानुन, न्याय तथा मानव अधिकार समितिमा मेलमिलापसम्बन्धी दोस्रो संशोधन विधेयकमाथि दफवार छलफल हुनेछ।",
+            "spoken": "कानुन, न्याय तथा मानव अधिकार समितिमा मेलमिलापसम्बन्धी दोस्रो संशोधन विधेयकमाथि दफवार छलफल हुनेछ।",
+            "mapping": []
+          }
+        ],
+        "engine": "km-onnx-int8-1",
+        "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+        "master_sha256": "18d4575603f396c6d6ceafde72e1dfcb5547ec5c5fa2244eb1ab9ce6d5cb325e",
+        "greedy": "आज संसतका तीनोटा समितिका वैठक बस्दै छन्बिहान नौ बजेबस्ने अर्थ समितिमा लगानी बोर्डको कामकारबही र नेपालमा लगाणी परिचालनको अवस्थाबारे छल्फल हुनेछकानोन न्याय तथा मानवअधिकार समितिमा मेल मिलाव सम्बन्धी दोस्रो संसोधन विधयायखमाथि दफावार छल्फल हुनेछ ",
+        "present_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "transcript_char_match": 0.941747572815534,
+        "scores": [
+          -0.8240929157865745,
+          -0.14301740228138443,
+          -0.4361584863565137
+        ],
+        "cuts_sec": [
+          3.971625,
+          13.710875000000001
+        ],
+        "boundaries": [
+          {
+            "left_anchor": 3.5016418735730594,
+            "right_anchor": 4.442082833904109,
+            "scores": [
+              -0.8240929157865745,
+              -0.14301740228138443
+            ],
+            "candidates": [
+              {
+                "cut": 3.971625,
+                "valley_start": 3.6016250000000003,
+                "valley_end": 4.341625,
+                "quiet_sec": 0.74,
+                "rms": 0.00016397303809483405,
+                "cost": -0.7399952529252283
+              }
+            ],
+            "selected": {
+              "cut": 3.971625,
+              "valley_start": 3.6016250000000003,
+              "valley_end": 4.341625,
+              "quiet_sec": 0.74,
+              "rms": 0.00016397303809483405,
+              "cost": -0.7399952529252283
+            }
+          },
+          {
+            "left_anchor": 12.58590136272831,
+            "right_anchor": 14.786933397545662,
+            "scores": [
+              -0.14301740228138443,
+              -0.4361584863565137
+            ],
+            "candidates": [
+              {
+                "cut": 13.710875000000001,
+                "valley_start": 12.735875,
+                "valley_end": 14.685875000000001,
+                "quiet_sec": 1.95,
+                "rms": 0.00010428958214153028,
+                "cost": -1.9495108476027396
+              }
+            ],
+            "selected": {
+              "cut": 13.710875000000001,
+              "valley_start": 12.735875,
+              "valley_end": 14.685875000000001,
+              "quiet_sec": 1.95,
+              "rms": 0.00010428958214153028,
+              "cost": -1.9495108476027396
+            }
+          }
+        ],
+        "gates": "provisional thresholds; card listening review still required"
+      },
+      "recovered": [],
+      "manual_override": false,
+      "word_identity_certified": false
+    },
+    {
+      "half": 2,
+      "card_count": 3,
+      "sync_method": "ctc_missing_recovered",
+      "original_master_sha256": "6bca97e305688738f9eb6814c29c6ed2e2c08fae19ce1953d609443ae55e1ce2",
+      "used_master_sha256": "e1f72b710fbdc8440689bad8b05529631a9833597ac0d79097bcbcb0077c6102",
+      "seconds": 26.621916666666667,
+      "ctc": {
+        "spoken_form_version": "numbers-english-unverified-v4",
+        "alignment_targets": [
+          {
+            "original": "साढे एघार बजे बस्ने सार्वजनिक नीति तथा प्रत्यायोजित विधायन समितिमा गैरआवासीय नेपालीसम्बन्धी ऐनको कार्यान्वयनका समस्याबारे छलफल हुनेछ।",
+            "spoken": "साढे एघार बजे बस्ने सार्वजनिक नीति तथा प्रत्यायोजित विधायन समितिमा गैरआवासीय नेपालीसम्बन्धी ऐनको कार्यान्वयनका समस्याबारे छलफल हुनेछ।",
+            "mapping": []
+          },
+          {
+            "original": "यी बैठक संसद् सचिवालयको तालिकाअनुसार बस्ने भएका हुन्।",
+            "spoken": "यी बैठक संसद् सचिवालयको तालिकाअनुसार बस्ने भएका हुन्।",
+            "mapping": []
+          },
+          {
+            "original": "संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्। कमेन्टमा भन्नुस्।",
+            "spoken": "संसद्का समितिले तपाईंको जिल्लाको समस्या सुन्छ जस्तो लाग्छ? कमेन्टमा भन्नुस्। कमेन्टमा भन्नुस्।",
+            "mapping": []
+          }
+        ],
+        "engine": "km-onnx-int8-1",
+        "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+        "master_sha256": "6bca97e305688738f9eb6814c29c6ed2e2c08fae19ce1953d609443ae55e1ce2",
+        "greedy": "साडै एघाह्र बझे बस्ने सारवजनिक नीति तथा प्रत्या योजित विधायन समितिमा गयर आवास्य नेपाली सम्बन्धी अयनको कार्यानवयनका समस्याबारे छलफल हुनेछ संसतका समितिले तपाइईँहको जिल्लाको समस्या सुनछ जस्तो लाग्छ कमेन्टमा भन्नुस कमेन्टमा भन्नुस ",
+        "present_indices": [
+          0,
+          2
+        ],
+        "missing_indices": [
+          1
+        ],
+        "transcript_char_match": 0.9309462915601023,
+        "scores": [
+          -0.5473503289468378,
+          -0.6267720974295723
+        ],
+        "cuts_sec": [
+          11.336416666666667
+        ],
+        "boundaries": [
+          {
+            "left_anchor": 10.886451659451657,
+            "right_anchor": 11.706937905844153,
+            "scores": [
+              -0.5473503289468378,
+              -0.6267720974295723
+            ],
+            "candidates": [
+              {
+                "cut": 11.336416666666667,
+                "valley_start": 11.086416666666667,
+                "valley_end": 11.586416666666667,
+                "quiet_sec": 0.5,
+                "rms": 0.00037889494982664475,
+                "cost": -0.49920556231962476
+              }
+            ],
+            "selected": {
+              "cut": 11.336416666666667,
+              "valley_start": 11.086416666666667,
+              "valley_end": 11.586416666666667,
+              "quiet_sec": 0.5,
+              "rms": 0.00037889494982664475,
+              "cost": -0.49920556231962476
+            }
+          }
+        ],
+        "gates": "provisional thresholds; card listening review still required"
+      },
+      "recovered": [
+        {
+          "card": 5,
+          "master_sha256": "dfe30f7845cbd0d1ee20c3f9804a97080d687a8d983477cdb91ae446fdf11f1c"
+        }
+      ],
+      "manual_override": false,
+      "word_identity_certified": false
+    }
+  ],
+  "master_sha256": "2c083853a497a659535f076963e4c8b3bbc1947bc83ac2d6ad22828598ae85ff",
+  "internal_word_completeness": "CTC provisional; line-to-audio mapping is recorded separately from word identity."
+}

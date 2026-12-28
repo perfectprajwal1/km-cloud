@@ -1,0 +1,697 @@
+{
+ "id": "RV_20261228_91d9e8",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "तपाईंको गाउँमा सबैभन्दा राम्रो बाली कुन हो? कमेन्टमा भन्नुस्।",
+ "pinned_comment": "तपाईंको गाउँमा सबैभन्दा राम्रो बाली कुन हो? कमेन्टमा भन्नुस्।",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "जुम्लाको एउटै वडाबाट {{६० लाख}}को सिमी",
+   "sub": "रुपैयाँ बराबरको सिमी",
+   "km_default": true,
+   "vo": "जुम्लाको एउटै वडाबाट यो वर्ष करिब ६० लाख रुपैयाँ बराबरको सिमी उत्पादन भएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_91d9e8_01_d42e5e.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "जुम्लाको",
+        "key": true,
+        "at": 0.06
+       },
+       {
+        "t": "एउटै",
+        "key": false,
+        "at": 0.123
+       },
+       {
+        "t": "वडाबाट",
+        "key": false,
+        "at": 0.158
+       },
+       {
+        "t": "को",
+        "key": false,
+        "at": 0.439
+       },
+       {
+        "t": "सिमी",
+        "key": false,
+        "at": 0.474
+       }
+      ],
+      "icon": "factory",
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "factory": "<path pathLength=\"1\" d=\"M3 21V11l6 3V11l6 3V6h4v15z\"/><path pathLength=\"1\" d=\"M3 21h18\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "रारागाउँ, जिल्लाकै सिमी भण्डार",
+   "points": [
+    "जुम्लाको तिला गाउँपालिका–१ को रारागाउँ जिल्लाकै सिमी"
+   ],
+   "km_default": true,
+   "vo": "जुम्लाको तिला गाउँपालिका–१ को रारागाउँ जिल्लाकै सिमी उत्पादनको भण्डारका रूपमा चिनिन्छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_91d9e8_02_724563.png",
+    "anim": {
+     "kind": "place",
+     "place": {
+      "places": [
+       {
+        "ne": "जुम्ला",
+        "sub": "",
+        "focus": true,
+        "at": 0.05
+       }
+      ]
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "p0": 116
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "bignum",
+   "dark": true,
+   "label": "क्विन्टल (बढी खेती गर्ने)",
+   "prefix": "",
+   "value": 8,
+   "sub": "बढी खेती गर्नेले ८ क्विन्टल",
+   "km_default": true,
+   "vo": "यस वर्ष बढी खेती गर्ने किसानले आठ क्विन्टल र कम खेती गर्नेले तीन क्विन्टलसम्म सिमी फलाएका छन्।",
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_91d9e8_03_1c79d6.png",
+    "anim": {
+     "kind": "units",
+     "units": {
+      "n": 8,
+      "icon": "plant",
+      "label": "क्विन्टल (बढी खेती गर्ने)",
+      "at": 0.04,
+      "layout": {
+       "cols": 4,
+       "rows": 2,
+       "step": 165.0,
+       "size": 129,
+       "x0": 210.0,
+       "y0": 97,
+       "capY": 461
+      }
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "label": 68
+     },
+     "icons": {
+      "plant": "<path pathLength=\"1\" d=\"M12 21V11\"/><path pathLength=\"1\" d=\"M12 11C12 7 9 5 5 5c0 4 2 6 7 6z\"/><path pathLength=\"1\" d=\"M12 14c0-3 2-5 6-5 0 3-2 5-6 5z\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "bignum",
+   "dark": true,
+   "label": "रुपैयाँ प्रतिकिलो",
+   "prefix": "",
+   "value": 200,
+   "sub": "प्रतिकिलो २०० रुपैयाँ",
+   "km_default": true,
+   "vo": "स्थानीय व्यापारीले प्रतिकिलो दुई सय रुपैयाँमा सिमी खरिद गर्ने गरेका छन्।",
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_91d9e8_04_90d888.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "प्रतिकिलो",
+        "key": true,
+        "at": 0.203
+       },
+       {
+        "t": "रुपैयाँ",
+        "key": false,
+        "at": 0.33
+       }
+      ],
+      "icon": "star",
+      "at": 0.203
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "bignum",
+   "dark": true,
+   "label": "घरपरिवार कृषिमा",
+   "prefix": "",
+   "value": 170,
+   "sub": "१७० घरपरिवार",
+   "km_default": true,
+   "vo": "यहाँका करिब एक सय सत्तरी घरपरिवार कृषि पेसामा सक्रिय छन्।",
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_91d9e8_05_552acd.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "यहाँका करिब",
+        "hl": true,
+        "at": 0.05
+       },
+       {
+        "t": " एक सय "
+       },
+       {
+        "t": "सत्तरी घरपरिवार कृषि पेसामा सक्रिय",
+        "hl": true,
+        "at": 0.303
+       },
+       {
+        "t": " छन्।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "bignum",
+   "dark": true,
+   "label": "हेक्टरमा सिमी जोन",
+   "prefix": "",
+   "value": 800,
+   "sub": "८०० हेक्टरमा सिमी जोन",
+   "km_default": true,
+   "vo": "प्रधानमन्त्री कृषि आधुनिकीकरण परियोजनाले तिला–१ लाई सिमी जोन बनाएर वडा १, २, ८ र ९ को आठ सय हेक्टरमा व्यावसायिक उत्पादन तथा प्रशोधन केन्द्र विकास गर्दै छ।",
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_91d9e8_06_4c05fc.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "हेक्टरमा",
+        "key": true,
+        "at": 0.383
+       },
+       {
+        "t": "सिमी",
+        "key": false,
+        "at": 0.418
+       },
+       {
+        "t": "जोन",
+        "key": false,
+        "at": 0.453
+       }
+      ],
+      "icon": "factory",
+      "at": 0.383
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "factory": "<path pathLength=\"1\" d=\"M3 21V11l6 3V11l6 3V6h4v15z\"/><path pathLength=\"1\" d=\"M3 21h18\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "मूल्य बढ्दा किसानलाई फाइदा",
+   "points": [
+    "उत्पादन गत वर्षभन्दा केही घटे पनि मूल्य बढेकाले किसानले"
+   ],
+   "km_default": true,
+   "vo": "उत्पादन गत वर्षभन्दा केही घटे पनि मूल्य बढेकाले किसानले राम्रो आम्दानी पाएको वडाध्यक्ष जङ्गबहादुर बस्नेतले बताए।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261228_91d9e8_07_13ff3e.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "उत्पादन गत वर्षभन्दा केही घटे पनि "
+       },
+       {
+        "t": "मूल्य",
+        "hl": true,
+        "at": 0.293
+       },
+       {
+        "t": " बढेकाले "
+       },
+       {
+        "t": "किसानले",
+        "hl": true,
+        "at": 0.393
+       },
+       {
+        "t": " राम्रो आम्दानी पाएको वडाध्यक्ष जङ्गबहादुर बस्नेतले बताए।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "तपाईंको गाउँमा सबैभन्दा राम्रो बाली कुन हो? कमेन्टमा भन्नुस्।",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "तपाईंको गाउँमा सबैभन्दा राम्रो बाली कुन हो? कमेन्टमा भन्नुस्। कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "66cb9cd6677ff7ac936fdc94c1460140dc0c67f43cbe95f0769bc8ea19f02472",
+  "plan_hash": "3440e9268b928f36026689ad51ca3cf2d73bdec2403bcfc1ca37924c53d764dd",
+  "selected": [
+   "main:hook",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:place",
+   "main:bignum",
+   "strip:units",
+   "main:bignum",
+   "strip:phrase",
+   "main:bignum",
+   "strip:evidence",
+   "main:bignum",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:bignum",
+   "main:engage",
+   "main:hook",
+   "main:points_plain",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:place",
+   "strip:units"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "phrase",
+    "score": 161.514,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 2,
+    "selected_main": "points_plain",
+    "selected_strip": "place",
+    "score": 129.418,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:place"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "bignum",
+    "selected_strip": "units",
+    "score": 171.315,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "strip:evidence",
+     "strip:units"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 4,
+    "selected_main": "bignum",
+    "selected_strip": "phrase",
+    "score": 138.101,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "bignum",
+    "selected_strip": "evidence",
+    "score": 138.081,
+    "reason": [
+     "converter default card",
+     "literal narration with emphasis"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "t",
+       "text": "यहाँका करिब",
+       "start": 0,
+       "end": 11
+      },
+      {
+       "field": "t",
+       "text": "एक सय",
+       "start": 12,
+       "end": 17
+      },
+      {
+       "field": "t",
+       "text": "सत्तरी घरपरिवार कृषि पेसामा सक्रिय",
+       "start": 18,
+       "end": 52
+      },
+      {
+       "field": "t",
+       "text": "छन्।",
+       "start": 53,
+       "end": 57
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 6,
+    "selected_main": "bignum",
+    "selected_strip": "phrase",
+    "score": 138.101,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 7,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 105.154,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 8,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:date": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "main:scale": "source structure absent or extractor could not prove required meaning",
+   "strip:stat": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:calendar": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:waffle": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:schedule": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "42aa726bb8bed6c20e923c41c70d4397cbc8e500cf3b057825103d848de196c7"
+ }
+}

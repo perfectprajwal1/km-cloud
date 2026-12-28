@@ -1,0 +1,321 @@
+REVIEW ID: RV_20261228_0dd0d0
+TOPIC: पश्चिमी न्यूनचापीय प्रणालीको प्रभाव: देशभर हिमपात र वर्षाको सम्भावना
+MODEL: assistant_draft
+STORY ID: ST_33812c19b2
+DATE: 2026-12-28T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2085731/impact-of-western-low-pressure-system-chance-of-snowfall-and-rain-across-the-country
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ, हिमाली भागमा हिमपात भइरहेको छ। मौसम पूर्वानुमान महाशाखाका अनुसार कर्णाली र सुदूरपश्चिमका हिमाली तथा पहाडी भागका थोरै स्थानमा हल्का वर्षा र हिमपात भइरहेको छ। आज दिउँसो गण्डकी, लुम्बिनी, कर्णाली र सुदूरपश्चिमका हिमाली भागका केही स्थानमा मध्यमसम्म वर्षा वा हिमपातको सम्भावना छ। कर्णाली र सुदूरपश्चिमका पहाडी भागमा मेघगर्जन र चट्याङसहित मध्यम वर्षा हुन सक्छ। काठमाडौं उपत्यकामा भने आइतबार छिटपुट वर्षा भयो, ठूलो वर्षाको सम्भावना छैन। मौसमविद्का अनुसार पुसभरि चिसो बढ्ने र करिब एक सप्ताह मौसम अझ चिसो हुने छ।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "देशभर मौसम बदली"
+    },
+    "caption_text": "देशभर मौसम बदली",
+    "big_hook_text": "देशभर मौसम बदली",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "हिमाली भागमा हल्का हिमपात"
+    },
+    "caption_text": "हिमाली भागमा हल्का हिमपात",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "चार प्रदेशका हिमाली भागमा मध्यम हिमपात"
+    },
+    "caption_text": "चार प्रदेशका हिमाली भागमा मध्यम हिमपात",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "पहाडमा चट्याङसहित वर्षा"
+    },
+    "caption_text": "पहाडमा चट्याङसहित वर्षा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "उपत्यकामा छिटपुट वर्षा मात्र"
+    },
+    "caption_text": "उपत्यकामा छिटपुट वर्षा मात्र",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "एक सप्ताह अझ चिसो",
+      "on_screen_data": [
+        {
+          "label": "सप्ताह अझ चिसो",
+          "value": "१"
+        }
+      ]
+    },
+    "caption_text": "एक सप्ताह अझ चिसो",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 28 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261228_0dd0d0",
+  "story_id": "ST_33812c19b2",
+  "comment_prompt": "तपाईंको ठाउँमा आज मौसम कस्तो छ? कमेन्टमा भन्नुस्।"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Three outlets fetched Dec 28: Onlinekhabar (the Forecasting Division bulletin), Ratopati (same bulletin) and News of Nepal (Kathmandu Valley report). Every line comes from the bulletin wording; the Kathmandu line is from News of Nepal. No warnings or advice was invented. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+देशभर मौसम बदली, हिमाली भागमा हिमपात
+
+--- PINNED COMMENT (Nepali question) ---
+तपाईंको ठाउँमा आज मौसम कस्तो छ? कमेन्टमा भन्नुस्।
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ, हिमाली भागमा हिमपात भइरहेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "देशभर मौसम बदली"
+    }
+  },
+  {
+    "text": "मौसम पूर्वानुमान महाशाखाका अनुसार कर्णाली र सुदूरपश्चिमका हिमाली तथा पहाडी भागका थोरै स्थानमा हल्का वर्षा र हिमपात भइरहेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "हिमाली भागमा हल्का हिमपात"
+    }
+  },
+  {
+    "text": "आज दिउँसो गण्डकी, लुम्बिनी, कर्णाली र सुदूरपश्चिमका हिमाली भागका केही स्थानमा मध्यमसम्म वर्षा वा हिमपातको सम्भावना छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "चार प्रदेशका हिमाली भागमा मध्यम हिमपात"
+    }
+  },
+  {
+    "text": "कर्णाली र सुदूरपश्चिमका पहाडी भागमा मेघगर्जन र चट्याङसहित मध्यम वर्षा हुन सक्छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "पहाडमा चट्याङसहित वर्षा"
+    }
+  },
+  {
+    "text": "काठमाडौं उपत्यकामा भने आइतबार छिटपुट वर्षा भयो, ठूलो वर्षाको सम्भावना छैन।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "उपत्यकामा छिटपुट वर्षा मात्र"
+    }
+  },
+  {
+    "text": "मौसमविद्का अनुसार पुसभरि चिसो बढ्ने र करिब एक सप्ताह मौसम अझ चिसो हुने छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "एक सप्ताह अझ चिसो",
+      "on_screen_data": [
+        {
+          "label": "सप्ताह अझ चिसो",
+          "value": "१"
+        }
+      ]
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: देशभर मौसम बदली"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: हिमाली भागमा हल्का हिमपात"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: चार प्रदेशका हिमाली भागमा मध्यम हिमपात"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: पहाडमा चट्याङसहित वर्षा"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: उपत्यकामा छिटपुट वर्षा मात्र"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: एक सप्ताह अझ चिसो"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "पश्चिमी न्यूनचापीय प्रणालीको प्रभाव: देशभर हिमपात र वर्षाको सम्भावना",
+  "youtube_description": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ। आज दिउँसो गण्डकी, लुम्बिनी, कर्णाली र सुदूरपश्चिमका हिमाली भागका केही स्थानमा मध्यमसम्म वर्षा वा हिमपातको सम्भावना छ। काठमाडौं उपत्यकामा भने ठूलो वर्षाको सम्भावना छैन।",
+  "youtube_tags": [
+    "मौसम",
+    "हिमपात",
+    "वर्षा",
+    "नेपाल समाचार"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Weather",
+    "#Himpat",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ। हिमाली भागका केही स्थानमा मध्यमसम्म हिमपात, पहाडमा चट्याङसहित वर्षा। #NepalNews #Weather #Himpat #khabarminutenepal",
+  "instagram_caption": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ। हिमाली भागका केही स्थानमा मध्यमसम्म हिमपात, पहाडमा चट्याङसहित वर्षा। #NepalNews #Weather #Himpat #khabarminutenepal",
+  "facebook_post": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ। हिमाली भागका केही स्थानमा मध्यमसम्म हिमपात, पहाडमा चट्याङसहित वर्षा। #NepalNews #Weather #Himpat #khabarminutenepal",
+  "threads_post": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ, हिमाली भागमा हिमपात भइरहेको छ। #NepalNews #Weather #khabarminutenepal",
+  "linkedin_post": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले देशभर मौसम बदली भएको छ। हिमाली भागका केही स्थानमा मध्यमसम्म वर्षा वा हिमपातको सम्भावना रहेको मौसम पूर्वानुमान महाशाखाले जनाएको छ। #NepalNews #Weather #Himpat #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+https://www.onlinekhabar.com/2026/12/2085731/impact-of-western-low-pressure-system-chance-of-snowfall-and-rain-across-the-country
+https://www.ratopati.com/story/614586/weather-will-be-cloudy-as-the-westerly-wind-becomes-active-with-a-chance-of-rain-and-snowfall-in-some-places
+https://newsofnepal.com/2026/12/28/802803/
