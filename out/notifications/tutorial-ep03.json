@@ -1,6 +1,7 @@
 {
   "attempt_id": "bda2f97b-cad4-42e7-9d53-79ce9bdb52d1",
   "body": "Reel tutorial-ep03\nPosting deferred or reel incomplete. Check the saved run/state logs first.\nDetails: GitHub Actions summary and km-state artifact.",
-  "state": "claimed",
+  "message_id": "",
+  "state": "failed",
   "story_id": "tutorial-ep03"
 }
