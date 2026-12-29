@@ -1,6 +1,7 @@
 {
   "attempt_id": "2250a4aa-8b0e-4f9a-9247-a10bc24b88ba",
   "body": "Reel RV_20261229_b0ef0a - हेटौँडाका होटल र ग्यारेजबाट सात बालश्रमिकको उद्धार\nDrive copy is ready.\nSubmission accepted (final delivery not checked): facebook, instagram, threads.\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): youtube.\nSubmission outcome uncertain; inspect before retry: tiktok.\nDetails: GitHub Actions summary and km-state artifact.",
-  "state": "claimed",
+  "message_id": "",
+  "state": "failed",
   "story_id": "RV_20261229_b0ef0a"
 }
