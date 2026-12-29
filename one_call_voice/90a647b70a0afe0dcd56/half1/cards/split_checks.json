@@ -1,0 +1,70 @@
+{
+  "master_sha256": "b235fe90d23d415b472ad48b43fda75ae5b6974f1a0aaf41be8c4de361a4d011",
+  "cuts_sec": [
+    7.3217083333333335,
+    19.305,
+    28.787625
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 7.322,
+      "duration_sec": 7.322,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए।",
+      "master_start_sec": 7.322,
+      "master_end_sec": 19.305,
+      "duration_sec": 11.983,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "अनुगमन टोलीले हेटौँडा उपमहानगरपालिका–४ का दुई होटल र वडा नम्बर ११ को थानाभर्याङ क्षेत्रका ग्यारेजमा निरीक्षण गरेको थियो।",
+      "master_start_sec": 19.305,
+      "master_end_sec": 28.788,
+      "duration_sec": 9.483,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 4,
+      "expected_text": "उद्धार गरिएका सबै बालबालिकालाई संरक्षण र थप व्यवस्थापनका लागि बाल हेल्पलाइन मकवानपुरमा हस्तान्तरण गरिएको प्रमुख जिल्ला अधिकारी वसन्त अधिकारीले बताए।",
+      "master_start_sec": 28.788,
+      "master_end_sec": 40.331,
+      "duration_sec": 11.543,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

@@ -302,7 +302,7 @@
     "line": 1,
     "selected_main": "hook",
     "selected_strip": "place",
-    "score": 185.738,
+    "score": 185.758,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -332,7 +332,7 @@
     "line": 2,
     "selected_main": "scale",
     "selected_strip": "stat",
-    "score": 147.876,
+    "score": 148.313,
     "reason": [
      "narrated quantity, non-counting",
      "narrated quantity"
@@ -396,7 +396,7 @@
     "line": 3,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 105.156,
+    "score": 105.152,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -428,7 +428,7 @@
     "line": 4,
     "selected_main": "place",
     "selected_strip": "place",
-    "score": 148.594,
+    "score": 149.733,
     "reason": [
      "one explicit location",
      "converter default strip"
@@ -475,7 +475,7 @@
     "line": 5,
     "selected_main": "points_plain",
     "selected_strip": "place",
-    "score": 121.398,
+    "score": 121.416,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -512,7 +512,7 @@
     "line": 6,
     "selected_main": "points_plain",
     "selected_strip": "phrase",
-    "score": 97.171,
+    "score": 97.163,
     "reason": [
      "converter default card",
      "converter default strip"
