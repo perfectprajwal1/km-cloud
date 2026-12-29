@@ -1,6 +1,7 @@
 {
   "attempt_id": "4296862d-662b-4f9a-a327-0231cde1207f",
   "body": "Reel RV_20261229_9423db - प्रतिनिधिसभाको विशेष बैठक आज ११ बजे, तीन जरुरी सार्वजनिक महत्वका प्रस्ताव\nDrive copy is ready.\nPosting deferred or reel incomplete. Check the saved run/state logs first.\nDetails: GitHub Actions summary and km-state artifact.",
-  "state": "claimed",
+  "message_id": "",
+  "state": "failed",
   "story_id": "RV_20261229_9423db"
 }
