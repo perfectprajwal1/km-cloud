@@ -1,0 +1,606 @@
+{
+ "id": "RV_20261229_b0ef0a",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "बालश्रम रोक्न यस्तो अनुगमन कति प्रभावकारी हुन्छ?",
+ "pinned_comment": "बालश्रम रोक्न यस्तो अनुगमन कति प्रभावकारी हुन्छ?",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "हेटौँडामा सात बालबालिका उद्धार",
+   "sub": "",
+   "km_default": true,
+   "vo": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_b0ef0a_01_ff936c.png",
+    "anim": {
+     "kind": "place",
+     "place": {
+      "places": [
+       {
+        "ne": "मकवानपुर",
+        "sub": "",
+        "focus": true,
+        "at": 0.05
+       }
+      ]
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "p0": 116
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "number": "१८ वर्ष",
+   "headline": "जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए",
+   "sub": "",
+   "type": "scale",
+   "vo": "जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_b0ef0a_02_3dff22.png",
+    "anim": {
+     "kind": "stat",
+     "stat": {
+      "prefix": "",
+      "num": 18.0,
+      "numText": "१८",
+      "unit": "वर्ष",
+      "decimals": 0,
+      "comma": false,
+      "percent": null,
+      "label": "जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए",
+      "at": 0.332
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "num": 210,
+      "label": 30
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "दुई होटल र ग्यारेजमा निरीक्षण",
+   "points": [
+    "अनुगमन टोलीले हेटौँडा उपमहानगरपालिका–४ का दुई होटल र वडा"
+   ],
+   "km_default": true,
+   "vo": "अनुगमन टोलीले हेटौँडा उपमहानगरपालिका–४ का दुई होटल र वडा नम्बर ११ को थानाभर्याङ क्षेत्रका ग्यारेजमा निरीक्षण गरेको थियो।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_b0ef0a_03_d35769.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "अनुगमन टोलीले हेटौँडा उपमहानगरपालिका–४ का दुई "
+       },
+       {
+        "t": "होटल",
+        "hl": true,
+        "at": 0.357
+       },
+       {
+        "t": " र वडा नम्बर ११ को थानाभर्याङ क्षेत्रका "
+       },
+       {
+        "t": "ग्यारेजमा निरीक्षण",
+        "hl": true,
+        "at": 0.65
+       },
+       {
+        "t": " गरेको थियो।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "place": "मकवानपुर",
+   "headline": "उद्धार गरिएका सबै बालबालिकालाई संरक्षण र थप व्यवस्थापनका लागि बाल हेल्पलाइन मकवानपुरमा हस्तान्तरण गरिएको प्रमुख जिल्ला अधिकारी वसन्त अधिकारीले बताए।",
+   "type": "place",
+   "vo": "उद्धार गरिएका सबै बालबालिकालाई संरक्षण र थप व्यवस्थापनका लागि बाल हेल्पलाइन मकवानपुरमा हस्तान्तरण गरिएको प्रमुख जिल्ला अधिकारी वसन्त अधिकारीले बताए।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_b0ef0a_04_60fdee.png",
+    "anim": {
+     "kind": "place",
+     "place": {
+      "places": [
+       {
+        "ne": "मकवानपुर",
+        "sub": "",
+        "focus": true,
+        "at": 0.332
+       }
+      ]
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "p0": 116
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "संयुक्त अनुगमन टोली",
+   "points": [
+    "अनुगमनमा जिल्ला प्रशासन कार्यालय"
+   ],
+   "km_default": true,
+   "vo": "अनुगमनमा जिल्ला प्रशासन कार्यालय, हेटौँडा उपमहानगरपालिका, सिविन मकवानपुर, श्रम कार्यालय, जिल्ला प्रहरी कार्यालय र सञ्चारकर्मी सहभागी थिए।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_b0ef0a_05_0e419e.png",
+    "anim": {
+     "kind": "place",
+     "place": {
+      "places": [
+       {
+        "ne": "मकवानपुर",
+        "sub": "",
+        "focus": true,
+        "at": 0.307
+       }
+      ]
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "p0": 116
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "अनुगमन जारी रहने",
+   "points": [
+    "बालश्रम न्यूनीकरण तथा बालअधिकार संरक्षणका लागि यस्तो"
+   ],
+   "km_default": true,
+   "vo": "बालश्रम न्यूनीकरण तथा बालअधिकार संरक्षणका लागि यस्तो संयुक्त अनुगमन आगामी दिनमा पनि जारी रहने प्रजिअ अधिकारीले बताए।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_b0ef0a_06_be2153.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "अनुगमन",
+        "key": true,
+        "at": 0.344
+       },
+       {
+        "t": "जारी",
+        "key": false,
+        "at": 0.451
+       },
+       {
+        "t": "रहने",
+        "key": false,
+        "at": 0.486
+       }
+      ],
+      "icon": "star",
+      "at": 0.344
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "बालश्रम रोक्न यस्तो अनुगमन कति प्रभावकारी हुन्छ?",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "बालश्रम रोक्न यस्तो अनुगमन कति प्रभावकारी हुन्छ? कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "2e70305b1a7488aab424555c4dd1c6b9bbdfd442b821d30172044969d82d8771",
+  "plan_hash": "85cdd6da1d8c7bf8ea122e4fe39f48b8b1249d8a26dcced28b97e84bea0a6531",
+  "selected": [
+   "main:hook",
+   "strip:place",
+   "main:scale",
+   "strip:stat",
+   "main:points_plain",
+   "strip:evidence",
+   "main:place",
+   "strip:place",
+   "main:points_plain",
+   "strip:place",
+   "main:points_plain",
+   "strip:phrase",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:bignum",
+   "main:engage",
+   "main:hook",
+   "main:place",
+   "main:points_plain",
+   "main:scale",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:place",
+   "strip:stat"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "place",
+    "score": 185.738,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence",
+     "strip:place"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 2,
+    "selected_main": "scale",
+    "selected_strip": "stat",
+    "score": 147.876,
+    "reason": [
+     "narrated quantity, non-counting",
+     "narrated quantity"
+    ],
+    "penalties": [
+     "duplicate emphasis"
+    ],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "main:scale",
+     "strip:evidence",
+     "strip:phrase",
+     "strip:stat"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "number",
+       "text": "१८ वर्ष",
+       "start": 97,
+       "end": 104
+      },
+      {
+       "field": "headline",
+       "text": "जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए",
+       "start": 0,
+       "end": 150
+      }
+     ],
+     "strip": [
+      {
+       "field": "value",
+       "text": "१८ वर्ष",
+       "start": 97,
+       "end": 104
+      },
+      {
+       "field": "label",
+       "text": "जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए",
+       "start": 0,
+       "end": 150
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 105.156,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 4,
+    "selected_main": "place",
+    "selected_strip": "place",
+    "score": 148.594,
+    "reason": [
+     "one explicit location",
+     "converter default strip"
+    ],
+    "penalties": [
+     "duplicate emphasis"
+    ],
+    "eligible": [
+     "main:place",
+     "main:points_plain",
+     "strip:evidence",
+     "strip:place"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "place",
+       "text": "मकवानपुर",
+       "start": 76,
+       "end": 84
+      },
+      {
+       "field": "headline",
+       "text": "उद्धार गरिएका सबै बालबालिकालाई संरक्षण र थप व्यवस्थापनका लागि बाल हेल्पलाइन मकवानपुरमा हस्तान्तरण गरिएको प्रमुख जिल्ला अधिकारी वसन्त अधिकारीले बताए।",
+       "start": 0,
+       "end": 148
+      }
+     ],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "place",
+    "score": 121.398,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:place"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 6,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.171,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 7,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:date": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:calendar": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:units": "source structure absent or extractor could not prove required meaning",
+   "strip:waffle": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:schedule": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "9e04bb423b450c00d69284a11bd9cf43cfc86b559f9d45725dea30d0513e507a"
+ }
+}

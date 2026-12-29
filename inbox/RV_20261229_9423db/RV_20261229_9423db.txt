@@ -1,0 +1,350 @@
+REVIEW ID: RV_20261229_9423db
+TOPIC: प्रतिनिधिसभाको विशेष बैठक आज ११ बजे, तीन जरुरी सार्वजनिक महत्वका प्रस्ताव
+MODEL: assistant_draft
+STORY ID: ST_aca044b905
+DATE: 2026-12-29T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.ratopati.com/story/614825/the-house-of-representatives-is-meeting-here-is-the-agenda
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ। बैठकमा हिमालमा जलवायु परिवर्तन तथा भोटेकोसी–त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिको कार्यावधि थप्ने प्रस्ताव प्रस्तुत हुनेछ। सांसद पद्मा कुमारी अर्यालले राष्ट्रियताको संवर्द्धन र प्रधानमन्त्रीलाई संसद्प्रति जवाफदेही बनाउने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछिन्। सांसद निश्कल राईले अध्यादेशलाई नै नियमित कानुन बनाएर शासन गर्ने प्रवृत्ति अन्त्य गर्ने विषयमा प्रस्ताव राख्नेछन्। सांसद प्रमेश कुमार हमालले विधिको शासन र राज्य शक्तिको दुरुपयोग रोक्ने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछन्। प्रस्तावहरूमा युवराज दुलाल, आरेन राई, खडकबहादुर बुढा, गुरुप्रसाद बराल र परशुराम तामाङलगायतका सांसदले समर्थन गर्नेछन्। संसद् सचिवालयका अनुसार यही कार्यसूचीका साथ बैठक बिहान ११ बजे सुरु हुनेछ।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "आज ११ बजे प्रतिनिधिसभा बैठक"
+    },
+    "caption_text": "आज ११ बजे प्रतिनिधिसभा बैठक",
+    "big_hook_text": "आज ११ बजे प्रतिनिधिसभा बैठक",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "विशेष समितिको कार्यावधि थपिँदै"
+    },
+    "caption_text": "विशेष समितिको कार्यावधि थपिँदै",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "अर्यालको प्रस्ताव : जवाफदेही"
+    },
+    "caption_text": "अर्यालको प्रस्ताव : जवाफदेही",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "राई : अध्यादेश शासन अन्त्य"
+    },
+    "caption_text": "राई : अध्यादेश शासन अन्त्य",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "हमाल : विधिको शासन"
+    },
+    "caption_text": "हमाल : विधिको शासन",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "समर्थन गर्ने सांसदहरू"
+    },
+    "caption_text": "समर्थन गर्ने सांसदहरू",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 7,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "कार्यसूची यही, बैठक ११ बजे"
+    },
+    "caption_text": "कार्यसूची यही, बैठक ११ बजे",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261229_9423db",
+  "story_id": "ST_aca044b905",
+  "comment_prompt": "आजको संसद् बैठकको कार्यसूचीबारे तपाईंको धारणा के छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 29 against Ratopati, Khabarhub, News of Nepal and the Parliament Secretariat sitting page: special House sitting at 11:00, committee-term extension plus three urgent public-importance proposals (Aryal, Nishkal Rai, Pramesh Kumar Hamal). Only the agenda as published by the Secretariat is stated; no outcome is claimed because the sitting has not happened. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+तीन जरुरी प्रस्तावका साथ प्रतिनिधिसभा बैठक
+
+--- PINNED COMMENT (Nepali question) ---
+आजको संसद् बैठकको कार्यसूचीबारे तपाईंको धारणा के छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "आज ११ बजे प्रतिनिधिसभा बैठक"
+    }
+  },
+  {
+    "text": "बैठकमा हिमालमा जलवायु परिवर्तन तथा भोटेकोसी–त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिको कार्यावधि थप्ने प्रस्ताव प्रस्तुत हुनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "विशेष समितिको कार्यावधि थपिँदै"
+    }
+  },
+  {
+    "text": "सांसद पद्मा कुमारी अर्यालले राष्ट्रियताको संवर्द्धन र प्रधानमन्त्रीलाई संसद्प्रति जवाफदेही बनाउने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछिन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "अर्यालको प्रस्ताव : जवाफदेही"
+    }
+  },
+  {
+    "text": "सांसद निश्कल राईले अध्यादेशलाई नै नियमित कानुन बनाएर शासन गर्ने प्रवृत्ति अन्त्य गर्ने विषयमा प्रस्ताव राख्नेछन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "राई : अध्यादेश शासन अन्त्य"
+    }
+  },
+  {
+    "text": "सांसद प्रमेश कुमार हमालले विधिको शासन र राज्य शक्तिको दुरुपयोग रोक्ने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "हमाल : विधिको शासन"
+    }
+  },
+  {
+    "text": "प्रस्तावहरूमा युवराज दुलाल, आरेन राई, खडकबहादुर बुढा, गुरुप्रसाद बराल र परशुराम तामाङलगायतका सांसदले समर्थन गर्नेछन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "समर्थन गर्ने सांसदहरू"
+    }
+  },
+  {
+    "text": "संसद् सचिवालयका अनुसार यही कार्यसूचीका साथ बैठक बिहान ११ बजे सुरु हुनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 7,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "कार्यसूची यही, बैठक ११ बजे"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: आज ११ बजे प्रतिनिधिसभा बैठक"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: विशेष समितिको कार्यावधि थपिँदै"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: अर्यालको प्रस्ताव : जवाफदेही"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: राई : अध्यादेश शासन अन्त्य"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: हमाल : विधिको शासन"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: समर्थन गर्ने सांसदहरू"
+  },
+  {
+    "line_id": 7,
+    "shot": "text plate: कार्यसूची यही, बैठक ११ बजे"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "प्रतिनिधिसभाको विशेष बैठक आज ११ बजे, तीन जरुरी सार्वजनिक महत्वका प्रस्ताव",
+  "youtube_description": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "youtube_tags": [
+    "नेपाल समाचार",
+    "प्रतिनिधिसभा",
+    "संसद",
+    "राजनीति"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Parliament",
+    "#NepalPolitics",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "instagram_caption": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "facebook_post": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "threads_post": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "linkedin_post": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ। #NepalNews #Parliament #NepalPolitics #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Ratopati: Dec 29, 2026. https://www.ratopati.com/story/614825/the-house-of-representatives-is-meeting-here-is-the-agenda
+Khabarhub: Dec 29, 2026. https://khabarhub.com/2026/29/1062881/
+News of Nepal: Dec 29, 2026. https://www.newsofnepal.com/ (special session, three urgent proposals)
+Parliament of Nepal, House sitting 2083-09-14 (sitting 03): https://digital.parliament.gov.np/baithak-detail/20294fdc-b509-4871-b920-776b7318d419

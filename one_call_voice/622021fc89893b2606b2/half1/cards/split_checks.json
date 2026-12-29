@@ -1,0 +1,70 @@
+{
+  "master_sha256": "1e127e64145ade04d78227cb09803eb23c2bdbf1a8919c54a747c9c7906ea757",
+  "cuts_sec": [
+    8.651708333333334,
+    21.409791666666667,
+    35.11816666666667
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 8.652,
+      "duration_sec": 8.652,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "बैठकमा हिमालमा जलवायु परिवर्तन तथा भोटेकोसी–त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिको कार्यावधि थप्ने प्रस्ताव प्रस्तुत हुनेछ।",
+      "master_start_sec": 8.652,
+      "master_end_sec": 21.41,
+      "duration_sec": 12.758,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "सांसद पद्मा कुमारी अर्यालले राष्ट्रियताको संवर्द्धन र प्रधानमन्त्रीलाई संसद्प्रति जवाफदेही बनाउने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछिन्।",
+      "master_start_sec": 21.41,
+      "master_end_sec": 35.118,
+      "duration_sec": 13.708,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 4,
+      "expected_text": "सांसद निश्कल राईले अध्यादेशलाई नै नियमित कानुन बनाएर शासन गर्ने प्रवृत्ति अन्त्य गर्ने विषयमा प्रस्ताव राख्नेछन्।",
+      "master_start_sec": 35.118,
+      "master_end_sec": 45.571,
+      "duration_sec": 10.453,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

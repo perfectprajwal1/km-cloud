@@ -1,0 +1,718 @@
+{
+ "id": "RV_20261229_9423db",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "आजको संसद् बैठकको कार्यसूचीबारे तपाईंको धारणा के छ?",
+ "pinned_comment": "आजको संसद् बैठकको कार्यसूचीबारे तपाईंको धारणा के छ?",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "आज ११ बजे प्रतिनिधिसभा बैठक",
+   "sub": "",
+   "km_default": true,
+   "vo": "संघीय संसद् प्रतिनिधिसभाको विशेष बैठक आज बिहान ११ बजे सिंहदरबारमा बस्दै छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_9423db_01_9c4f87.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "संघीय संसद् "
+       },
+       {
+        "t": "प्रतिनिधिसभाको",
+        "hl": true,
+        "at": 0.18
+       },
+       {
+        "t": " विशेष "
+       },
+       {
+        "t": "बैठक",
+        "hl": true,
+        "at": 0.407
+       },
+       {
+        "t": " आज बिहान ११ बजे सिंहदरबारमा बस्दै छ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "विशेष समितिको कार्यावधि थपिँदै",
+   "points": [
+    "बैठकमा हिमालमा जलवायु परिवर्तन तथा भोटेकोसी–त्रिशूली"
+   ],
+   "km_default": true,
+   "vo": "बैठकमा हिमालमा जलवायु परिवर्तन तथा भोटेकोसी–त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिको कार्यावधि थप्ने प्रस्ताव प्रस्तुत हुनेछ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_9423db_02_1546b4.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "विशेष",
+        "key": false,
+        "at": 0.372
+       },
+       {
+        "t": "समितिको",
+        "key": true,
+        "at": 0.407
+       },
+       {
+        "t": "कार्यावधि",
+        "key": false,
+        "at": 0.442
+       },
+       {
+        "t": "थपिँदै",
+        "key": false,
+        "at": 0.6
+       }
+      ],
+      "icon": "calendar",
+      "at": 0.372
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 94
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>",
+      "calendar": "<rect pathLength=\"1\" x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path pathLength=\"1\" d=\"M3 10h18M8 3v4M16 3v4\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "अर्यालको प्रस्ताव : जवाफदेही",
+   "points": [
+    "सांसद पद्मा कुमारी अर्यालले राष्ट्रियताको संवर्द्धन र"
+   ],
+   "km_default": true,
+   "vo": "सांसद पद्मा कुमारी अर्यालले राष्ट्रियताको संवर्द्धन र प्रधानमन्त्रीलाई संसद्प्रति जवाफदेही बनाउने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछिन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_9423db_03_ab6bfd.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "सांसद पद्मा कुमारी "
+       },
+       {
+        "t": "अर्यालले",
+        "hl": true,
+        "at": 0.147
+       },
+       {
+        "t": " राष्ट्रियताको संवर्द्धन र प्रधानमन्त्रीलाई संसद्प्रति "
+       },
+       {
+        "t": "जवाफदेही",
+        "hl": true,
+        "at": 0.468
+       },
+       {
+        "t": " बनाउने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछिन्।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "राई : अध्यादेश शासन अन्त्य",
+   "points": [
+    "सांसद निश्कल राईले अध्यादेशलाई नै नियमित कानुन बनाएर शासन"
+   ],
+   "km_default": true,
+   "vo": "सांसद निश्कल राईले अध्यादेशलाई नै नियमित कानुन बनाएर शासन गर्ने प्रवृत्ति अन्त्य गर्ने विषयमा प्रस्ताव राख्नेछन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_9423db_04_81f4ce.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "राई",
+        "key": false,
+        "at": 0.122
+       },
+       {
+        "t": ":",
+        "key": false,
+        "at": 0.195
+       },
+       {
+        "t": "अध्यादेश",
+        "key": true,
+        "at": 0.23
+       },
+       {
+        "t": "शासन",
+        "key": false,
+        "at": 0.313
+       },
+       {
+        "t": "अन्त्य",
+        "key": false,
+        "at": 0.414
+       }
+      ],
+      "icon": "law",
+      "at": 0.122
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>",
+      "law": "<path pathLength=\"1\" d=\"M12 3v18M7 21h10M5 7h14\"/><path pathLength=\"1\" d=\"M5 7l-3 6a3 3 0 006 0z\"/><path pathLength=\"1\" d=\"M19 7l-3 6a3 3 0 006 0z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "हमाल : विधिको शासन",
+   "points": [
+    "सांसद प्रमेश कुमार हमालले विधिको शासन र राज्य शक्तिको"
+   ],
+   "km_default": true,
+   "vo": "सांसद प्रमेश कुमार हमालले विधिको शासन र राज्य शक्तिको दुरुपयोग रोक्ने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_9423db_05_16864f.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "सांसद प्रमेश कुमार "
+       },
+       {
+        "t": "हमालले विधिको शासन",
+        "hl": true,
+        "at": 0.169
+       },
+       {
+        "t": " र राज्य शक्तिको दुरुपयोग रोक्ने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछन्।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "समर्थन गर्ने सांसदहरू",
+   "points": [
+    "प्रस्तावहरूमा युवराज दुलाल"
+   ],
+   "km_default": true,
+   "vo": "प्रस्तावहरूमा युवराज दुलाल, आरेन राई, खडकबहादुर बुढा, गुरुप्रसाद बराल र परशुराम तामाङलगायतका सांसदले समर्थन गर्नेछन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_9423db_06_1529f4.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "समर्थन",
+        "key": false,
+        "at": 0.526
+       },
+       {
+        "t": "गर्ने",
+        "key": false,
+        "at": 0.561
+       },
+       {
+        "t": "सांसदहरू",
+        "key": true,
+        "at": 0.6
+       }
+      ],
+      "icon": "star",
+      "at": 0.526
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "kicker": "",
+   "headline": "",
+   "steps": [
+    {
+     "date": "बिहान ११ बजे",
+     "text": "संसद् सचिवालयका अनुसार यही कार्यसूचीका साथ बैठक बिहान ११ बजे सुरु हुनेछ"
+    }
+   ],
+   "type": "next",
+   "vo": "संसद् सचिवालयका अनुसार यही कार्यसूचीका साथ बैठक बिहान ११ बजे सुरु हुनेछ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_9423db_07_0317ab.png",
+    "anim": {
+     "kind": "schedule",
+     "schedule": {
+      "start": "बिहान ११ बजे",
+      "startAt": 0.583,
+      "at": 0.583
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "आजको संसद् बैठकको कार्यसूचीबारे तपाईंको धारणा के छ?",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "आजको संसद् बैठकको कार्यसूचीबारे तपाईंको धारणा के छ? कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "34897f54925d88cf267a8901abe25401405f334cf0fc348e60eabc3fa08fed0e",
+  "plan_hash": "cf49bf3e43383635aed01ab835768f1ff1aed39f1571ddba3fc62376984b5979",
+  "selected": [
+   "main:hook",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:next",
+   "strip:schedule",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:engage",
+   "main:hook",
+   "main:next",
+   "main:points_plain",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:quote",
+   "strip:schedule"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "evidence",
+    "score": 161.496,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": true,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 2,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 105.171,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 97.156,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 4,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.171,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 97.156,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 6,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.171,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 7,
+    "selected_main": "next",
+    "selected_strip": "schedule",
+    "score": 193.088,
+    "reason": [
+     "explicit clock time/action pairs",
+     "one narrated clock marker, not an invented event interval"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:next",
+     "main:points_plain",
+     "strip:evidence",
+     "strip:quote",
+     "strip:schedule"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "date",
+       "text": "बिहान ११ बजे",
+       "start": 48,
+       "end": 60
+      },
+      {
+       "field": "text",
+       "text": "संसद् सचिवालयका अनुसार यही कार्यसूचीका साथ बैठक बिहान ११ बजे सुरु हुनेछ",
+       "start": 0,
+       "end": 71
+      }
+     ],
+     "strip": [
+      {
+       "field": "start",
+       "text": "बिहान ११ बजे",
+       "start": 48,
+       "end": 60
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": true,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:quote": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 8,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:bignum": "source structure absent or extractor could not prove required meaning",
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:date": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:scale": "source structure absent or extractor could not prove required meaning",
+   "strip:stat": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:place": "source structure absent or extractor could not prove required meaning",
+   "strip:calendar": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:units": "source structure absent or extractor could not prove required meaning",
+   "strip:waffle": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "27befe1a250a1947f3cbca5338ca4d8cc2b2ce54bf81c78baaf821d774acbb80"
+ }
+}

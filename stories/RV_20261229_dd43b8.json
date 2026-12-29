@@ -1,0 +1,620 @@
+{
+ "id": "RV_20261229_dd43b8",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "बाढीपीडित ऋणीका लागि यो सुविधा पर्याप्त छ कि छैन?",
+ "pinned_comment": "बाढीपीडित ऋणीका लागि यो सुविधा पर्याप्त छ कि छैन?",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "बाढीपीडितको कर्जा खराब वर्गमा पर्ने छैन",
+   "sub": "",
+   "km_default": true,
+   "vo": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_dd43b8_01_054449.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको "
+       },
+       {
+        "t": "कर्जा",
+        "hl": true,
+        "at": 0.426
+       },
+       {
+        "t": " २०८५ असार मसान्तसम्म "
+       },
+       {
+        "t": "खराब वर्गमा नपर्ने",
+        "hl": true,
+        "at": 0.608
+       },
+       {
+        "t": " व्यवस्था गरेको छ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "डेढ वर्ष थप सुविधा",
+   "points": [
+    "यसले बाढी प्रभावित ऋणीको कर्जा खराब हुने अवधि करिब डेढ वर्ष"
+   ],
+   "km_default": true,
+   "vo": "यसले बाढी प्रभावित ऋणीको कर्जा खराब हुने अवधि करिब डेढ वर्ष थप भएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_dd43b8_02_3004cf.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "डेढ",
+        "key": false,
+        "at": 0.453
+       },
+       {
+        "t": "वर्ष",
+        "key": false,
+        "at": 0.488
+       },
+       {
+        "t": "थप",
+        "key": false,
+        "at": 0.523
+       },
+       {
+        "t": "सुविधा",
+        "key": true,
+        "at": 0.6
+       }
+      ],
+      "icon": "water",
+      "at": 0.453
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>",
+      "water": "<path pathLength=\"1\" d=\"M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z\"/><path pathLength=\"1\" d=\"M9 15a3 3 0 003 3\"/>"
+     }
+    }
+   }
+  },
+  {
+   "number": "२० प्रतिशत",
+   "headline": "बाढी प्रभावित ऋणीलाई सुरक्षणले नखामेको कर्जामा अतिरिक्त २० प्रतिशत कर्जा नोक्सानी व्यवस्था र सूक्ष्म निगरानी वर्गको छुट दिइएको छ",
+   "sub": "",
+   "type": "scale",
+   "vo": "बाढी प्रभावित ऋणीलाई सुरक्षणले नखामेको कर्जामा अतिरिक्त २० प्रतिशत कर्जा नोक्सानी व्यवस्था र सूक्ष्म निगरानी वर्गको छुट दिइएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_dd43b8_03_87ba63.png",
+    "anim": {
+     "kind": "waffle",
+     "waffle": {
+      "pct": 20.0,
+      "label": "बाढी प्रभावित ऋणीलाई सुरक्षणले नखामेको कर्जामा अतिरिक्त २० प्रतिशत कर्जा नोक्सानी व्यवस्था र सूक्ष्म निगरानी वर्गको छुट दिइएको छ",
+      "at": 0.24,
+      "layout": {
+       "x0": 110,
+       "y0": 115,
+       "cell": 36,
+       "gap": 6
+      }
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "label": 38
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "८०% ऋण मूल्य अनुपात",
+   "points": [
+    "पूर्ण रूपमा क्षति भएका वा बगाएर हराएका सवारीसाधनधनीलाई सोही"
+   ],
+   "km_default": true,
+   "vo": "पूर्ण रूपमा क्षति भएका वा बगाएर हराएका सवारीसाधनधनीलाई सोही प्रयोजनको कर्जा दिँदा ऋण मूल्य अनुपात ८० प्रतिशतसम्म कायम गर्न सकिने व्यवस्था छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_dd43b8_04_7936d5.png",
+    "anim": {
+     "kind": "waffle",
+     "waffle": {
+      "pct": 80.0,
+      "label": "ऋण मूल्य अनुपात",
+      "at": 0.362,
+      "layout": {
+       "x0": 110,
+       "y0": 115,
+       "cell": 36,
+       "gap": 6
+      }
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "label": 72
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "जमानीमा कडाइ",
+   "points": [
+    "व्यक्तिगत वा संस्थागत जमानीमा कर्जा दिँदा जमानी रकम बराबरको"
+   ],
+   "km_default": true,
+   "vo": "व्यक्तिगत वा संस्थागत जमानीमा कर्जा दिँदा जमानी रकम बराबरको अन्य दाबी नलाग्ने सम्पत्तिको विवरण अनिवार्य रूपमा लिनुपर्ने केन्द्रीय बैंकले जनाएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_dd43b8_05_b32b94.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "व्यक्तिगत वा संस्थागत "
+       },
+       {
+        "t": "जमानीमा",
+        "hl": true,
+        "at": 0.171
+       },
+       {
+        "t": " कर्जा दिँदा जमानी रकम बराबरको अन्य दाबी नलाग्ने सम्पत्तिको विवरण अनिवार्य रूपमा लिनुपर्ने केन्द्रीय बैंकले जनाएको छ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "सहुलियत र छुट",
+   "points": [
+    "राष्ट्र बैंकले बाढी प्रभावितलाई सहुलियत र छुट दिने क्रममा"
+   ],
+   "km_default": true,
+   "vo": "राष्ट्र बैंकले बाढी प्रभावितलाई सहुलियत र छुट दिने क्रममा यो व्यवस्था गरेको हो।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261229_dd43b8_06_b92413.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "सहुलियत",
+        "key": true,
+        "at": 0.279
+       },
+       {
+        "t": "र",
+        "key": false,
+        "at": 0.333
+       },
+       {
+        "t": "छुट",
+        "key": false,
+        "at": 0.368
+       }
+      ],
+      "icon": "water",
+      "at": 0.279
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>",
+      "water": "<path pathLength=\"1\" d=\"M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z\"/><path pathLength=\"1\" d=\"M9 15a3 3 0 003 3\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "बाढीपीडित ऋणीका लागि यो सुविधा पर्याप्त छ कि छैन?",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "बाढीपीडित ऋणीका लागि यो सुविधा पर्याप्त छ कि छैन? कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "8a37924e2bb246870da9c41242cdd9ca13b92f6b6c2ba3092247b2523579dfdf",
+  "plan_hash": "ef1235b0f51384b0f37d585ae14e5aa247e0d902453b7a0457273d516b8a5d8c",
+  "selected": [
+   "main:hook",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:scale",
+   "strip:waffle",
+   "main:points_plain",
+   "strip:waffle",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:bignum",
+   "main:engage",
+   "main:hook",
+   "main:points_plain",
+   "main:scale",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:stat",
+   "strip:waffle"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "evidence",
+    "score": 161.496,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 2,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 105.171,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "scale",
+    "selected_strip": "waffle",
+    "score": 180.027,
+    "reason": [
+     "narrated quantity, non-counting",
+     "explicit percentage share"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "main:scale",
+     "strip:evidence",
+     "strip:stat",
+     "strip:waffle"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "number",
+       "text": "२० प्रतिशत",
+       "start": 56,
+       "end": 66
+      },
+      {
+       "field": "headline",
+       "text": "बाढी प्रभावित ऋणीलाई सुरक्षणले नखामेको कर्जामा अतिरिक्त २० प्रतिशत कर्जा नोक्सानी व्यवस्था र सूक्ष्म निगरानी वर्गको छुट दिइएको छ",
+       "start": 0,
+       "end": 128
+      }
+     ],
+     "strip": [
+      {
+       "field": "value",
+       "text": "२० प्रतिशत",
+       "start": 56,
+       "end": 66
+      },
+      {
+       "field": "label",
+       "text": "बाढी प्रभावित ऋणीलाई सुरक्षणले नखामेको कर्जामा अतिरिक्त २० प्रतिशत कर्जा नोक्सानी व्यवस्था र सूक्ष्म निगरानी वर्गको छुट दिइएको छ",
+       "start": 0,
+       "end": 128
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:stat": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 4,
+    "selected_main": "points_plain",
+    "selected_strip": "waffle",
+    "score": 127.764,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:waffle"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 97.156,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 6,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.171,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 7,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:date": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:place": "source structure absent or extractor could not prove required meaning",
+   "strip:calendar": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:units": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:schedule": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "90e5aebd2f74fb8b593121a1d5bca8ced04acfd8a5afd707b39a60c43dd89835"
+ }
+}

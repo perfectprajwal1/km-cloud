@@ -1,0 +1,309 @@
+REVIEW ID: RV_20261229_dd43b8
+TOPIC: रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असारसम्म खराब वर्गमा नपर्ने
+MODEL: assistant_draft
+STORY ID: ST_16c8a38a13
+DATE: 2026-12-29T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2086435/loans-of-borrowers-affected-by-rasuwa-bhoteko
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ। यसले बाढी प्रभावित ऋणीको कर्जा खराब हुने अवधि करिब डेढ वर्ष थप भएको छ। बाढी प्रभावित ऋणीलाई सुरक्षणले नखामेको कर्जामा अतिरिक्त २० प्रतिशत कर्जा नोक्सानी व्यवस्था र सूक्ष्म निगरानी वर्गको छुट दिइएको छ। पूर्ण रूपमा क्षति भएका वा बगाएर हराएका सवारीसाधनधनीलाई सोही प्रयोजनको कर्जा दिँदा ऋण मूल्य अनुपात ८० प्रतिशतसम्म कायम गर्न सकिने व्यवस्था छ। व्यक्तिगत वा संस्थागत जमानीमा कर्जा दिँदा जमानी रकम बराबरको अन्य दाबी नलाग्ने सम्पत्तिको विवरण अनिवार्य रूपमा लिनुपर्ने केन्द्रीय बैंकले जनाएको छ। राष्ट्र बैंकले बाढी प्रभावितलाई सहुलियत र छुट दिने क्रममा यो व्यवस्था गरेको हो।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "बाढीपीडितको कर्जा खराब वर्गमा पर्ने छैन"
+    },
+    "caption_text": "बाढीपीडितको कर्जा खराब वर्गमा पर्ने छैन",
+    "big_hook_text": "बाढीपीडितको कर्जा खराब वर्गमा पर्ने छैन",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "डेढ वर्ष थप सुविधा"
+    },
+    "caption_text": "डेढ वर्ष थप सुविधा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "२०% कर्जा नोक्सानी छुट"
+    },
+    "caption_text": "२०% कर्जा नोक्सानी छुट",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "८०% ऋण मूल्य अनुपात"
+    },
+    "caption_text": "८०% ऋण मूल्य अनुपात",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "जमानीमा कडाइ"
+    },
+    "caption_text": "जमानीमा कडाइ",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सहुलियत र छुट"
+    },
+    "caption_text": "सहुलियत र छुट",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261229_dd43b8",
+  "story_id": "ST_16c8a38a13",
+  "comment_prompt": "बाढीपीडित ऋणीका लागि यो सुविधा पर्याप्त छ कि छैन?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 28-29 against Onlinekhabar (the central bank directive), Ratopati and Drishti News: loans of Rasuwa-Bhotekoshi flood-affected borrowers stay out of the bad-debt class until end of Asar 2085, with a 20 percent extra loan-loss provision exemption on unprotected loans, a micro-watchlist exemption, and up to 80 percent loan-to-value for fully damaged or swept-away vehicles. No relief figure or borrower count is invented. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+बाढीपीडित ऋणीको कर्जा २०८५ असारसम्म सुरक्षित
+
+--- PINNED COMMENT (Nepali question) ---
+बाढीपीडित ऋणीका लागि यो सुविधा पर्याप्त छ कि छैन?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "बाढीपीडितको कर्जा खराब वर्गमा पर्ने छैन"
+    }
+  },
+  {
+    "text": "यसले बाढी प्रभावित ऋणीको कर्जा खराब हुने अवधि करिब डेढ वर्ष थप भएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "डेढ वर्ष थप सुविधा"
+    }
+  },
+  {
+    "text": "बाढी प्रभावित ऋणीलाई सुरक्षणले नखामेको कर्जामा अतिरिक्त २० प्रतिशत कर्जा नोक्सानी व्यवस्था र सूक्ष्म निगरानी वर्गको छुट दिइएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "२०% कर्जा नोक्सानी छुट"
+    }
+  },
+  {
+    "text": "पूर्ण रूपमा क्षति भएका वा बगाएर हराएका सवारीसाधनधनीलाई सोही प्रयोजनको कर्जा दिँदा ऋण मूल्य अनुपात ८० प्रतिशतसम्म कायम गर्न सकिने व्यवस्था छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "८०% ऋण मूल्य अनुपात"
+    }
+  },
+  {
+    "text": "व्यक्तिगत वा संस्थागत जमानीमा कर्जा दिँदा जमानी रकम बराबरको अन्य दाबी नलाग्ने सम्पत्तिको विवरण अनिवार्य रूपमा लिनुपर्ने केन्द्रीय बैंकले जनाएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "जमानीमा कडाइ"
+    }
+  },
+  {
+    "text": "राष्ट्र बैंकले बाढी प्रभावितलाई सहुलियत र छुट दिने क्रममा यो व्यवस्था गरेको हो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सहुलियत र छुट"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: बाढीपीडितको कर्जा खराब वर्गमा पर्ने छैन"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: डेढ वर्ष थप सुविधा"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: २०% कर्जा नोक्सानी छुट"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: ८०% ऋण मूल्य अनुपात"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: जमानीमा कडाइ"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: सहुलियत र छुट"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असारसम्म खराब वर्गमा नपर्ने",
+  "youtube_description": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ। #NepalNews #RastraBank #Rasuwa #khabarminutenepal",
+  "youtube_tags": [
+    "नेपाल समाचार",
+    "राष्ट्र बैंक",
+    "रसुवा",
+    "कर्जा"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#RastraBank",
+    "#Rasuwa",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ। #NepalNews #RastraBank #Rasuwa #khabarminutenepal",
+  "instagram_caption": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ। #NepalNews #RastraBank #Rasuwa #khabarminutenepal",
+  "facebook_post": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ। #NepalNews #RastraBank #Rasuwa #khabarminutenepal",
+  "threads_post": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ। #NepalNews #RastraBank #Rasuwa #khabarminutenepal",
+  "linkedin_post": "नेपाल राष्ट्र बैंकले रसुवा–भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असार मसान्तसम्म खराब वर्गमा नपर्ने व्यवस्था गरेको छ। #NepalNews #RastraBank #Rasuwa #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Onlinekhabar: Dec 28, 2026 (13 Poush, 19:52). https://www.onlinekhabar.com/2026/12/2086435/loans-of-borrowers-affected-by-rasuwa-bhoteko
+Ratopati: Dec 28, 2026. https://www.ratopati.com/story/614806/loans-of-those-affected-by-the-rasuwa-bhotekoshi-floods-will-not-fall-into-the-bad-category
+Drishti News: Dec 28, 2026. https://www.drishtinews.com/details/rasuva-bhotekoshi-badhi-prabhavit-rinilai-karja-kharab

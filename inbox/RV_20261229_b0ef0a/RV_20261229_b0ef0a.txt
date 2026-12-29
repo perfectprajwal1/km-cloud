@@ -1,0 +1,309 @@
+REVIEW ID: RV_20261229_b0ef0a
+TOPIC: हेटौँडाका होटल र ग्यारेजबाट सात बालश्रमिकको उद्धार
+MODEL: assistant_draft
+STORY ID: ST_c089e3692a
+DATE: 2026-12-29T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://lokaantar.com/story/336524/2026/12/28/current-affairs/child-labor-rescue-hetauda
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ। जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए। अनुगमन टोलीले हेटौँडा उपमहानगरपालिका–४ का दुई होटल र वडा नम्बर ११ को थानाभर्याङ क्षेत्रका ग्यारेजमा निरीक्षण गरेको थियो। उद्धार गरिएका सबै बालबालिकालाई संरक्षण र थप व्यवस्थापनका लागि बाल हेल्पलाइन मकवानपुरमा हस्तान्तरण गरिएको प्रमुख जिल्ला अधिकारी वसन्त अधिकारीले बताए। अनुगमनमा जिल्ला प्रशासन कार्यालय, हेटौँडा उपमहानगरपालिका, सिविन मकवानपुर, श्रम कार्यालय, जिल्ला प्रहरी कार्यालय र सञ्चारकर्मी सहभागी थिए। बालश्रम न्यूनीकरण तथा बालअधिकार संरक्षणका लागि यस्तो संयुक्त अनुगमन आगामी दिनमा पनि जारी रहने प्रजिअ अधिकारीले बताए।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "हेटौँडामा सात बालबालिका उद्धार"
+    },
+    "caption_text": "हेटौँडामा सात बालबालिका उद्धार",
+    "big_hook_text": "हेटौँडामा सात बालबालिका उद्धार",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "१८ वर्षमुनिका श्रममा"
+    },
+    "caption_text": "१८ वर्षमुनिका श्रममा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "दुई होटल र ग्यारेजमा निरीक्षण"
+    },
+    "caption_text": "दुई होटल र ग्यारेजमा निरीक्षण",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "बाल हेल्पलाइनमा हस्तान्तरण"
+    },
+    "caption_text": "बाल हेल्पलाइनमा हस्तान्तरण",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "संयुक्त अनुगमन टोली"
+    },
+    "caption_text": "संयुक्त अनुगमन टोली",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "अनुगमन जारी रहने"
+    },
+    "caption_text": "अनुगमन जारी रहने",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261229_b0ef0a",
+  "story_id": "ST_c089e3692a",
+  "comment_prompt": "बालश्रम रोक्न यस्तो अनुगमन कति प्रभावकारी हुन्छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 28-29 against Lokaantar, Ratopati and Himalaya Times: seven children under 18 rescued during a joint market and labour monitoring led by the Makwanpur district administration on Monday, from two hotels in Hetauda-4 and garages in ward 11 Thanabharyang, handed to Child Helpline Makwanpur. No accused is named and no case outcome is claimed. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+हेटौँडामा बालश्रमविरुद्ध संयुक्त अनुगमन
+
+--- PINNED COMMENT (Nepali question) ---
+बालश्रम रोक्न यस्तो अनुगमन कति प्रभावकारी हुन्छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "हेटौँडामा सात बालबालिका उद्धार"
+    }
+  },
+  {
+    "text": "जिल्ला प्रशासन कार्यालय मकवानपुरको नेतृत्वमा सोमबार गरिएको संयुक्त बजार तथा श्रम अनुगमनका क्रममा १८ वर्षमुनिका सात बालबालिका श्रममा संलग्न भेटिएका थिए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "१८ वर्षमुनिका श्रममा"
+    }
+  },
+  {
+    "text": "अनुगमन टोलीले हेटौँडा उपमहानगरपालिका–४ का दुई होटल र वडा नम्बर ११ को थानाभर्याङ क्षेत्रका ग्यारेजमा निरीक्षण गरेको थियो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "दुई होटल र ग्यारेजमा निरीक्षण"
+    }
+  },
+  {
+    "text": "उद्धार गरिएका सबै बालबालिकालाई संरक्षण र थप व्यवस्थापनका लागि बाल हेल्पलाइन मकवानपुरमा हस्तान्तरण गरिएको प्रमुख जिल्ला अधिकारी वसन्त अधिकारीले बताए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "बाल हेल्पलाइनमा हस्तान्तरण"
+    }
+  },
+  {
+    "text": "अनुगमनमा जिल्ला प्रशासन कार्यालय, हेटौँडा उपमहानगरपालिका, सिविन मकवानपुर, श्रम कार्यालय, जिल्ला प्रहरी कार्यालय र सञ्चारकर्मी सहभागी थिए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "संयुक्त अनुगमन टोली"
+    }
+  },
+  {
+    "text": "बालश्रम न्यूनीकरण तथा बालअधिकार संरक्षणका लागि यस्तो संयुक्त अनुगमन आगामी दिनमा पनि जारी रहने प्रजिअ अधिकारीले बताए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "अनुगमन जारी रहने"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: हेटौँडामा सात बालबालिका उद्धार"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: १८ वर्षमुनिका श्रममा"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: दुई होटल र ग्यारेजमा निरीक्षण"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: बाल हेल्पलाइनमा हस्तान्तरण"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: संयुक्त अनुगमन टोली"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: अनुगमन जारी रहने"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "हेटौँडाका होटल र ग्यारेजबाट सात बालश्रमिकको उद्धार",
+  "youtube_description": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ। #NepalNews #ChildLabour #Hetauda #khabarminutenepal",
+  "youtube_tags": [
+    "नेपाल समाचार",
+    "बालश्रम",
+    "हेटौँडा",
+    "बालअधिकार"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#ChildLabour",
+    "#Hetauda",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ। #NepalNews #ChildLabour #Hetauda #khabarminutenepal",
+  "instagram_caption": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ। #NepalNews #ChildLabour #Hetauda #khabarminutenepal",
+  "facebook_post": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ। #NepalNews #ChildLabour #Hetauda #khabarminutenepal",
+  "threads_post": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ। #NepalNews #ChildLabour #Hetauda #khabarminutenepal",
+  "linkedin_post": "मकवानपुरको हेटौँडास्थित होटल तथा ग्यारेजमा काम गरिरहेका सात बालबालिकाको उद्धार गरिएको छ। #NepalNews #ChildLabour #Hetauda #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Lokaantar: Dec 28, 2026 (13 Poush). https://lokaantar.com/story/336524/2026/12/28/current-affairs/child-labor-rescue-hetauda
+Ratopati: Dec 28, 2026. https://www.ratopati.com/story/614816/seven-child-laborers-rescued-from-hetauda-hotel-and-garage
+Himalaya Times: Dec 28, 2026. https://ehimalayatimes.com/2026/12/506218/

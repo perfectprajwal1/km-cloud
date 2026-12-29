@@ -1,0 +1,70 @@
+{
+  "master_sha256": "3a406a82470135703b2612ae8bd643cb95d56b18be35b5c8089c2b9031414ce4",
+  "cuts_sec": [
+    10.552916666666667,
+    21.886291666666665,
+    29.373541666666668
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "सांसद प्रमेश कुमार हमालले विधिको शासन र राज्य शक्तिको दुरुपयोग रोक्ने विषयमा जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गर्नेछन्।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 10.553,
+      "duration_sec": 10.553,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "प्रस्तावहरूमा युवराज दुलाल, आरेन राई, खडकबहादुर बुढा, गुरुप्रसाद बराल र परशुराम तामाङलगायतका सांसदले समर्थन गर्नेछन्।",
+      "master_start_sec": 10.553,
+      "master_end_sec": 21.886,
+      "duration_sec": 11.333,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "संसद् सचिवालयका अनुसार यही कार्यसूचीका साथ बैठक बिहान ११ बजे सुरु हुनेछ।",
+      "master_start_sec": 21.886,
+      "master_end_sec": 29.374,
+      "duration_sec": 7.487,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 4,
+      "expected_text": "आजको संसद् बैठकको कार्यसूचीबारे तपाईंको धारणा के छ? कमेन्टमा भन्नुस्।",
+      "master_start_sec": 29.374,
+      "master_end_sec": 36.411,
+      "duration_sec": 7.037,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}
