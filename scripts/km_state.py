@@ -15,7 +15,11 @@ BRANCH = 'main'
 # on its own day; one that missed its day is dropped rather than posted stale.
 # 2026-12-28: RV_20261228_a2fb87 (parliamentary committee meetings of 28 Dec) was
 # built and saved to Drive but never published; owner's call was to drop it.
-PUBLISH_BLOCKED = {'RV_20261228_a2fb87'}
+PUBLISH_BLOCKED = {'RV_20261228_a2fb87',
+                   # 2026-12-29: the five 28 Dec reels posted everywhere except LinkedIn and are
+                   # day-old news; never retro-post them when the candidate order changes.
+                   'RV_20261228_48ba30','RV_20261228_69faa2','RV_20261228_00f9f3',
+                   'RV_20261228_91d9e8','RV_20261228_0dd0d0'}
 
 def git(*args, input=None, env=None, check=True):
     p = subprocess.run(['git', *args], cwd=ROOT, input=input, capture_output=True,
@@ -229,10 +233,14 @@ def publish_candidates():
         sid = obj.get('story_id','')
         if sid in PUBLISH_BLOCKED: continue
         if obj.get('publisher_version') not in ('5.7','5.8') or not re.fullmatch(r'[A-Za-z0-9_-]+',sid): continue
-        enabled = ('tiktok','youtube','linkedin') + (('facebook','instagram','threads') if os.environ.get('META_ENABLE','false').lower() == 'true' else ())
+        # LinkedIn has no connected channel any more (the last LinkedIn receipt is from an
+        # old reel), so counting it left every recent reel a permanent candidate and the
+        # five-slot cap then starved newer reels. Count only the platforms that still post.
+        enabled = ('tiktok','youtube') + (('facebook','instagram','threads') if os.environ.get('META_ENABLE','false').lower() == 'true' else ())
         if any(decode(read_at(head,'out/buffer_receipts/'+sid+'_'+n+'.json'),{}).get('state') not in ('accepted','pending','unknown','skipped') for n in enabled):
             ids.append(sid)
-    return sorted(ids)[:5]
+    # Newest first: a fresh reel must never queue behind older ones that can no longer finish.
+    return sorted(ids, reverse=True)[:5]
 
 def published_candidates():
     """Return proven fully accepted reels needing a success WhatsApp event.
