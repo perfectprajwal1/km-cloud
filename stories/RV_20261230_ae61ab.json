@@ -1,0 +1,722 @@
+{
+ "id": "RV_20261230_ae61ab",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "विशेष अधिवेशन अन्त्य भएपछि अब संसद्मा के अपेक्षा गर्नुहुन्छ?",
+ "pinned_comment": "विशेष अधिवेशन अन्त्य भएपछि अब संसद्मा के अपेक्षा गर्नुहुन्छ?",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "विशेष अधिवेशन अन्त्य",
+   "sub": "",
+   "km_default": true,
+   "vo": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261230_ae61ab_01_458620.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "विशेष",
+        "key": false,
+        "at": 0.391
+       },
+       {
+        "t": "अधिवेशन",
+        "key": true,
+        "at": 0.431
+       },
+       {
+        "t": "अन्त्य",
+        "key": false,
+        "at": 0.485
+       }
+      ],
+      "icon": "star",
+      "at": 0.391
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "राति १२ बजेदेखि लागू",
+   "points": [
+    "मन्त्रिपरिषद्को सिफारिसमा मंगलबार राति १२ बजेदेखि लागू हुने"
+   ],
+   "km_default": true,
+   "vo": "मन्त्रिपरिषद्को सिफारिसमा मंगलबार राति १२ बजेदेखि लागू हुने गरी संविधानको धारा ९३ को उपधारा २ बमोजिम अधिवेशन अन्त्य गरिएको राष्ट्रपति कार्यालयले जनाएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261230_ae61ab_02_c65e0c.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "मन्त्रिपरिषद्को सिफारिसमा मंगलबार "
+       },
+       {
+        "t": "राति",
+        "hl": true,
+        "at": 0.227
+       },
+       {
+        "t": " १२ "
+       },
+       {
+        "t": "बजेदेखि लागू",
+        "hl": true,
+        "at": 0.287
+       },
+       {
+        "t": " हुने गरी संविधानको धारा ९३ को उपधारा २ बमोजिम अधिवेशन अन्त्य गरिएको राष्ट्रपति कार्यालयले जनाएको छ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "month": "पुस",
+   "day": 20,
+   "headline": "राष्ट्रपतिले संविधानको धारा ९३ को उपधारा १ बमोजिम आगामी पुस २० गते सोमबार दिउँसो २ बजे संघीय संसद्का दुवै सदनको अधिवेशन आह्वान गरेका छन्।",
+   "weekday": "",
+   "type": "date",
+   "vo": "राष्ट्रपतिले संविधानको धारा ९३ को उपधारा १ बमोजिम आगामी पुस २० गते सोमबार दिउँसो २ बजे संघीय संसद्का दुवै सदनको अधिवेशन आह्वान गरेका छन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261230_ae61ab_03_5af643.png",
+    "anim": {
+     "kind": "calendar",
+     "calendar": {
+      "month": "पुस",
+      "head": "पुस · सोमबार",
+      "weekday": "सोमबार",
+      "days": [
+       "१७",
+       "१८",
+       "१९",
+       "२०",
+       "२१",
+       "२२",
+       "२३"
+      ],
+      "wds": [
+       "शुक्र",
+       "शनि",
+       "आइत",
+       "सोम",
+       "मंगल",
+       "बुध",
+       "बिही"
+      ],
+      "hi": 3,
+      "icon": "calendar",
+      "at": 0.234,
+      "layout": {
+       "x0": 80,
+       "cw": 120,
+       "gap": 13.33,
+       "top": 216,
+       "ch": 300,
+       "headY": 100
+      }
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "head": 62
+     },
+     "icons": {
+      "calendar": "<rect pathLength=\"1\" x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path pathLength=\"1\" d=\"M3 10h18M8 3v4M16 3v4\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "सिंहदरबारमा अधिवेशन",
+   "points": [
+    "अधिवेशन सिंहदरबारस्थित संघीय संसद् भवनमा बस्नेछ"
+   ],
+   "km_default": true,
+   "vo": "अधिवेशन सिंहदरबारस्थित संघीय संसद् भवनमा बस्नेछ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261230_ae61ab_04_74c7ec.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "अधिवेशन",
+        "key": false,
+        "at": 0.06
+       },
+       {
+        "t": "सिंहदरबारस्थित",
+        "key": true,
+        "at": 0.15
+       },
+       {
+        "t": "संघीय",
+        "key": false,
+        "at": 0.319
+       },
+       {
+        "t": "संसद्",
+        "key": false,
+        "at": 0.386
+       },
+       {
+        "t": "भवनमा",
+        "key": false,
+        "at": 0.454
+       },
+       {
+        "t": "बस्नेछ।",
+        "key": false,
+        "at": 0.521
+       }
+      ],
+      "icon": "star",
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 82
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "दुई छुट्टै विज्ञप्ति",
+   "points": [
+    "राष्ट्रपति कार्यालयका प्रवक्ता मदन कोइरालाले मंगलबार"
+   ],
+   "km_default": true,
+   "vo": "राष्ट्रपति कार्यालयका प्रवक्ता मदन कोइरालाले मंगलबार छुट्टाछुट्टै विज्ञप्ति जारी गरेका थिए।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261230_ae61ab_05_ecaedf.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "राष्ट्रपति कार्यालयका प्रवक्ता",
+        "hl": true,
+        "at": 0.05
+       },
+       {
+        "t": " मदन कोइरालाले मंगलबार छुट्टाछुट्टै विज्ञप्ति जारी गरेका थिए।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "मन्त्रिपरिषद्को सिफारिस",
+   "points": [
+    "मन्त्रिपरिषद्को मंगलबारको बैठकले अधिवेशन अन्त्य र नयाँ"
+   ],
+   "km_default": true,
+   "vo": "मन्त्रिपरिषद्को मंगलबारको बैठकले अधिवेशन अन्त्य र नयाँ अधिवेशन आह्वानको सिफारिस गरेको थियो।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261230_ae61ab_06_bc77d4.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "मन्त्रिपरिषद्को",
+        "hl": true,
+        "at": 0.05
+       },
+       {
+        "t": " मंगलबारको बैठकले अधिवेशन अन्त्य र नयाँ अधिवेशन आह्वानको "
+       },
+       {
+        "t": "सिफारिस",
+        "hl": true,
+        "at": 0.683
+       },
+       {
+        "t": " गरेको थियो।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "विशेष अधिवेशन अन्त्य भएपछि अब संसद्मा के अपेक्षा गर्नुहुन्छ?",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "विशेष अधिवेशन अन्त्य भएपछि अब संसद्मा के अपेक्षा गर्नुहुन्छ? कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "6faa497255c9d7ae1cacd6d4cba9168ac12952d9c2f4c871b7e82aad20cb1e13",
+  "plan_hash": "8cf72441886727c45f7a79ed195ce423e00ed18ce40f282bf1ba7a2f5275298e",
+  "selected": [
+   "main:hook",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:date",
+   "strip:calendar",
+   "main:points_plain",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:evidence",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:date",
+   "main:engage",
+   "main:hook",
+   "main:points_plain",
+   "strip:calendar",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:schedule"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "phrase",
+    "score": 161.508,
+    "reason": [
+     "converter default card",
+     "literal short statement, no inferred relationship"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "text",
+       "text": "विशेष अधिवेशन अन्त्य",
+       "start": 49,
+       "end": 69
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 2,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 105.156,
+    "reason": [
+     "converter default card",
+     "literal narration with emphasis"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "t",
+       "text": "मन्त्रिपरिषद्को सिफारिसमा मंगलबार",
+       "start": 0,
+       "end": 33
+      },
+      {
+       "field": "t",
+       "text": "राति",
+       "start": 34,
+       "end": 38
+      },
+      {
+       "field": "t",
+       "text": "१२",
+       "start": 39,
+       "end": 41
+      },
+      {
+       "field": "t",
+       "text": "बजेदेखि लागू",
+       "start": 42,
+       "end": 54
+      },
+      {
+       "field": "t",
+       "text": "हुने गरी संविधानको धारा ९३ को उपधारा २ बमोजिम अधिवेशन अन्त्य गरिएको राष्ट्रपति कार्यालयले जनाएको छ।",
+       "start": 55,
+       "end": 154
+      }
+     ]
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": true,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "date",
+    "selected_strip": "calendar",
+    "score": 187.333,
+    "reason": [
+     "explicit month/day, no inferred weekday/year",
+     "explicit date; neighboring day tiles are diagram context"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:date",
+     "main:points_plain",
+     "strip:calendar",
+     "strip:evidence",
+     "strip:schedule"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "month",
+       "text": "पुस",
+       "start": 56,
+       "end": 59
+      },
+      {
+       "field": "headline",
+       "text": "राष्ट्रपतिले संविधानको धारा ९३ को उपधारा १ बमोजिम आगामी पुस २० गते सोमबार दिउँसो २ बजे संघीय संसद्का दुवै सदनको अधिवेशन आह्वान गरेका छन्।",
+       "start": 0,
+       "end": 137
+      }
+     ],
+     "strip": [
+      {
+       "field": "month",
+       "text": "पुस",
+       "start": 56,
+       "end": 59
+      },
+      {
+       "field": "value",
+       "text": "पुस २० गते",
+       "start": 56,
+       "end": 66
+      },
+      {
+       "field": "label",
+       "text": "पुस २० गते",
+       "start": 56,
+       "end": 66
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": true,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:schedule": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 4,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 105.167,
+    "reason": [
+     "converter default card",
+     "literal short statement, no inferred relationship"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "text",
+       "text": "अधिवेशन सिंहदरबारस्थित संघीय संसद् भवनमा बस्नेछ।",
+       "start": 0,
+       "end": 48
+      }
+     ]
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 97.156,
+    "reason": [
+     "converter default card",
+     "literal narration with emphasis"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "t",
+       "text": "राष्ट्रपति कार्यालयका प्रवक्ता",
+       "start": 0,
+       "end": 30
+      },
+      {
+       "field": "t",
+       "text": "मदन कोइरालाले मंगलबार छुट्टाछुट्टै विज्ञप्ति जारी गरेका थिए।",
+       "start": 31,
+       "end": 91
+      }
+     ]
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 6,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 89.156,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition",
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 7,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:bignum": "source structure absent or extractor could not prove required meaning",
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "main:scale": "source structure absent or extractor could not prove required meaning",
+   "strip:stat": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:place": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:units": "source structure absent or extractor could not prove required meaning",
+   "strip:waffle": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "7f12a184a178664492e2d04bdc52c75a197a5bec3da7f50509e20cd30de2cb3d"
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "master_sha256": "9d4fa00393f1c100f72bc38f56f4c663bfff58c35999f37d08d1560e73e09039",
+  "cuts_sec": [
+    5.621583333333334,
+    17.445416666666667,
+    28.49908333333333
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 5.622,
+      "duration_sec": 5.622,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "मन्त्रिपरिषद्को सिफारिसमा मंगलबार राति १२ बजेदेखि लागू हुने गरी संविधानको धारा ९३ को उपधारा २ बमोजिम अधिवेशन अन्त्य गरिएको राष्ट्रपति कार्यालयले जनाएको छ।",
+      "master_start_sec": 5.622,
+      "master_end_sec": 17.445,
+      "duration_sec": 11.824,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "राष्ट्रपतिले संविधानको धारा ९३ को उपधारा १ बमोजिम आगामी पुस २० गते सोमबार दिउँसो २ बजे संघीय संसद्का दुवै सदनको अधिवेशन आह्वान गरेका छन्।",
+      "master_start_sec": 17.445,
+      "master_end_sec": 28.499,
+      "duration_sec": 11.054,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 4,
+      "expected_text": "अधिवेशन सिंहदरबारस्थित संघीय संसद् भवनमा बस्नेछ।",
+      "master_start_sec": 28.499,
+      "master_end_sec": 33.491,
+      "duration_sec": 4.992,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

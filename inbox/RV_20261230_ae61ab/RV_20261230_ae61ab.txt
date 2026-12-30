@@ -1,0 +1,309 @@
+REVIEW ID: RV_20261230_ae61ab
+TOPIC: राष्ट्रपतिले गरे विशेष अधिवेशन अन्त्य, पुस २० मा दुवै सदनको अधिवेशन आह्वान
+MODEL: assistant_draft
+STORY ID: ST_63fc475cf8
+DATE: 2026-12-30T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2086916/president-ends-special-session-of-house-of-representati
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्। मन्त्रिपरिषद्को सिफारिसमा मंगलबार राति १२ बजेदेखि लागू हुने गरी संविधानको धारा ९३ को उपधारा २ बमोजिम अधिवेशन अन्त्य गरिएको राष्ट्रपति कार्यालयले जनाएको छ। राष्ट्रपतिले संविधानको धारा ९३ को उपधारा १ बमोजिम आगामी पुस २० गते सोमबार दिउँसो २ बजे संघीय संसद्का दुवै सदनको अधिवेशन आह्वान गरेका छन्। अधिवेशन सिंहदरबारस्थित संघीय संसद् भवनमा बस्नेछ। राष्ट्रपति कार्यालयका प्रवक्ता मदन कोइरालाले मंगलबार छुट्टाछुट्टै विज्ञप्ति जारी गरेका थिए। मन्त्रिपरिषद्को मंगलबारको बैठकले अधिवेशन अन्त्य र नयाँ अधिवेशन आह्वानको सिफारिस गरेको थियो।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "विशेष अधिवेशन अन्त्य"
+    },
+    "caption_text": "विशेष अधिवेशन अन्त्य",
+    "big_hook_text": "विशेष अधिवेशन अन्त्य",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "राति १२ बजेदेखि लागू"
+    },
+    "caption_text": "राति १२ बजेदेखि लागू",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "पुस २० मा दुवै सदन"
+    },
+    "caption_text": "पुस २० मा दुवै सदन",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सिंहदरबारमा अधिवेशन"
+    },
+    "caption_text": "सिंहदरबारमा अधिवेशन",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "दुई छुट्टै विज्ञप्ति"
+    },
+    "caption_text": "दुई छुट्टै विज्ञप्ति",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "मन्त्रिपरिषद्को सिफारिस"
+    },
+    "caption_text": "मन्त्रिपरिषद्को सिफारिस",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261230_ae61ab",
+  "story_id": "ST_63fc475cf8",
+  "comment_prompt": "विशेष अधिवेशन अन्त्य भएपछि अब संसद्मा के अपेक्षा गर्नुहुन्छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 29-30 against Onlinekhabar, Khabarhub and Arthasansar: the special session ends at midnight on the cabinet's recommendation under Article 93(2), and the regular session of both houses is called for Poush 20 at 2 pm under Article 93(1). Names, dates and article numbers come from the President's Office statements as reported. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+पुस २० मा संसद्का दुवै सदनको नयाँ अधिवेशन
+
+--- PINNED COMMENT (Nepali question) ---
+विशेष अधिवेशन अन्त्य भएपछि अब संसद्मा के अपेक्षा गर्नुहुन्छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "विशेष अधिवेशन अन्त्य"
+    }
+  },
+  {
+    "text": "मन्त्रिपरिषद्को सिफारिसमा मंगलबार राति १२ बजेदेखि लागू हुने गरी संविधानको धारा ९३ को उपधारा २ बमोजिम अधिवेशन अन्त्य गरिएको राष्ट्रपति कार्यालयले जनाएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "राति १२ बजेदेखि लागू"
+    }
+  },
+  {
+    "text": "राष्ट्रपतिले संविधानको धारा ९३ को उपधारा १ बमोजिम आगामी पुस २० गते सोमबार दिउँसो २ बजे संघीय संसद्का दुवै सदनको अधिवेशन आह्वान गरेका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "पुस २० मा दुवै सदन"
+    }
+  },
+  {
+    "text": "अधिवेशन सिंहदरबारस्थित संघीय संसद् भवनमा बस्नेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सिंहदरबारमा अधिवेशन"
+    }
+  },
+  {
+    "text": "राष्ट्रपति कार्यालयका प्रवक्ता मदन कोइरालाले मंगलबार छुट्टाछुट्टै विज्ञप्ति जारी गरेका थिए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "दुई छुट्टै विज्ञप्ति"
+    }
+  },
+  {
+    "text": "मन्त्रिपरिषद्को मंगलबारको बैठकले अधिवेशन अन्त्य र नयाँ अधिवेशन आह्वानको सिफारिस गरेको थियो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "मन्त्रिपरिषद्को सिफारिस"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: विशेष अधिवेशन अन्त्य"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: राति १२ बजेदेखि लागू"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: पुस २० मा दुवै सदन"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: सिंहदरबारमा अधिवेशन"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: दुई छुट्टै विज्ञप्ति"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: मन्त्रिपरिषद्को सिफारिस"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "राष्ट्रपतिले गरे विशेष अधिवेशन अन्त्य, पुस २० मा दुवै सदनको अधिवेशन आह्वान",
+  "youtube_description": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "youtube_tags": [
+    "नेपाल समाचार",
+    "संसद",
+    "राष्ट्रपति",
+    "राजनीति"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Parliament",
+    "#NepalPolitics",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "instagram_caption": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "facebook_post": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "threads_post": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्। #NepalNews #Parliament #NepalPolitics #khabarminutenepal",
+  "linkedin_post": "राष्ट्रपति रामचन्द्र पौडेलले प्रतिनिधिसभाको चालु विशेष अधिवेशन अन्त्य गरेका छन्। #NepalNews #Parliament #NepalPolitics #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Onlinekhabar: Dec 29, 2026 (14 Poush, 16:39). https://www.onlinekhabar.com/2026/12/2086916/president-ends-special-session-of-house-of-representati
+Khabarhub: Dec 29, 2026. https://khabarhub.com/2026/29/1063087/
+Arthasansar: Dec 29, 2026. https://arthasansar.com/news/84959

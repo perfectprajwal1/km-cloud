@@ -1,0 +1,310 @@
+REVIEW ID: RV_20261230_cfb10a
+TOPIC: तमु ल्होसार : गुरुङ समुदायले पुरानो वर्ष बिदाइ गरी नयाँ वर्ष मनाउँदै
+MODEL: assistant_draft
+STORY ID: ST_c6aae8a05b
+DATE: 2026-12-30T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.ratopati.com/story/615068/today-poush-15-gurung-community-celebrating-tamu-lhosar-festiv
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्। ‘ल्हो’ को अर्थ वर्ष र ‘सार’ को अर्थ फेरिनु भएकाले वर्ष फेरिने दिनलाई तमु ल्होसार भनिएको हो। पर्व सूर्यको किरणसँग सम्बन्धित छ। गुरुङ बाहुल्य रहेको लमजुङ, गोरखा, तनहुँ, स्याङ्जा, मनाङ, कास्की र पर्वतलगायत जिल्लामा सूर्यको ताप पहिले आउने भएकाले पुस १५ मा यो पर्व मनाइन्छ। पुस १५ गतेको रात सबैभन्दा लामो हुने र यसपछिका रात घट्दै जाने भएकाले पनि यस पर्वको महत्व रहेको बताइन्छ। तमु ल्होसारका अवसरमा सरकारले आज सार्वजनिक बिदा दिएको छ। यस अवसरमा टुँडिखेलमा गुरुङ समुदायले विशेष कार्यक्रमको आयोजना गरेको छ।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "आज तमु ल्होसार"
+    },
+    "caption_text": "आज तमु ल्होसार",
+    "big_hook_text": "आज तमु ल्होसार",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "ल्हो अर्थ वर्ष, सार अर्थ फेरिनु"
+    },
+    "caption_text": "ल्हो अर्थ वर्ष, सार अर्थ फेरिनु",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सूर्यको किरणसँग जोडिएको पर्व"
+    },
+    "caption_text": "सूर्यको किरणसँग जोडिएको पर्व",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सबैभन्दा लामो रात"
+    },
+    "caption_text": "सबैभन्दा लामो रात",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "आज सार्वजनिक बिदा"
+    },
+    "caption_text": "आज सार्वजनिक बिदा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "टुँडिखेलमा विशेष कार्यक्रम"
+    },
+    "caption_text": "टुँडिखेलमा विशेष कार्यक्रम",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261230_cfb10a",
+  "story_id": "ST_c6aae8a05b",
+  "comment_prompt": "तमु ल्होसारको यो पर्व तपाईंको घरमा कसरी मनाइन्छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 30 against Ratopati, Nepal Press and Gorkhapatra: the Gurung community marks Tamu Lhosar on Poush 15, the meaning of lho and sar, the sun-ray explanation for the Poush 15 date, the longest night, and today's public holiday. The Tundikhel programme is reported by Nepal Press and Ratopati. No invented detail. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+पुस १५ : तमु ल्होसार, सरकारको सार्वजनिक बिदा
+
+--- PINNED COMMENT (Nepali question) ---
+तमु ल्होसारको यो पर्व तपाईंको घरमा कसरी मनाइन्छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "आज तमु ल्होसार"
+    }
+  },
+  {
+    "text": "‘ल्हो’ को अर्थ वर्ष र ‘सार’ को अर्थ फेरिनु भएकाले वर्ष फेरिने दिनलाई तमु ल्होसार भनिएको हो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "ल्हो अर्थ वर्ष, सार अर्थ फेरिनु"
+    }
+  },
+  {
+    "text": "पर्व सूर्यको किरणसँग सम्बन्धित छ। गुरुङ बाहुल्य रहेको लमजुङ, गोरखा, तनहुँ, स्याङ्जा, मनाङ, कास्की र पर्वतलगायत जिल्लामा सूर्यको ताप पहिले आउने भएकाले पुस १५ मा यो पर्व मनाइन्छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सूर्यको किरणसँग जोडिएको पर्व"
+    }
+  },
+  {
+    "text": "पुस १५ गतेको रात सबैभन्दा लामो हुने र यसपछिका रात घट्दै जाने भएकाले पनि यस पर्वको महत्व रहेको बताइन्छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सबैभन्दा लामो रात"
+    }
+  },
+  {
+    "text": "तमु ल्होसारका अवसरमा सरकारले आज सार्वजनिक बिदा दिएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "आज सार्वजनिक बिदा"
+    }
+  },
+  {
+    "text": "यस अवसरमा टुँडिखेलमा गुरुङ समुदायले विशेष कार्यक्रमको आयोजना गरेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "टुँडिखेलमा विशेष कार्यक्रम"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: आज तमु ल्होसार"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: ल्हो अर्थ वर्ष, सार अर्थ फेरिनु"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: सूर्यको किरणसँग जोडिएको पर्व"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: सबैभन्दा लामो रात"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: आज सार्वजनिक बिदा"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: टुँडिखेलमा विशेष कार्यक्रम"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "तमु ल्होसार : गुरुङ समुदायले पुरानो वर्ष बिदाइ गरी नयाँ वर्ष मनाउँदै",
+  "youtube_description": "गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्। #NepalNews #TamuLhosar #Gurung #khabarminutenepal",
+  "youtube_tags": [
+    "नेपाल समाचार",
+    "तमु ल्होसार",
+    "गुरुङ",
+    "चाडपर्व"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#TamuLhosar",
+    "#Gurung",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्। #NepalNews #TamuLhosar #Gurung #khabarminutenepal",
+  "instagram_caption": "गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्। #NepalNews #TamuLhosar #Gurung #khabarminutenepal",
+  "facebook_post": "गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्। #NepalNews #TamuLhosar #Gurung #khabarminutenepal",
+  "threads_post": "गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्। #NepalNews #TamuLhosar #Gurung #khabarminutenepal",
+  "linkedin_post": "गुरुङ समुदायले पुरानो वर्षलाई बिदाइ गरी आज पुस १५ गते ‘तमु ल्होसार’ पर्व मनाउँदै छन्। #NepalNews #TamuLhosar #Gurung #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Ratopati (RSS): Dec 30, 2026. https://www.ratopati.com/story/615068/today-poush-15-gurung-community-celebrating-tamu-lhosar-festiv
+Nepal Press: Dec 30, 2026. https://www.nepalpress.com/2026/12/30/795080/december-15-gurung-community-celebrating-tamu-lhosar-fe
+Gorkhapatra: Dec 30, 2026. https://www.gorkhapatraonline.com/news/234430
+Ratopati (President's message): Dec 30, 2026. https://www.ratopati.com/story/615071/tamu-lhosar-is-a-festival-linked-to-original-culture-and-identity-presid

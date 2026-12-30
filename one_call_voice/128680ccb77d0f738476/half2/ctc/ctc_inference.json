@@ -1,0 +1,8 @@
+{
+  "master_sha256": "972f5d72b612f7f9afb3acbc61720640d942691a8a5f1736cb692444467341c3",
+  "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+  "engine": "km-onnx-int8-1",
+  "greedy": "तमु लोसारका अवसरमा सरकारले आज सार्वजनिक विदादिएको छ ",
+  "duration": 5.330958333333333,
+  "logp_sha256": "7b8ac885d4f5d30771803183f4552c51ffe0ecbb8570b35541a1edcb3b734c00"
+}

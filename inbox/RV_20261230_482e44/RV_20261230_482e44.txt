@@ -1,0 +1,310 @@
+REVIEW ID: RV_20261230_482e44
+TOPIC: लघुवित्तले ६० प्रतिशत कर्जा वार्षिक ५ लाखभन्दा थोरै कमाउनेलाई दिनुपर्ने
+MODEL: assistant_draft
+STORY ID: ST_f5d9f0f488
+DATE: 2026-12-30T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2087117/microfinance-should-provide-60-percent-of-loans-to-thos
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ। मार्गदर्शन २०८३ अनुसार लक्षित वर्ग पहिचान गर्दा परिवारको आय, खर्च, सम्पत्ति र सामाजिक अवस्थाको मूल्याङ्कन गर्नुपर्नेछ। यस्तो नीति सञ्चालक समितिबाट स्वीकृत गराउनुपर्ने व्यवस्था गरिएको छ। लघुवित्तले पारिवारिक जमानीमा अधिकतम २ लाख रुपैयाँसम्म कर्जा दिन सक्ने व्यवस्था छ। सामूहिक जमानीमा ५ लाख र धितोमा आधारित लघुकर्जा १५ लाखसम्म दिन सकिने व्यवस्था गरिएको छ। केन्द्रीय बैंकले लघुवित्तको लक्षित वर्ग पहिचान र कर्जा प्रवाहको मापदण्ड यही मार्गदर्शनअनुसार तोकेको हो।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "६०% कर्जा साना ऋणीलाई"
+    },
+    "caption_text": "६०% कर्जा साना ऋणीलाई",
+    "big_hook_text": "६०% कर्जा साना ऋणीलाई",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "आय, खर्च, सम्पत्ति मूल्याङ्कन"
+    },
+    "caption_text": "आय, खर्च, सम्पत्ति मूल्याङ्कन",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सञ्चालक समितिबाट स्वीकृति"
+    },
+    "caption_text": "सञ्चालक समितिबाट स्वीकृति",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "पारिवारिक जमानी २ लाख"
+    },
+    "caption_text": "पारिवारिक जमानी २ लाख",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सामूहिक ५ लाख, धितो १५ लाख"
+    },
+    "caption_text": "सामूहिक ५ लाख, धितो १५ लाख",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "मापदण्ड मार्गदर्शनअनुसार"
+    },
+    "caption_text": "मापदण्ड मार्गदर्शनअनुसार",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 29 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261230_482e44",
+  "story_id": "ST_f5d9f0f488",
+  "comment_prompt": "लघुवित्तको यो नयाँ नियमले साना ऋणीलाई सहयोग पुग्छ भन्ने लाग्छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 29-30 against Onlinekhabar, Bizness News, Aarthik News and Kantipur: the 60 percent target-group lending rule, the household assessment under Guidance 2083, board approval of the policy, and the 2 lakh family-guarantee, 5 lakh group-guarantee and 15 lakh collateral ceilings. No approval; AB blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+लघुवित्तको ६० प्रतिशत कर्जा साना आय भएका परिवारलाई
+
+--- PINNED COMMENT (Nepali question) ---
+लघुवित्तको यो नयाँ नियमले साना ऋणीलाई सहयोग पुग्छ भन्ने लाग्छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "६०% कर्जा साना ऋणीलाई"
+    }
+  },
+  {
+    "text": "मार्गदर्शन २०८३ अनुसार लक्षित वर्ग पहिचान गर्दा परिवारको आय, खर्च, सम्पत्ति र सामाजिक अवस्थाको मूल्याङ्कन गर्नुपर्नेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "आय, खर्च, सम्पत्ति मूल्याङ्कन"
+    }
+  },
+  {
+    "text": "यस्तो नीति सञ्चालक समितिबाट स्वीकृत गराउनुपर्ने व्यवस्था गरिएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सञ्चालक समितिबाट स्वीकृति"
+    }
+  },
+  {
+    "text": "लघुवित्तले पारिवारिक जमानीमा अधिकतम २ लाख रुपैयाँसम्म कर्जा दिन सक्ने व्यवस्था छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "पारिवारिक जमानी २ लाख"
+    }
+  },
+  {
+    "text": "सामूहिक जमानीमा ५ लाख र धितोमा आधारित लघुकर्जा १५ लाखसम्म दिन सकिने व्यवस्था गरिएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सामूहिक ५ लाख, धितो १५ लाख"
+    }
+  },
+  {
+    "text": "केन्द्रीय बैंकले लघुवित्तको लक्षित वर्ग पहिचान र कर्जा प्रवाहको मापदण्ड यही मार्गदर्शनअनुसार तोकेको हो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "मापदण्ड मार्गदर्शनअनुसार"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: ६०% कर्जा साना ऋणीलाई"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: आय, खर्च, सम्पत्ति मूल्याङ्कन"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: सञ्चालक समितिबाट स्वीकृति"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: पारिवारिक जमानी २ लाख"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: सामूहिक ५ लाख, धितो १५ लाख"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: मापदण्ड मार्गदर्शनअनुसार"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "लघुवित्तले ६० प्रतिशत कर्जा वार्षिक ५ लाखभन्दा थोरै कमाउनेलाई दिनुपर्ने",
+  "youtube_description": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ। #NepalNews #RastraBank #Microfinance #khabarminutenepal",
+  "youtube_tags": [
+    "नेपाल समाचार",
+    "राष्ट्र बैंक",
+    "लघुवित्त",
+    "कर्जा"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#RastraBank",
+    "#Microfinance",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ। #NepalNews #RastraBank #Microfinance #khabarminutenepal",
+  "instagram_caption": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ। #NepalNews #RastraBank #Microfinance #khabarminutenepal",
+  "facebook_post": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ। #NepalNews #RastraBank #Microfinance #khabarminutenepal",
+  "threads_post": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ। #NepalNews #RastraBank #Microfinance #khabarminutenepal",
+  "linkedin_post": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ। #NepalNews #RastraBank #Microfinance #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Onlinekhabar: Dec 29, 2026 (14 Poush, 21:57). https://www.onlinekhabar.com/2026/12/2087117/microfinance-should-provide-60-percent-of-loans-to-thos
+Bizness News: Dec 29, 2026. https://www.biznessnews.com/posts/59852
+Aarthik News: Dec 29, 2026. https://www.aarthiknews.com/news/132901/microfinance-should-invest-60-percent-of-the/
+Kantipur: Dec 29, 2026. https://ekantipur.com/business/2026/12/29/nepal-rastra-bank-sets-eligibility-criteria-for-micro-borr
