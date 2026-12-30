@@ -357,7 +357,7 @@
     "line": 2,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 105.156,
+    "score": 105.159,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -389,7 +389,7 @@
     "line": 3,
     "selected_main": "points_plain",
     "selected_strip": "phrase",
-    "score": 97.167,
+    "score": 97.168,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -426,7 +426,7 @@
     "line": 4,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 97.156,
+    "score": 97.159,
     "reason": [
      "converter default card",
      "literal narration with emphasis"
@@ -552,7 +552,7 @@
     "line": 6,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 105.156,
+    "score": 105.159,
     "reason": [
      "converter default card",
      "converter default strip"

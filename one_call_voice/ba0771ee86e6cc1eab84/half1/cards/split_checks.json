@@ -1,0 +1,70 @@
+{
+  "master_sha256": "70fc638a311bcbf62c2a01c0a28f93159c1a5b71e063c302cf5b0e8305d06606",
+  "cuts_sec": [
+    13.178958333333334,
+    27.483375,
+    35.49095833333333
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "नेपाल राष्ट्र बैंकले लघुवित्तलाई कुल कर्जाको कम्तीमा ६० प्रतिशत वार्षिक ५ लाखभन्दा कम आम्दानी भएका परिवारलाई प्रवाह गर्न निर्देशन दिएको छ।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 13.179,
+      "duration_sec": 13.179,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "मार्गदर्शन २०८३ अनुसार लक्षित वर्ग पहिचान गर्दा परिवारको आय, खर्च, सम्पत्ति र सामाजिक अवस्थाको मूल्याङ्कन गर्नुपर्नेछ।",
+      "master_start_sec": 13.179,
+      "master_end_sec": 27.483,
+      "duration_sec": 14.304,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "यस्तो नीति सञ्चालक समितिबाट स्वीकृत गराउनुपर्ने व्यवस्था गरिएको छ।",
+      "master_start_sec": 27.483,
+      "master_end_sec": 35.491,
+      "duration_sec": 8.008,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 4,
+      "expected_text": "लघुवित्तले पारिवारिक जमानीमा अधिकतम २ लाख रुपैयाँसम्म कर्जा दिन सक्ने व्यवस्था छ।",
+      "master_start_sec": 35.491,
+      "master_end_sec": 46.502,
+      "duration_sec": 11.011,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

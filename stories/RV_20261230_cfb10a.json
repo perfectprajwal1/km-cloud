@@ -348,7 +348,7 @@
     "line": 1,
     "selected_main": "hook",
     "selected_strip": "calendar",
-    "score": 194.265,
+    "score": 190.825,
     "reason": [
      "converter default card",
      "explicit date; neighboring day tiles are diagram context"
@@ -399,7 +399,7 @@
     "line": 2,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 105.156,
+    "score": 105.159,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -468,7 +468,7 @@
     "line": 4,
     "selected_main": "date",
     "selected_strip": "calendar",
-    "score": 187.333,
+    "score": 183.28,
     "reason": [
      "explicit month/day, no inferred weekday/year",
      "explicit date; neighboring day tiles are diagram context"
@@ -534,7 +534,7 @@
     "line": 5,
     "selected_main": "points_plain",
     "selected_strip": "phrase",
-    "score": 105.167,
+    "score": 105.168,
     "reason": [
      "converter default card",
      "literal short statement, no inferred relationship"
@@ -576,7 +576,7 @@
     "line": 6,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 97.156,
+    "score": 97.159,
     "reason": [
      "converter default card",
      "literal narration with emphasis"

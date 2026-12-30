@@ -1,0 +1,24 @@
+{
+  "master_sha256": "2eeccee04dc2694d36daab2a9975d6962bdde0a613705280b157435d51c53c93",
+  "cuts_sec": [],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "लघुवित्तले पारिवारिक जमानीमा अधिकतम २ लाख रुपैयाँसम्म कर्जा दिन सक्ने व्यवस्था छ।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 10.011,
+      "duration_sec": 10.011,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}
