@@ -327,23 +327,6 @@ def _when(text):
     return at if at.tzinfo else at.replace(tzinfo=datetime.timezone.utc)
 
 
-# Temporary hold: the tutorial's ep04 upload takes the YouTube slot at 23:11 NPT on
-# 29 Dec 2026 (ep03 used the slot on 28 Dec). News reels skip YouTube until this
-# passes, then the normal one-a-day rule resumes. Self-expiring, so a forgotten
-# constant cannot block later.
-YOUTUBE_HOLD_UNTIL = _when("2026-12-29T17:30:00Z")  # 23:15 NPT on 29 Dec
-YOUTUBE_HOLD_REASON = "held for the tutorial ep04 YouTube upload until 23:15 NPT on 29 Dec"
-
-
-def youtube_hold_active():
-    if YOUTUBE_HOLD_UNTIL is None:
-        return False, ""
-    now = datetime.datetime.now(datetime.timezone.utc)
-    if now < YOUTUBE_HOLD_UNTIL:
-        return True, YOUTUBE_HOLD_REASON
-    return False, ""
-
-
 def youtube_slot_taken(key, channel_id):
     """(taken, why) for this YouTube channel inside Buffer's one-post-per-24-hours window.
 
@@ -514,10 +497,8 @@ def main():
             elif len(discovered[network]) != 1:
                 result("failed", sid, network + " expected 1 channel, found " + str(len(discovered[network])))
             else:
-                held, hold_why = youtube_hold_active() if network == "youtube" else (False, "")
-                taken, why = (False, "") if held else (youtube_slot_taken(key, discovered[network][0]["id"]) if network == "youtube" else (False, ""))
-                why = hold_why or why
-                if taken or held:
+                taken, why = youtube_slot_taken(key, discovered[network][0]["id"]) if network == "youtube" else (False, "")
+                if taken:
                     save_receipt(sid, "youtube", state="skipped",
                                  channel_id=discovered[network][0]["id"], reason=why)
                     result("skipped", sid, "youtube " + why)
