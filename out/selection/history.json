@@ -1,38 +1,6 @@
 {
   "reels": [
     {
-      "content_hash": "cb1af98bd0a3e7514b5e857298472dd3b5e8e7f4e0fef93a1021cf8b92d007ef",
-      "eligible": [
-        "main:engage",
-        "main:hook",
-        "main:points_plain",
-        "strip:evidence",
-        "strip:phrase",
-        "strip:place"
-      ],
-      "id": "RV_20261019_nyn9qy",
-      "missed": {
-        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
-      },
-      "plan_hash": "e98045ee7f63d7995cd560ab77dd988f4b225db82f1bec0eeecf75fa4f267a3a",
-      "rendered_at": 1792417821.1934736,
-      "selected": [
-        "main:hook",
-        "strip:evidence",
-        "main:points_plain",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:evidence",
-        "main:points_plain",
-        "strip:place",
-        "main:points_plain",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:evidence",
-        "main:engage"
-      ]
-    },
-    {
       "content_hash": "eb453f6ac00fcbf407c941cfe7989e5751a5b9c52c24bb498687e8f58cf5c45c",
       "eligible": [
         "main:engage",
@@ -720,6 +688,44 @@
         "strip:evidence",
         "main:engage"
       ]
+    },
+    {
+      "content_hash": "583c5846f84b7bbe589d9fbb6ef67826a8d44f120da1e0bd383bde545ac0e184",
+      "eligible": [
+        "main:bignum",
+        "main:engage",
+        "main:hook",
+        "main:points_plain",
+        "main:scale",
+        "strip:evidence",
+        "strip:phrase",
+        "strip:stat",
+        "strip:waffle"
+      ],
+      "id": "RV_20261230_482e44",
+      "missed": {
+        "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
+        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+      },
+      "plan_hash": "fabde3bd6d9b452257fbf42b918d75c2f3feb5a39df3b749901d495100419216",
+      "rendered_at": 1798612675.212401,
+      "selected": [
+        "main:hook",
+        "strip:waffle",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:phrase",
+        "main:points_plain",
+        "strip:evidence",
+        "main:scale",
+        "strip:stat",
+        "main:points_plain",
+        "strip:evidence",
+        "main:engage"
+      ]
     }
   ],
   "seen": {
@@ -760,32 +766,33 @@
     "RV_20261229_9423db:34897f54925d88cf267a8901abe25401405f334cf0fc348e60eabc3fa08fed0e": "cf49bf3e43383635aed01ab835768f1ff1aed39f1571ddba3fc62376984b5979",
     "RV_20261229_b0ef0a:2e70305b1a7488aab424555c4dd1c6b9bbdfd442b821d30172044969d82d8771": "85cdd6da1d8c7bf8ea122e4fe39f48b8b1249d8a26dcced28b97e84bea0a6531",
     "RV_20261229_dd43b8:8a37924e2bb246870da9c41242cdd9ca13b92f6b6c2ba3092247b2523579dfdf": "ef1235b0f51384b0f37d585ae14e5aa247e0d902453b7a0457273d516b8a5d8c",
+    "RV_20261230_482e44:583c5846f84b7bbe589d9fbb6ef67826a8d44f120da1e0bd383bde545ac0e184": "fabde3bd6d9b452257fbf42b918d75c2f3feb5a39df3b749901d495100419216",
     "RV_20261230_ae61ab:6faa497255c9d7ae1cacd6d4cba9168ac12952d9c2f4c871b7e82aad20cb1e13": "8cf72441886727c45f7a79ed195ce423e00ed18ce40f282bf1ba7a2f5275298e"
   },
   "used_total": {
     "main:bignum": 20,
     "main:date": 5,
-    "main:engage": 38,
-    "main:hook": 38,
+    "main:engage": 39,
+    "main:hook": 39,
     "main:next": 1,
     "main:place": 5,
-    "main:points_plain": 137,
-    "main:scale": 20,
+    "main:points_plain": 141,
+    "main:scale": 21,
     "main:versus": 1,
     "strip:calendar": 2,
     "strip:compare": 1,
-    "strip:evidence": 74,
+    "strip:evidence": 77,
     "strip:incident": 3,
     "strip:money": 1,
-    "strip:phrase": 60,
+    "strip:phrase": 61,
     "strip:place": 29,
     "strip:quote": 3,
     "strip:schedule": 6,
-    "strip:stat": 24,
+    "strip:stat": 25,
     "strip:track": 2,
     "strip:units": 11,
     "strip:voiceprint": 2,
-    "strip:waffle": 6,
+    "strip:waffle": 7,
     "strip:who": 3
   },
   "version": "1.0"
