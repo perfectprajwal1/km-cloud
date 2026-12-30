@@ -1,9 +1,9 @@
 {
-  "attempt_id": "14b1a76d-6512-49b7-9fc2-b850a54ad2c8",
+  "attempt_id": "392a6e26-78f3-4075-ba0e-bf34bcd4a297",
   "channel_id": "6acd0462778b240e2fe87ac5",
   "media_url": "https://perfectprajwal1.github.io/km-media/RV_20261230_ae61ab.mp4",
   "platform": "youtube",
   "reason": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-  "state": "rejected",
+  "state": "pending",
   "story_id": "RV_20261230_ae61ab"
 }
