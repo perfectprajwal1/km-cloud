@@ -496,6 +496,30 @@ def main():
                 continue
             elif len(discovered[network]) != 1:
                 result("failed", sid, network + " expected 1 channel, found " + str(len(discovered[network])))
+            elif network == "youtube" and os.environ.get("YT_REFRESH_TOKEN", "").strip():
+                # Direct YouTube Data API path: free, no Buffer. Decides the one-a-day
+                # slot from the channel's own newest upload and uploads this reel itself.
+                try:
+                    import km_youtube
+                    tok = km_youtube.access_token()
+                    open_slot, why = km_youtube.slot_open(tok)
+                    if not open_slot:
+                        save_receipt(sid, "youtube", state="skipped",
+                                     channel_id=discovered[network][0]["id"], reason=why)
+                        result("skipped", sid, "youtube " + why)
+                    else:
+                        pack_caption = platform_caption(pack, "youtube")
+                        res = km_youtube.upload(tok, "out/" + sid + ".mp4",
+                                                youtube_title(pack, pack_caption), pack_caption,
+                                                pack.get("youtube_tags") or [])
+                        vid = res.get("id", "")
+                        if not vid:
+                            raise Soft("YouTube upload returned no video id")
+                        save_receipt(sid, "youtube", state="accepted", post_id=vid, status="uploaded",
+                                     provider="youtube_api", url="https://youtu.be/" + vid)
+                        result("accepted", sid, "youtube video id=" + vid + " via youtube api")
+                except Exception as e:
+                    result("failed", sid, "youtube " + secret_free(str(e), [key, pat]))
             else:
                 taken, why = youtube_slot_taken(key, discovered[network][0]["id"]) if network == "youtube" else (False, "")
                 if taken:
