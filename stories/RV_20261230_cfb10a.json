@@ -431,7 +431,7 @@
     "line": 3,
     "selected_main": "points_plain",
     "selected_strip": "place",
-    "score": 121.398,
+    "score": 121.418,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -534,7 +534,7 @@
     "line": 5,
     "selected_main": "points_plain",
     "selected_strip": "phrase",
-    "score": 105.168,
+    "score": 105.171,
     "reason": [
      "converter default card",
      "literal short statement, no inferred relationship"
