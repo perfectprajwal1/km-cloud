@@ -1,0 +1,8 @@
+{
+  "master_sha256": "dff3ccf54788316a64c2d4d8eaa28fbd6bc87ff09770ff6d28fe475923814162",
+  "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+  "engine": "km-onnx-int8-1",
+  "greedy": "न्युजामती कर्मचारी सरह वर्षमा एक पटक चैत महनामा पोसाग भत्ता पाइनेछ ",
+  "duration": 5.410958333333333,
+  "logp_sha256": "66e8578af837a01dd3b2d58a27c1160aee0561fbafc7e0f7789a51102dc4a45e"
+}

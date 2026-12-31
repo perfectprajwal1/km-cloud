@@ -219,8 +219,8 @@
       "ph": 100
      },
      "icons": {
-      "building": "<path pathLength=\"1\" d=\"M4 21V5h10v16\"/><path pathLength=\"1\" d=\"M14 10h6v11\"/><path pathLength=\"1\" d=\"M7 9h4M7 13h4M7 17h4\"/>",
-      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>",
+      "building": "<path pathLength=\"1\" d=\"M4 21V5h10v16\"/><path pathLength=\"1\" d=\"M14 10h6v11\"/><path pathLength=\"1\" d=\"M7 9h4M7 13h4M7 17h4\"/>"
      }
     }
    }
@@ -281,7 +281,7 @@
     "line": 1,
     "selected_main": "hook",
     "selected_strip": "schedule",
-    "score": 190.558,
+    "score": 190.39,
     "reason": [
      "converter default card",
      "explicit schedule relation"
@@ -320,7 +320,7 @@
     "line": 2,
     "selected_main": "points_plain",
     "selected_strip": "waffle",
-    "score": 130.725,
+    "score": 130.726,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -355,7 +355,7 @@
     "line": 3,
     "selected_main": "date",
     "selected_strip": "schedule",
-    "score": 182.645,
+    "score": 182.232,
     "reason": [
      "explicit month/day, no inferred weekday/year",
      "explicit schedule relation"
@@ -481,7 +481,7 @@
     "line": 5,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 105.159,
+    "score": 105.163,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -513,7 +513,7 @@
     "line": 6,
     "selected_main": "points_plain",
     "selected_strip": "phrase",
-    "score": 97.178,
+    "score": 97.172,
     "reason": [
      "converter default card",
      "converter default strip"
