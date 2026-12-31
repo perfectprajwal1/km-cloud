@@ -1,0 +1,56 @@
+{
+  "original_sha256": "dff3ccf54788316a64c2d4d8eaa28fbd6bc87ff09770ff6d28fe475923814162",
+  "missing_cards": [
+    {
+      "card": 6,
+      "master_sha256": "a2e768f7d2ac48e599d8d75c367ca0aa4ab0803b1fe35fe4627ef24a21dd07ca"
+    },
+    {
+      "card": 7,
+      "master_sha256": "d116fec2a4dbe038934c94a85aa6ddb5906c1d58f4b6534a36b1e916f4f4548e"
+    }
+  ],
+  "repaired_sha256": "29ac291657ebf3a91e8ff9892aa032631002782bc4b619d4cced3acfffd4a735",
+  "cuts_sec": [
+    6.410958333333333,
+    15.461916666666667
+  ],
+  "ctc": {
+    "spoken_form_version": "numbers-english-unverified-v4",
+    "alignment_targets": [
+      {
+        "original": "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता पाइनेछ।",
+        "spoken": "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता पाइनेछ।",
+        "mapping": []
+      },
+      {
+        "original": "भूमि व्यवस्था, सहकारी तथा सामान्य प्रशासन मन्त्रालयले यो एकीकृत मापदण्ड लागू गरेको हो।",
+        "spoken": "भूमि व्यवस्था, सहकारी तथा सामान्य प्रशासन मन्त्रालयले यो एकीकृत मापदण्ड लागू गरेको हो।",
+        "mapping": []
+      },
+      {
+        "original": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ? कमेन्टमा भन्नुस्।",
+        "spoken": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ? कमेन्टमा भन्नुस्।",
+        "mapping": []
+      }
+    ],
+    "engine": "km-onnx-int8-1",
+    "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+    "master_sha256": "dff3ccf54788316a64c2d4d8eaa28fbd6bc87ff09770ff6d28fe475923814162",
+    "greedy": "न्युजामती कर्मचारी सरह वर्षमा एक पटक चैत महनामा पोसाग भत्ता पाइनेछ ",
+    "present_indices": [
+      0
+    ],
+    "missing_indices": [
+      1,
+      2
+    ],
+    "transcript_char_match": 0.918918918918919,
+    "scores": [
+      -0.4085430713180661
+    ],
+    "cuts_sec": [],
+    "boundaries": [],
+    "gates": "provisional thresholds; card listening review still required"
+  }
+}

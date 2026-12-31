@@ -1,0 +1,291 @@
+{
+  "design": "line_sync_v2",
+  "half_ranges": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "cuts_sec": [
+    7.951875,
+    18.409958333333336,
+    27.522666666666666,
+    38.13095833333333,
+    45.541916666666665,
+    54.592875
+  ],
+  "diagnostics": [
+    {
+      "half": 1,
+      "card_count": 4,
+      "sync_method": "ctc_boundaries",
+      "original_master_sha256": "6e5d6fb6998cec31ffa9d74e353906733857c054c339cd72fe2a62dd601c5f70",
+      "used_master_sha256": "6e5d6fb6998cec31ffa9d74e353906733857c054c339cd72fe2a62dd601c5f70",
+      "seconds": 37.13095833333333,
+      "ctc": {
+        "spoken_form_version": "numbers-english-unverified-v4",
+        "alignment_targets": [
+          {
+            "original": "करार कर्मचारीले आउँदो माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्।",
+            "spoken": "करार कर्मचारीले आउँदो माघ एक गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्।",
+            "mapping": [
+              {
+                "original": "१",
+                "spoken": "एक",
+                "start": 26,
+                "end": 27,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "original": "मासिक पारिश्रमिकको ६ प्रतिशत कर्मचारीले र ६ प्रतिशत सरकारले थप्नेछ, गरी १२ प्रतिशत कोषमा जम्मा हुनेछ।",
+            "spoken": "मासिक पारिश्रमिकको छ प्रतिशत कर्मचारीले र छ प्रतिशत सरकारले थप्नेछ, गरी बाह्र प्रतिशत कोषमा जम्मा हुनेछ।",
+            "mapping": [
+              {
+                "original": "६",
+                "spoken": "छ",
+                "start": 19,
+                "end": 20,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              },
+              {
+                "original": "६",
+                "spoken": "छ",
+                "start": 42,
+                "end": 43,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              },
+              {
+                "original": "१२",
+                "spoken": "बाह्र",
+                "start": 72,
+                "end": 74,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "original": "महँगी भत्ता मासिक २ हजार रुपैयाँ २०८३ साउन १ गतेदेखि लागू हुने गरी तोकिएको छ।",
+            "spoken": "महँगी भत्ता मासिक दुई हजार रुपैयाँ दुई हजार त्रियासी साउन एक गतेदेखि लागू हुने गरी तोकिएको छ।",
+            "mapping": [
+              {
+                "original": "२",
+                "spoken": "दुई",
+                "start": 18,
+                "end": 19,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              },
+              {
+                "original": "२०८३",
+                "spoken": "दुई हजार त्रियासी",
+                "start": 33,
+                "end": 37,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              },
+              {
+                "original": "१",
+                "spoken": "एक",
+                "start": 43,
+                "end": 44,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "original": "कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्।",
+            "spoken": "कम्तीमा छ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्।",
+            "mapping": [
+              {
+                "original": "६",
+                "spoken": "छ",
+                "start": 8,
+                "end": 9,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              }
+            ]
+          }
+        ],
+        "engine": "km-onnx-int8-1",
+        "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+        "master_sha256": "6e5d6fb6998cec31ffa9d74e353906733857c054c339cd72fe2a62dd601c5f70",
+        "greedy": "गरर कर्मचारीले आउधो माघ एक गतेदेखि सञ्चैकोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्मासिक पारिश्रमीको छ प्रतिशत कर्मचारीले र छ प्रतिशत सरकारले थप्ने छ गरी बाह्र प्रतिशत कोसमा जम्मा हुनेछमहन्द्ी भत्ता मासिक दुई हजा रूपैैयाँ दुई हजार तिरासी साउन एक गतेदेखि लागु हुनेगरी तोकिएको छगम्तीमा छ महिना सेवा गरेका तर्मछारीले वर्षमा एक महिनाको पारिश्रमिक परावर चार पर्वखर्छ पाउनेछन् ",
+        "present_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "transcript_char_match": 0.9320695102685624,
+        "scores": [
+          -0.3486028156466091,
+          -0.34839325872392995,
+          -1.3802916688978863,
+          -1.237603572854338
+        ],
+        "cuts_sec": [
+          7.951875,
+          18.409958333333336,
+          27.522666666666666
+        ],
+        "boundaries": [
+          {
+            "left_anchor": 6.441901176364942,
+            "right_anchor": 9.46279272180316,
+            "scores": [
+              -0.3486028156466091,
+              -0.34839325872392995
+            ],
+            "candidates": [
+              {
+                "cut": 7.951875,
+                "valley_start": 6.541875,
+                "valley_end": 9.361875000000001,
+                "quiet_sec": 2.82,
+                "rms": 8.365865023604925e-05,
+                "cost": -2.8199905610183187
+              }
+            ],
+            "selected": {
+              "cut": 7.951875,
+              "valley_start": 6.541875,
+              "valley_end": 9.361875000000001,
+              "quiet_sec": 2.82,
+              "rms": 8.365865023604925e-05,
+              "cost": -2.8199905610183187
+            }
+          },
+          {
+            "left_anchor": 16.824965494791666,
+            "right_anchor": 19.885868848778735,
+            "scores": [
+              -0.34839325872392995,
+              -1.3802916688978863
+            ],
+            "candidates": [
+              {
+                "cut": 18.409958333333336,
+                "valley_start": 17.034958333333336,
+                "valley_end": 19.784958333333332,
+                "quiet_sec": 2.75,
+                "rms": 7.406447541639367e-05,
+                "cost": -2.7489091767690375
+              }
+            ],
+            "selected": {
+              "cut": 18.409958333333336,
+              "valley_start": 17.034958333333336,
+              "valley_end": 19.784958333333332,
+              "quiet_sec": 2.75,
+              "rms": 7.406447541639367e-05,
+              "cost": -2.7489091767690375
+            }
+          },
+          {
+            "left_anchor": 26.027681461027296,
+            "right_anchor": 28.928537580818965,
+            "scores": [
+              -1.3802916688978863,
+              -1.237603572854338
+            ],
+            "candidates": [
+              {
+                "cut": 27.522666666666666,
+                "valley_start": 26.217666666666666,
+                "valley_end": 28.827666666666666,
+                "quiet_sec": 2.61,
+                "rms": 6.565827710874565e-05,
+                "cost": -2.609108857085129
+              }
+            ],
+            "selected": {
+              "cut": 27.522666666666666,
+              "valley_start": 26.217666666666666,
+              "valley_end": 28.827666666666666,
+              "quiet_sec": 2.61,
+              "rms": 6.565827710874565e-05,
+              "cost": -2.609108857085129
+            }
+          }
+        ],
+        "gates": "provisional thresholds; card listening review still required"
+      },
+      "recovered": [],
+      "manual_override": false,
+      "word_identity_certified": false
+    },
+    {
+      "half": 2,
+      "card_count": 3,
+      "sync_method": "ctc_missing_recovered",
+      "original_master_sha256": "dff3ccf54788316a64c2d4d8eaa28fbd6bc87ff09770ff6d28fe475923814162",
+      "used_master_sha256": "29ac291657ebf3a91e8ff9892aa032631002782bc4b619d4cced3acfffd4a735",
+      "seconds": 21.632875,
+      "ctc": {
+        "spoken_form_version": "numbers-english-unverified-v4",
+        "alignment_targets": [
+          {
+            "original": "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता पाइनेछ।",
+            "spoken": "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता पाइनेछ।",
+            "mapping": []
+          },
+          {
+            "original": "भूमि व्यवस्था, सहकारी तथा सामान्य प्रशासन मन्त्रालयले यो एकीकृत मापदण्ड लागू गरेको हो।",
+            "spoken": "भूमि व्यवस्था, सहकारी तथा सामान्य प्रशासन मन्त्रालयले यो एकीकृत मापदण्ड लागू गरेको हो।",
+            "mapping": []
+          },
+          {
+            "original": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ? कमेन्टमा भन्नुस्।",
+            "spoken": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ? कमेन्टमा भन्नुस्।",
+            "mapping": []
+          }
+        ],
+        "engine": "km-onnx-int8-1",
+        "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+        "master_sha256": "dff3ccf54788316a64c2d4d8eaa28fbd6bc87ff09770ff6d28fe475923814162",
+        "greedy": "न्युजामती कर्मचारी सरह वर्षमा एक पटक चैत महनामा पोसाग भत्ता पाइनेछ ",
+        "present_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "transcript_char_match": 0.918918918918919,
+        "scores": [
+          -0.4085430713180661
+        ],
+        "cuts_sec": [],
+        "boundaries": [],
+        "gates": "provisional thresholds; card listening review still required"
+      },
+      "recovered": [
+        {
+          "card": 6,
+          "master_sha256": "a2e768f7d2ac48e599d8d75c367ca0aa4ab0803b1fe35fe4627ef24a21dd07ca"
+        },
+        {
+          "card": 7,
+          "master_sha256": "d116fec2a4dbe038934c94a85aa6ddb5906c1d58f4b6534a36b1e916f4f4548e"
+        }
+      ],
+      "manual_override": false,
+      "word_identity_certified": false
+    }
+  ],
+  "master_sha256": "2b3f0c30853abe4a64cd772ea75308679a5f0c176155783e642ecb1bcdab12df",
+  "internal_word_completeness": "CTC provisional; line-to-audio mapping is recorded separately from word identity."
+}
