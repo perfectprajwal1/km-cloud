@@ -1,0 +1,55 @@
+{
+  "master_sha256": "e4e79dc4fb5badf3ec335836fc7462c72052284d7ae10c836408f8ff8ebe38af",
+  "cuts_sec": [
+    6.188000000000001,
+    12.556583333333332
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "बेलारुसमा पहिलो चरणमा ७०० युद्धबन्दी साटासाट भइसकेका छन्।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 6.188,
+      "duration_sec": 6.188,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "दुई दिनभित्र जम्मा १४ सय युद्धबन्दी साटासाट गर्ने योजना छ।",
+      "master_start_sec": 6.188,
+      "master_end_sec": 12.557,
+      "duration_sec": 6.369,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "युद्धविरामले यो द्वन्द्वमा साँच्चै फरक पार्ला? कमेन्टमा भन्नुस्।",
+      "master_start_sec": 12.557,
+      "master_end_sec": 19.171,
+      "duration_sec": 6.614,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

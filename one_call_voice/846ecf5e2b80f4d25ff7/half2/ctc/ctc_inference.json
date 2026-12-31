@@ -1,0 +1,8 @@
+{
+  "master_sha256": "a0da1967c4733680dc7ec4aefb1fc9dc4dc63654b95704021c7236f4e041d944",
+  "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+  "engine": "km-onnx-int8-1",
+  "greedy": "आधिकारीकता सम्बन्धी मुद्दा सर्वोच्छ आदालतमा बिचारा धिन्छ ",
+  "duration": 4.490958333333333,
+  "logp_sha256": "073a941061bf4352f06e80de865ecbb019714a716ced8169c82a2a8fdb51edeb"
+}

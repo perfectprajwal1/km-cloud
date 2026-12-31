@@ -1,0 +1,62 @@
+{
+  "spoken_form_version": "numbers-english-unverified-v4",
+  "alignment_targets": [
+    {
+      "original": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ।",
+      "spoken": "रुस र युक्रेनबीच दोस्रो अठचालिस घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ।",
+      "mapping": [
+        {
+          "original": "४८",
+          "spoken": "अठचालिस",
+          "start": 24,
+          "end": 26,
+          "rule": "numbers-english-unverified-v4",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "original": "यो युद्धविराम आउँदो जनवरी १ गतेको साँझसम्म कायम रहनेछ।",
+      "spoken": "यो युद्धविराम आउँदो जनवरी एक गतेको साँझसम्म कायम रहनेछ।",
+      "mapping": [
+        {
+          "original": "१",
+          "spoken": "एक",
+          "start": 26,
+          "end": 27,
+          "rule": "numbers-english-unverified-v4",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "original": "क्रिसमस र नयाँ वर्षका अवसरमा तीन चरणमा युद्धविराम गर्ने सहमति भएको थियो।",
+      "spoken": "क्रिसमस र नयाँ वर्षका अवसरमा तीन चरणमा युद्धविराम गर्ने सहमति भएको थियो।",
+      "mapping": []
+    },
+    {
+      "original": "युद्धविराम सुरु हुनुअघि दुवैतर्फ घातक हमला भएका थिए।",
+      "spoken": "युद्धविराम सुरु हुनुअघि दुवैतर्फ घातक हमला भएका थिए।",
+      "mapping": []
+    }
+  ],
+  "engine": "km-onnx-int8-1",
+  "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+  "master_sha256": "738180ec894dd1c28b9aab5217000676c40878e474ecc0e46d05c4a5d2dc063c",
+  "greedy": "रुस् र युक्रेन भिच दोस्रो अर्चालिस घण्टे युद्ध बिराम बुधवर रातीदेखिल्लागु भएको छ ",
+  "present_indices": [
+    0
+  ],
+  "missing_indices": [
+    1,
+    2,
+    3
+  ],
+  "transcript_char_match": 0.8571428571428571,
+  "scores": [
+    -0.8467023353603812
+  ],
+  "cuts_sec": [],
+  "boundaries": [],
+  "gates": "provisional thresholds; card listening review still required"
+}

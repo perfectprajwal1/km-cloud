@@ -1,0 +1,307 @@
+REVIEW ID: RV_20261231_c3f81a
+TOPIC: रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम लागू, जनवरी १ सम्म कायम रहने
+MODEL: assistant_draft
+STORY ID: ST_f45124b2db
+DATE: 2026-12-31T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2077370/russia-ukraine-ceasefire-for-christmas-and-new-year-duration-48-hours
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ। यो युद्धविराम आउँदो जनवरी १ गतेको साँझसम्म कायम रहनेछ। क्रिसमस र नयाँ वर्षका अवसरमा तीन चरणमा युद्धविराम गर्ने सहमति भएको थियो। युद्धविराम सुरु हुनुअघि दुवैतर्फ घातक हमला भएका थिए। बेलारुसमा पहिलो चरणमा ७०० युद्धबन्दी साटासाट भइसकेका छन्। दुई दिनभित्र जम्मा १४ सय युद्धबन्दी साटासाट गर्ने योजना छ।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "दोस्रो ४८ घण्टे युद्धविराम"
+    },
+    "caption_text": "दोस्रो ४८ घण्टे युद्धविराम",
+    "big_hook_text": "दोस्रो ४८ घण्टे युद्धविराम",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "जनवरी १ सम्म"
+    },
+    "caption_text": "जनवरी १ सम्म",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "तीन चरणको सहमति"
+    },
+    "caption_text": "तीन चरणको सहमति",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "युद्धविरामअघि घातक हमला"
+    },
+    "caption_text": "युद्धविरामअघि घातक हमला",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "७०० युद्धबन्दी साटासाट"
+    },
+    "caption_text": "७०० युद्धबन्दी साटासाट",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "दुई दिनमा १४ सय"
+    },
+    "caption_text": "दुई दिनमा १४ सय",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261231_c3f81a",
+  "story_id": "ST_f45124b2db",
+  "comment_prompt": "युद्धविरामले यो द्वन्द्वमा साँच्चै फरक पार्ला?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 31 against BBC and Online Khabar: the second of three planned 48-hour ceasefires took effect on Wednesday night and runs to the evening of 1 January, deadly strikes hit both sides before it began, and 700 of 1,400 prisoners were swapped in Belarus. No casualty figures are used because those are single-source claims. No invented detail. Approval column left blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+रुस-युक्रेन : दोस्रो युद्धविराम लागू
+
+--- PINNED COMMENT (Nepali question) ---
+युद्धविरामले यो द्वन्द्वमा साँच्चै फरक पार्ला?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "दोस्रो ४८ घण्टे युद्धविराम"
+    }
+  },
+  {
+    "text": "यो युद्धविराम आउँदो जनवरी १ गतेको साँझसम्म कायम रहनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "जनवरी १ सम्म"
+    }
+  },
+  {
+    "text": "क्रिसमस र नयाँ वर्षका अवसरमा तीन चरणमा युद्धविराम गर्ने सहमति भएको थियो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "तीन चरणको सहमति"
+    }
+  },
+  {
+    "text": "युद्धविराम सुरु हुनुअघि दुवैतर्फ घातक हमला भएका थिए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "युद्धविरामअघि घातक हमला"
+    }
+  },
+  {
+    "text": "बेलारुसमा पहिलो चरणमा ७०० युद्धबन्दी साटासाट भइसकेका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "७०० युद्धबन्दी साटासाट"
+    }
+  },
+  {
+    "text": "दुई दिनभित्र जम्मा १४ सय युद्धबन्दी साटासाट गर्ने योजना छ।",
+    "voice": "curious",
+    "pose": "curious",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "दुई दिनमा १४ सय"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: दोस्रो ४८ घण्टे युद्धविराम"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: जनवरी १ सम्म"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: तीन चरणको सहमति"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: युद्धविरामअघि घातक हमला"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: ७०० युद्धबन्दी साटासाट"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: दुई दिनमा १४ सय"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम लागू, जनवरी १ सम्म कायम रहने",
+  "youtube_description": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ। #NepalNews #RussiaUkraine #Ceasefire #khabarminutenepal",
+  "youtube_tags": [
+    "रुस युक्रेन",
+    "युद्धविराम",
+    "विश्व समाचार"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#RussiaUkraine",
+    "#Ceasefire",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ। #NepalNews #RussiaUkraine #Ceasefire #khabarminutenepal",
+  "instagram_caption": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ। #NepalNews #RussiaUkraine #Ceasefire #khabarminutenepal",
+  "facebook_post": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ। #NepalNews #RussiaUkraine #Ceasefire #khabarminutenepal",
+  "threads_post": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ। #NepalNews #RussiaUkraine #Ceasefire #khabarminutenepal",
+  "linkedin_post": "रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम बुधबार रातिदेखि लागू भएको छ। #NepalNews #RussiaUkraine #Ceasefire #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+BBC News: Dec 31, 2026. https://www.bbc.com/news/articles/ckz66dxqwvqyo
+Online Khabar: Dec 31, 2026. https://www.onlinekhabar.com/2026/12/2077370/russia-ukraine-ceasefire-for-christmas-and-new-year-duration-48-hours

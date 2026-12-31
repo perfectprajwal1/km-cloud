@@ -1,0 +1,308 @@
+REVIEW ID: RV_20261231_f2a9c7
+TOPIC: करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षा सुविधा पाउने
+MODEL: assistant_draft
+STORY ID: ST_5b55625669
+DATE: 2026-12-31T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.ratopati.com/story/615141/contract-employees-will-receive-social-security-and-provident-fund-benefits-from-magh-1-dearness-allowance-of-rs-2000
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+करार कर्मचारीले आउँदो माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्। मासिक पारिश्रमिकको ६ प्रतिशत कर्मचारीले र ६ प्रतिशत सरकारले थप्नेछ, गरी १२ प्रतिशत कोषमा जम्मा हुनेछ। महँगी भत्ता मासिक २ हजार रुपैयाँ २०८३ साउन १ गतेदेखि लागू हुने गरी तोकिएको छ। कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्। निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता पाइनेछ। भूमि व्यवस्था, सहकारी तथा सामान्य प्रशासन मन्त्रालयले यो एकीकृत मापदण्ड लागू गरेको हो।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "माघ १ देखि सञ्चय कोष"
+    },
+    "caption_text": "माघ १ देखि सञ्चय कोष",
+    "big_hook_text": "माघ १ देखि सञ्चय कोष",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "६+६ प्रतिशत"
+    },
+    "caption_text": "६+६ प्रतिशत",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "महँगी भत्ता २ हजार"
+    },
+    "caption_text": "महँगी भत्ता २ हजार",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "चाडपर्व खर्च"
+    },
+    "caption_text": "चाडपर्व खर्च",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "चैतमा पोशाक भत्ता"
+    },
+    "caption_text": "चैतमा पोशाक भत्ता",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "एकीकृत मापदण्ड"
+    },
+    "caption_text": "एकीकृत मापदण्ड",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261231_f2a9c7",
+  "story_id": "ST_5b55625669",
+  "comment_prompt": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 31 against Ratopati, Nepal Press and Lekhapatra: the 6 percent plus 6 percent provident fund from Magh 1, the Rs 2,000 monthly dearness allowance effective from Shrawan 1, festival expense of one month's pay after six months, and the dress allowance in Chaitra all appear in at least two of them. No invented detail. Approval column left blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+करार कर्मचारीलाई पनि सञ्चय कोष र महँगी भत्ता
+
+--- PINNED COMMENT (Nepali question) ---
+करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "करार कर्मचारीले आउँदो माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "माघ १ देखि सञ्चय कोष"
+    }
+  },
+  {
+    "text": "मासिक पारिश्रमिकको ६ प्रतिशत कर्मचारीले र ६ प्रतिशत सरकारले थप्नेछ, गरी १२ प्रतिशत कोषमा जम्मा हुनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "६+६ प्रतिशत"
+    }
+  },
+  {
+    "text": "महँगी भत्ता मासिक २ हजार रुपैयाँ २०८३ साउन १ गतेदेखि लागू हुने गरी तोकिएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "महँगी भत्ता २ हजार"
+    }
+  },
+  {
+    "text": "कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "चाडपर्व खर्च"
+    }
+  },
+  {
+    "text": "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता पाइनेछ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "चैतमा पोशाक भत्ता"
+    }
+  },
+  {
+    "text": "भूमि व्यवस्था, सहकारी तथा सामान्य प्रशासन मन्त्रालयले यो एकीकृत मापदण्ड लागू गरेको हो।",
+    "voice": "curious",
+    "pose": "curious",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "एकीकृत मापदण्ड"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: माघ १ देखि सञ्चय कोष"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: ६+६ प्रतिशत"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: महँगी भत्ता २ हजार"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: चाडपर्व खर्च"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: चैतमा पोशाक भत्ता"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: एकीकृत मापदण्ड"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षा सुविधा पाउने",
+  "youtube_description": "करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्। #NepalNews #ContractEmployees #ProvidentFund #khabarminutenepal",
+  "youtube_tags": [
+    "करार कर्मचारी",
+    "सञ्चय कोष",
+    "महँगी भत्ता"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#ContractEmployees",
+    "#ProvidentFund",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्। #NepalNews #ContractEmployees #ProvidentFund #khabarminutenepal",
+  "instagram_caption": "करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्। #NepalNews #ContractEmployees #ProvidentFund #khabarminutenepal",
+  "facebook_post": "करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्। #NepalNews #ContractEmployees #ProvidentFund #khabarminutenepal",
+  "threads_post": "करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्। #NepalNews #ContractEmployees #ProvidentFund #khabarminutenepal",
+  "linkedin_post": "करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्। #NepalNews #ContractEmployees #ProvidentFund #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Ratopati: Dec 30, 2026. https://www.ratopati.com/story/615141/contract-employees-will-receive-social-security-and-provident-fund-benefits-from-magh-1-dearness-allowance-of-rs-2000
+Nepal Press: Dec 30, 2026. https://www.nepalpress.com/2026/12/30/795150/government-contract-employees-will-receive-festival-clothing-and-dearness-allowances-provident-fund-facility-will-also-be-available-from-magh-1/
+Lekhapatra: 2026. https://elekhapatra.com/news/58353

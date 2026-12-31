@@ -1,0 +1,605 @@
+{
+ "id": "RV_20261231_f2a9c7",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ?",
+ "pinned_comment": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ?",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "माघ १ देखि सञ्चय कोष",
+   "sub": "",
+   "km_default": true,
+   "vo": "करार कर्मचारीले आउँदो माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षाको सुविधा पाउने भएका छन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261231_f2a9c7_01_a3fa2c.png",
+    "anim": {
+     "kind": "schedule",
+     "schedule": {
+      "start": "माघ १ गते",
+      "startAt": 0.25,
+      "at": 0.25
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "६+६ प्रतिशत",
+   "points": [
+    "मासिक पारिश्रमिकको ६ प्रतिशत कर्मचारीले र ६ प्रतिशत सरकारले"
+   ],
+   "km_default": true,
+   "vo": "मासिक पारिश्रमिकको ६ प्रतिशत कर्मचारीले र ६ प्रतिशत सरकारले थप्नेछ, गरी १२ प्रतिशत कोषमा जम्मा हुनेछ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261231_f2a9c7_02_52d9ac.png",
+    "anim": {
+     "kind": "waffle",
+     "waffle": {
+      "pct": 6.0,
+      "label": "६+६ प्रतिशत",
+      "at": 0.127,
+      "layout": {
+       "x0": 110,
+       "y0": 115,
+       "cell": 36,
+       "gap": 6
+      }
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "label": 72
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "month": "साउन",
+   "day": 1,
+   "headline": "महँगी भत्ता मासिक २ हजार रुपैयाँ २०८३ साउन १ गतेदेखि लागू हुने गरी तोकिएको छ।",
+   "weekday": "",
+   "type": "date",
+   "vo": "महँगी भत्ता मासिक २ हजार रुपैयाँ २०८३ साउन १ गतेदेखि लागू हुने गरी तोकिएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261231_f2a9c7_03_ce50e7.png",
+    "anim": {
+     "kind": "schedule",
+     "schedule": {
+      "start": "साउन १ गते",
+      "startAt": 0.445,
+      "at": 0.445
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "number": "६ महिना",
+   "headline": "कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्",
+   "sub": "",
+   "type": "scale",
+   "vo": "कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261231_f2a9c7_04_df2135.png",
+    "anim": {
+     "kind": "stat",
+     "stat": {
+      "prefix": "",
+      "num": 6.0,
+      "numText": "६",
+      "unit": "महिना",
+      "decimals": 0,
+      "comma": false,
+      "percent": null,
+      "label": "कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्",
+      "at": 0.07
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "num": 210,
+      "label": 44
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "चैतमा पोशाक भत्ता",
+   "points": [
+    "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता"
+   ],
+   "km_default": true,
+   "vo": "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा पोशाक भत्ता पाइनेछ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261231_f2a9c7_05_bb8033.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "निजामती कर्मचारीसरह वर्षमा एक पटक चैत महिनामा "
+       },
+       {
+        "t": "पोशाक भत्ता",
+        "hl": true,
+        "at": 0.616
+       },
+       {
+        "t": " पाइनेछ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "एकीकृत मापदण्ड",
+   "points": [
+    "भूमि व्यवस्था"
+   ],
+   "km_default": true,
+   "vo": "भूमि व्यवस्था, सहकारी तथा सामान्य प्रशासन मन्त्रालयले यो एकीकृत मापदण्ड लागू गरेको हो।",
+   "dark": true,
+   "voice_tone": "curious",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20261231_f2a9c7_06_8bb600.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "एकीकृत",
+        "key": false,
+        "at": 0.418
+       },
+       {
+        "t": "मापदण्ड",
+        "key": true,
+        "at": 0.462
+       }
+      ],
+      "icon": "building",
+      "at": 0.418
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "building": "<path pathLength=\"1\" d=\"M4 21V5h10v16\"/><path pathLength=\"1\" d=\"M14 10h6v11\"/><path pathLength=\"1\" d=\"M7 9h4M7 13h4M7 17h4\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ?",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "करारमा काम गर्नेलाई यो सुविधा पर्याप्त लाग्छ? कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "d4281dc950a1c02af4f1c5cedf79f3f58e7f4ac2db030d250ce9073d1b633639",
+  "plan_hash": "f90afba8fb799be27ab49fe3e64d17640b5030a1b5826fb32797a667212c0e52",
+  "selected": [
+   "main:hook",
+   "strip:schedule",
+   "main:points_plain",
+   "strip:waffle",
+   "main:date",
+   "strip:schedule",
+   "main:scale",
+   "strip:stat",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:bignum",
+   "main:date",
+   "main:engage",
+   "main:hook",
+   "main:points_plain",
+   "main:scale",
+   "strip:calendar",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:schedule",
+   "strip:stat",
+   "strip:waffle"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "schedule",
+    "score": 190.558,
+    "reason": [
+     "converter default card",
+     "explicit schedule relation"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:calendar",
+     "strip:evidence",
+     "strip:schedule"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "start",
+       "text": "माघ १ गते",
+       "start": 22,
+       "end": 31
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:calendar": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 2,
+    "selected_main": "points_plain",
+    "selected_strip": "waffle",
+    "score": 130.725,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:waffle"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "date",
+    "selected_strip": "schedule",
+    "score": 182.645,
+    "reason": [
+     "explicit month/day, no inferred weekday/year",
+     "explicit schedule relation"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:bignum",
+     "main:date",
+     "main:points_plain",
+     "main:scale",
+     "strip:calendar",
+     "strip:evidence",
+     "strip:phrase",
+     "strip:schedule",
+     "strip:stat"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "month",
+       "text": "साउन",
+       "start": 38,
+       "end": 42
+      },
+      {
+       "field": "headline",
+       "text": "महँगी भत्ता मासिक २ हजार रुपैयाँ २०८३ साउन १ गतेदेखि लागू हुने गरी तोकिएको छ।",
+       "start": 0,
+       "end": 77
+      }
+     ],
+     "strip": [
+      {
+       "field": "start",
+       "text": "साउन १ गते",
+       "start": 38,
+       "end": 48
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "main:scale": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:calendar": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:stat": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 4,
+    "selected_main": "scale",
+    "selected_strip": "stat",
+    "score": 147.712,
+    "reason": [
+     "narrated quantity, non-counting",
+     "narrated quantity"
+    ],
+    "penalties": [
+     "duplicate emphasis"
+    ],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "main:scale",
+     "strip:evidence",
+     "strip:phrase",
+     "strip:stat"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "number",
+       "text": "६ महिना",
+       "start": 8,
+       "end": 15
+      },
+      {
+       "field": "headline",
+       "text": "कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्",
+       "start": 0,
+       "end": 94
+      }
+     ],
+     "strip": [
+      {
+       "field": "value",
+       "text": "६ महिना",
+       "start": 8,
+       "end": 15
+      },
+      {
+       "field": "label",
+       "text": "कम्तीमा ६ महिना सेवा गरेका कर्मचारीले वर्षमा एक महिनाको पारिश्रमिक बराबर चाडपर्व खर्च पाउनेछन्",
+       "start": 0,
+       "end": 94
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 105.159,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 6,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.178,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 7,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:place": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:units": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "5dda0e9bbf483a511ffb445505d4fb5d270ffd6637d0382bbe580c4a1551782b"
+ }
+}

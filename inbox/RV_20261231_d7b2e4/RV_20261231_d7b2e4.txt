@@ -1,0 +1,307 @@
+REVIEW ID: RV_20261231_d7b2e4
+TOPIC: राष्ट्रिय एकता तथा मेलमिलाप दिवस : कांग्रेसभित्रै विभाजन
+MODEL: assistant_draft
+STORY ID: ST_d00d69e540
+DATE: 2026-12-31T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.onlinekhabar.com/2026/12/2087834/congress-celebrating-reconciliation-day-but-discord-within-its-own-house
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+नेपाली कांग्रेस र भ्रातृसंस्थाले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छन्। २०३३ पुस १६ गते बीपी कोइराला, गणेशमान सिंहलगायतका नेता भारतको निर्वासनबाट स्वदेश फर्किएका थिए। यसपटक दिवसको सन्देश र पार्टीको आन्तरिक अवस्थाबीच विरोधाभास देखिएको छ। गगन थापा पक्ष र शेरबहादुर देउवा पक्षले छुट्टाछुट्टै महाधिवेशन गरेपछि कांग्रेस विभाजित छ। आधिकारिकतासम्बन्धी मुद्दा सर्वोच्च अदालतमा विचाराधीन छ। शेखर कोइरालाले मेलमिलाप दिवसकै अवसर पारेर छुट्टै एकता अभियान सुरु गर्ने भएका छन्।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "आज मेलमिलाप दिवस"
+    },
+    "caption_text": "आज मेलमिलाप दिवस",
+    "big_hook_text": "आज मेलमिलाप दिवस",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "२०३३ पुस १६"
+    },
+    "caption_text": "२०३३ पुस १६",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सन्देश र अवस्था फरक"
+    },
+    "caption_text": "सन्देश र अवस्था फरक",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "कांग्रेस विभाजित"
+    },
+    "caption_text": "कांग्रेस विभाजित",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सर्वोच्चमा मुद्दा"
+    },
+    "caption_text": "सर्वोच्चमा मुद्दा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "छुट्टै एकता अभियान"
+    },
+    "caption_text": "छुट्टै एकता अभियान",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Dec 31, 2026 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20261231_d7b2e4",
+  "story_id": "ST_d00d69e540",
+  "comment_prompt": "मेलमिलाप दिवसको आजको अर्थ तपाईंलाई के लाग्छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Dec 31 against Online Khabar and Nepal Press: 16 Poush is marked as National Unity and Reconciliation Day, the 2033 return from exile is the basis, and the party is split between the Gagan Thapa and Deuba factions with a legitimacy case in the Supreme Court. Shekhar Koirala's separate campaign is reported without a date because the source article predates today. No allegation against any person is repeated. No invented detail. Approval column left blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+पुस १६ : मेलमिलाप दिवस, तर कांग्रेस एक ठाउँमा छैन
+
+--- PINNED COMMENT (Nepali question) ---
+मेलमिलाप दिवसको आजको अर्थ तपाईंलाई के लाग्छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "नेपाली कांग्रेस र भ्रातृसंस्थाले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "आज मेलमिलाप दिवस"
+    }
+  },
+  {
+    "text": "२०३३ पुस १६ गते बीपी कोइराला, गणेशमान सिंहलगायतका नेता भारतको निर्वासनबाट स्वदेश फर्किएका थिए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "२०३३ पुस १६"
+    }
+  },
+  {
+    "text": "यसपटक दिवसको सन्देश र पार्टीको आन्तरिक अवस्थाबीच विरोधाभास देखिएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सन्देश र अवस्था फरक"
+    }
+  },
+  {
+    "text": "गगन थापा पक्ष र शेरबहादुर देउवा पक्षले छुट्टाछुट्टै महाधिवेशन गरेपछि कांग्रेस विभाजित छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "कांग्रेस विभाजित"
+    }
+  },
+  {
+    "text": "आधिकारिकतासम्बन्धी मुद्दा सर्वोच्च अदालतमा विचाराधीन छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सर्वोच्चमा मुद्दा"
+    }
+  },
+  {
+    "text": "शेखर कोइरालाले मेलमिलाप दिवसकै अवसर पारेर छुट्टै एकता अभियान सुरु गर्ने भएका छन्।",
+    "voice": "curious",
+    "pose": "curious",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "छुट्टै एकता अभियान"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: आज मेलमिलाप दिवस"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: २०३३ पुस १६"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: सन्देश र अवस्था फरक"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: कांग्रेस विभाजित"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: सर्वोच्चमा मुद्दा"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: छुट्टै एकता अभियान"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "राष्ट्रिय एकता तथा मेलमिलाप दिवस : कांग्रेसभित्रै विभाजन",
+  "youtube_description": "नेपाली कांग्रेसले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छ। #NepalNews #NepaliCongress #MilmilapDiwas #khabarminutenepal",
+  "youtube_tags": [
+    "नेपाली कांग्रेस",
+    "मेलमिलाप दिवस",
+    "राजनीति"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#NepaliCongress",
+    "#MilmilapDiwas",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "नेपाली कांग्रेसले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छ। #NepalNews #NepaliCongress #MilmilapDiwas #khabarminutenepal",
+  "instagram_caption": "नेपाली कांग्रेसले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छ। #NepalNews #NepaliCongress #MilmilapDiwas #khabarminutenepal",
+  "facebook_post": "नेपाली कांग्रेसले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छ। #NepalNews #NepaliCongress #MilmilapDiwas #khabarminutenepal",
+  "threads_post": "नेपाली कांग्रेसले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छ। #NepalNews #NepaliCongress #MilmilapDiwas #khabarminutenepal",
+  "linkedin_post": "नेपाली कांग्रेसले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छ। #NepalNews #NepaliCongress #MilmilapDiwas #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Online Khabar: Dec 31, 2026. https://www.onlinekhabar.com/2026/12/2087834/congress-celebrating-reconciliation-day-but-discord-within-its-own-house
+Nepal Press: Dec 29, 2026. https://nepalpress.com/2026/12/29/794843/shekhar-launches-a-unique-campaign-to-reconcile-congress-on-the-occasion-of-national-reconciliation-day/
