@@ -1,0 +1,227 @@
+{
+  "design": "line_sync_v2",
+  "half_ranges": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "cuts_sec": [
+    10.433125,
+    23.817458333333335,
+    33.730958333333334,
+    43.14191666666667,
+    49.632875,
+    60.76383333333334
+  ],
+  "diagnostics": [
+    {
+      "half": 1,
+      "card_count": 4,
+      "sync_method": "ctc_missing_recovered",
+      "original_master_sha256": "2761195e2812058ae418452e6ade76ef6db747b5b886b128a34e036688e76820",
+      "used_master_sha256": "39e0dbf9f52b693ece99412162d3154cfe01686a12af3634669a139e33ececad",
+      "seconds": 42.14191666666667,
+      "ctc": {
+        "spoken_form_version": "numbers-english-unverified-v4",
+        "alignment_targets": [
+          {
+            "original": "नेपाली कांग्रेस र भ्रातृसंस्थाले आज पुस १६ लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छन्।",
+            "spoken": "नेपाली कांग्रेस र भ्रातृसंस्थाले आज पुस सोह्र लाई राष्ट्रिय एकता तथा मेलमिलाप दिवसका रूपमा मनाउँदै छन्।",
+            "mapping": [
+              {
+                "original": "१६",
+                "spoken": "सोह्र",
+                "start": 40,
+                "end": 42,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "original": "२०३३ पुस १६ गते बीपी कोइराला, गणेशमान सिंहलगायतका नेता भारतको निर्वासनबाट स्वदेश फर्किएका थिए।",
+            "spoken": "दुई हजार तेत्तिस पुस सोह्र गते बीपी कोइराला, गणेशमान सिंहलगायतका नेता भारतको निर्वासनबाट स्वदेश फर्किएका थिए।",
+            "mapping": [
+              {
+                "original": "२०३३",
+                "spoken": "दुई हजार तेत्तिस",
+                "start": 0,
+                "end": 4,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              },
+              {
+                "original": "१६",
+                "spoken": "सोह्र",
+                "start": 9,
+                "end": 11,
+                "rule": "numbers-english-unverified-v4",
+                "note": ""
+              }
+            ]
+          },
+          {
+            "original": "यसपटक दिवसको सन्देश र पार्टीको आन्तरिक अवस्थाबीच विरोधाभास देखिएको छ।",
+            "spoken": "यसपटक दिवसको सन्देश र पार्टीको आन्तरिक अवस्थाबीच विरोधाभास देखिएको छ।",
+            "mapping": []
+          },
+          {
+            "original": "गगन थापा पक्ष र शेरबहादुर देउवा पक्षले छुट्टाछुट्टै महाधिवेशन गरेपछि कांग्रेस विभाजित छ।",
+            "spoken": "गगन थापा पक्ष र शेरबहादुर देउवा पक्षले छुट्टाछुट्टै महाधिवेशन गरेपछि कांग्रेस विभाजित छ।",
+            "mapping": []
+          }
+        ],
+        "engine": "km-onnx-int8-1",
+        "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+        "master_sha256": "2761195e2812058ae418452e6ade76ef6db747b5b886b128a34e036688e76820",
+        "greedy": "नेपाली कङ्ग्रेश र भरात्री संस्थाले आजव पुस श्ो्रलाई राष्ट्रिय एकता तथा मिलमिलाब दिवसका रूपमा मनाउँदैछन्दुई हजार त्यत्तीश पुस श्ोह्र गते वीपी कोइराला गणिशमाण सिं लगाएतका नेता भारतको निर्वासनबाट स्वदेश फर्किएका थिएयस्पटक दिवसको सन्देश र पार्टीको आन्तरिक अवस्था बिच बिरौधा भास देखिएको छ ",
+        "present_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [
+          3
+        ],
+        "transcript_char_match": 0.9041666666666667,
+        "scores": [
+          -1.439092861138003,
+          -1.225706100711735,
+          -0.6664989095192444
+        ],
+        "cuts_sec": [
+          9.433125,
+          20.817458333333335
+        ],
+        "boundaries": [
+          {
+            "left_anchor": 8.203128772051997,
+            "right_anchor": 10.664067403667595,
+            "scores": [
+              -1.439092861138003,
+              -1.225706100711735
+            ],
+            "candidates": [
+              {
+                "cut": 9.433125,
+                "valley_start": 8.303125,
+                "valley_end": 10.563125000000001,
+                "quiet_sec": 2.2600000000000002,
+                "rms": 1.0934572000891889e-05,
+                "cost": -2.2599905382428043
+              }
+            ],
+            "selected": {
+              "cut": 9.433125,
+              "valley_start": 8.303125,
+              "valley_end": 10.563125000000001,
+              "quiet_sec": 2.2600000000000002,
+              "rms": 1.0934572000891889e-05,
+              "cost": -2.2599905382428043
+            }
+          },
+          {
+            "left_anchor": 19.58747089716806,
+            "right_anchor": 22.068417159935006,
+            "scores": [
+              -1.225706100711735,
+              -0.6664989095192444
+            ],
+            "candidates": [
+              {
+                "cut": 20.817458333333335,
+                "valley_start": 19.687458333333336,
+                "valley_end": 21.947458333333334,
+                "quiet_sec": 2.2600000000000002,
+                "rms": 1.4360491715416552e-06,
+                "cost": -2.2597902860956363
+              }
+            ],
+            "selected": {
+              "cut": 20.817458333333335,
+              "valley_start": 19.687458333333336,
+              "valley_end": 21.947458333333334,
+              "quiet_sec": 2.2600000000000002,
+              "rms": 1.4360491715416552e-06,
+              "cost": -2.2597902860956363
+            }
+          }
+        ],
+        "gates": "provisional thresholds; card listening review still required"
+      },
+      "recovered": [
+        {
+          "card": 4,
+          "master_sha256": "d32c5e1bff0391c974a2dc449b2c4e3587140fc9e24e3e6ffca392c41504cb13"
+        }
+      ],
+      "manual_override": false,
+      "word_identity_certified": false
+    },
+    {
+      "half": 2,
+      "card_count": 3,
+      "sync_method": "ctc_missing_recovered",
+      "original_master_sha256": "a0da1967c4733680dc7ec4aefb1fc9dc4dc63654b95704021c7236f4e041d944",
+      "used_master_sha256": "cc0d54fdd53a3c529b9de17bf92c291d0ab2ed7d5591f0e31dbeb12bb10ec215",
+      "seconds": 22.592875,
+      "ctc": {
+        "spoken_form_version": "numbers-english-unverified-v4",
+        "alignment_targets": [
+          {
+            "original": "आधिकारिकतासम्बन्धी मुद्दा सर्वोच्च अदालतमा विचाराधीन छ।",
+            "spoken": "आधिकारिकतासम्बन्धी मुद्दा सर्वोच्च अदालतमा विचाराधीन छ।",
+            "mapping": []
+          },
+          {
+            "original": "शेखर कोइरालाले मेलमिलाप दिवसकै अवसर पारेर छुट्टै एकता अभियान सुरु गर्ने भएका छन्।",
+            "spoken": "शेखर कोइरालाले मेलमिलाप दिवसकै अवसर पारेर छुट्टै एकता अभियान सुरु गर्ने भएका छन्।",
+            "mapping": []
+          },
+          {
+            "original": "मेलमिलाप दिवसको आजको अर्थ तपाईंलाई के लाग्छ? कमेन्टमा भन्नुस्।",
+            "spoken": "मेलमिलाप दिवसको आजको अर्थ तपाईंलाई के लाग्छ? कमेन्टमा भन्नुस्।",
+            "mapping": []
+          }
+        ],
+        "engine": "km-onnx-int8-1",
+        "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+        "master_sha256": "a0da1967c4733680dc7ec4aefb1fc9dc4dc63654b95704021c7236f4e041d944",
+        "greedy": "आधिकारीकता सम्बन्धी मुद्दा सर्वोच्छ आदालतमा बिचारा धिन्छ ",
+        "present_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "transcript_char_match": 0.8888888888888888,
+        "scores": [
+          -1.747956716949496
+        ],
+        "cuts_sec": [],
+        "boundaries": [],
+        "gates": "provisional thresholds; card listening review still required"
+      },
+      "recovered": [
+        {
+          "card": 6,
+          "master_sha256": "c649dab469cdb12ec5bb4daf1c03c1c44490492f3a4b7fde3f440c9b40cdfe09"
+        },
+        {
+          "card": 7,
+          "master_sha256": "8008618619f9511a11de8d480b45d4e8aa508b98405e809d6a605559c3a0e035"
+        }
+      ],
+      "manual_override": false,
+      "word_identity_certified": false
+    }
+  ],
+  "master_sha256": "e7ab14d2777dc9eafa8e65c883c1e0c2ba124c78dd144c9a723d0bbb23619e4d",
+  "internal_word_completeness": "CTC provisional; line-to-audio mapping is recorded separately from word identity."
+}

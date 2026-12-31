@@ -1,0 +1,24 @@
+{
+  "master_sha256": "8008618619f9511a11de8d480b45d4e8aa508b98405e809d6a605559c3a0e035",
+  "cuts_sec": [],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "मेलमिलाप दिवसको आजको अर्थ तपाईंलाई के लाग्छ? कमेन्टमा भन्नुस्।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 4.971,
+      "duration_sec": 4.971,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

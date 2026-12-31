@@ -1,0 +1,56 @@
+{
+  "original_sha256": "a0da1967c4733680dc7ec4aefb1fc9dc4dc63654b95704021c7236f4e041d944",
+  "missing_cards": [
+    {
+      "card": 6,
+      "master_sha256": "c649dab469cdb12ec5bb4daf1c03c1c44490492f3a4b7fde3f440c9b40cdfe09"
+    },
+    {
+      "card": 7,
+      "master_sha256": "8008618619f9511a11de8d480b45d4e8aa508b98405e809d6a605559c3a0e035"
+    }
+  ],
+  "repaired_sha256": "cc0d54fdd53a3c529b9de17bf92c291d0ab2ed7d5591f0e31dbeb12bb10ec215",
+  "cuts_sec": [
+    5.490958333333333,
+    16.621916666666667
+  ],
+  "ctc": {
+    "spoken_form_version": "numbers-english-unverified-v4",
+    "alignment_targets": [
+      {
+        "original": "आधिकारिकतासम्बन्धी मुद्दा सर्वोच्च अदालतमा विचाराधीन छ।",
+        "spoken": "आधिकारिकतासम्बन्धी मुद्दा सर्वोच्च अदालतमा विचाराधीन छ।",
+        "mapping": []
+      },
+      {
+        "original": "शेखर कोइरालाले मेलमिलाप दिवसकै अवसर पारेर छुट्टै एकता अभियान सुरु गर्ने भएका छन्।",
+        "spoken": "शेखर कोइरालाले मेलमिलाप दिवसकै अवसर पारेर छुट्टै एकता अभियान सुरु गर्ने भएका छन्।",
+        "mapping": []
+      },
+      {
+        "original": "मेलमिलाप दिवसको आजको अर्थ तपाईंलाई के लाग्छ? कमेन्टमा भन्नुस्।",
+        "spoken": "मेलमिलाप दिवसको आजको अर्थ तपाईंलाई के लाग्छ? कमेन्टमा भन्नुस्।",
+        "mapping": []
+      }
+    ],
+    "engine": "km-onnx-int8-1",
+    "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+    "master_sha256": "a0da1967c4733680dc7ec4aefb1fc9dc4dc63654b95704021c7236f4e041d944",
+    "greedy": "आधिकारीकता सम्बन्धी मुद्दा सर्वोच्छ आदालतमा बिचारा धिन्छ ",
+    "present_indices": [
+      0
+    ],
+    "missing_indices": [
+      1,
+      2
+    ],
+    "transcript_char_match": 0.8888888888888888,
+    "scores": [
+      -1.747956716949496
+    ],
+    "cuts_sec": [],
+    "boundaries": [],
+    "gates": "provisional thresholds; card listening review still required"
+  }
+}
