@@ -1,9 +1,10 @@
 {
   "attempt_id": "c6647642-fbeb-4984-840b-aa0df4b682f3",
   "channel_id": "1404139492777541",
+  "container_id": "29999220449744413",
   "media_url": "https://perfectprajwal1.github.io/km-media/RV_20261231_d7b2e4.mp4",
   "platform": "facebook",
-  "stage": "before_create",
+  "stage": "upload",
   "state": "pending",
   "story_id": "RV_20261231_d7b2e4"
 }
