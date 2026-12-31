@@ -1,40 +1,6 @@
 {
   "reels": [
     {
-      "content_hash": "379458219f32d7e8b984eae95882502263c5b7470b1d34a868a1348fb58ff0f2",
-      "eligible": [
-        "main:engage",
-        "main:hook",
-        "main:points_plain",
-        "strip:evidence",
-        "strip:phrase",
-        "strip:place",
-        "strip:quote"
-      ],
-      "id": "RV_20261020_nqzpz8",
-      "missed": {
-        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
-      },
-      "plan_hash": "46456b8fc85f6325ea9ef9d47e57d2faf2910767609524855cb9d287874ec50e",
-      "rendered_at": 1792502777.3219397,
-      "selected": [
-        "main:hook",
-        "strip:evidence",
-        "main:points_plain",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:quote",
-        "main:points_plain",
-        "strip:place",
-        "main:points_plain",
-        "strip:evidence",
-        "main:points_plain",
-        "strip:phrase",
-        "main:engage"
-      ]
-    },
-    {
       "content_hash": "426aeee925de20c6953b9b345d894518d332ba5c58b3ffa31ef1b08ba327adb6",
       "eligible": [
         "main:date",
@@ -729,6 +695,43 @@
         "strip:evidence",
         "main:engage"
       ]
+    },
+    {
+      "content_hash": "8a9d8cc8fa180d24ef1951e465710fb39d384ac1e7067590ee417c4db032479e",
+      "eligible": [
+        "main:date",
+        "main:engage",
+        "main:hook",
+        "main:points_plain",
+        "strip:calendar",
+        "strip:evidence",
+        "strip:phrase",
+        "strip:schedule"
+      ],
+      "id": "RV_20261231_c3f81a",
+      "missed": {
+        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:calendar": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+      },
+      "plan_hash": "b075330a1e44a883833ad1e3d5c6ed7f2228646d62b87e79afb2fed7e159ce45",
+      "rendered_at": 1798706111.0177395,
+      "selected": [
+        "main:hook",
+        "strip:phrase",
+        "main:date",
+        "strip:schedule",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:phrase",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:phrase",
+        "main:engage"
+      ]
     }
   ],
   "seen": {
@@ -771,27 +774,28 @@
     "RV_20261229_dd43b8:8a37924e2bb246870da9c41242cdd9ca13b92f6b6c2ba3092247b2523579dfdf": "ef1235b0f51384b0f37d585ae14e5aa247e0d902453b7a0457273d516b8a5d8c",
     "RV_20261230_482e44:583c5846f84b7bbe589d9fbb6ef67826a8d44f120da1e0bd383bde545ac0e184": "fabde3bd6d9b452257fbf42b918d75c2f3feb5a39df3b749901d495100419216",
     "RV_20261230_ae61ab:6faa497255c9d7ae1cacd6d4cba9168ac12952d9c2f4c871b7e82aad20cb1e13": "8cf72441886727c45f7a79ed195ce423e00ed18ce40f282bf1ba7a2f5275298e",
-    "RV_20261230_cfb10a:244b0073777fd9f1d1a05de4c05ed11ef6d84f92dafce3a1e6ceb1d440fcd312": "9d3e63b72c7150008163de77e61322595160a64dd65946ef4c2fb86d1062fa44"
+    "RV_20261230_cfb10a:244b0073777fd9f1d1a05de4c05ed11ef6d84f92dafce3a1e6ceb1d440fcd312": "9d3e63b72c7150008163de77e61322595160a64dd65946ef4c2fb86d1062fa44",
+    "RV_20261231_c3f81a:8a9d8cc8fa180d24ef1951e465710fb39d384ac1e7067590ee417c4db032479e": "b075330a1e44a883833ad1e3d5c6ed7f2228646d62b87e79afb2fed7e159ce45"
   },
   "used_total": {
     "main:bignum": 20,
-    "main:date": 6,
-    "main:engage": 40,
-    "main:hook": 40,
+    "main:date": 7,
+    "main:engage": 41,
+    "main:hook": 41,
     "main:next": 1,
     "main:place": 5,
-    "main:points_plain": 145,
+    "main:points_plain": 149,
     "main:scale": 21,
     "main:versus": 1,
     "strip:calendar": 4,
     "strip:compare": 1,
-    "strip:evidence": 79,
+    "strip:evidence": 81,
     "strip:incident": 3,
     "strip:money": 1,
-    "strip:phrase": 62,
+    "strip:phrase": 65,
     "strip:place": 30,
     "strip:quote": 3,
-    "strip:schedule": 6,
+    "strip:schedule": 7,
     "strip:stat": 25,
     "strip:track": 2,
     "strip:units": 11,
