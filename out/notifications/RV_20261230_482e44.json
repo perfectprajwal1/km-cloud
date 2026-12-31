@@ -1,7 +1,6 @@
 {
-  "attempt_id": "1c4cfeec-6125-4ed6-b9e2-0e45e93a0256",
+  "attempt_id": "5898ff36-93bd-4da5-a376-bac08f10bbcf",
   "body": "Reel RV_20261230_482e44 - लघुवित्तले ६० प्रतिशत कर्जा वार्षिक ५ लाखभन्दा थोरै कमाउनेलाई दिनुपर्ने\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): tiktok, facebook, instagram, threads.\nNot submitted; safety/connection check needed: youtube.\nDetails: GitHub Actions summary and km-state artifact.",
-  "message_id": "",
-  "state": "failed",
+  "state": "claimed",
   "story_id": "RV_20261230_482e44"
 }
