@@ -1,6 +1,7 @@
 {
   "attempt_id": "6b4cd81e-3db1-4b57-9b27-7cab53c0a875",
   "body": "Reel RV_20261230_ae61ab - राष्ट्रपतिले गरे विशेष अधिवेशन अन्त्य, पुस २० मा दुवै सदनको अधिवेशन आह्वान\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): tiktok, facebook, instagram, threads.\nSubmission outcome uncertain; inspect before retry: youtube.\nDetails: GitHub Actions summary and km-state artifact.",
-  "state": "claimed",
+  "message_id": "",
+  "state": "failed",
   "story_id": "RV_20261230_ae61ab"
 }
