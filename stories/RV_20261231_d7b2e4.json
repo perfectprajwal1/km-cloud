@@ -323,7 +323,7 @@
     "line": 1,
     "selected_main": "hook",
     "selected_strip": "schedule",
-    "score": 186.505,
+    "score": 186.345,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -353,7 +353,7 @@
     "line": 2,
     "selected_main": "date",
     "selected_strip": "calendar",
-    "score": 181.192,
+    "score": 180.947,
     "reason": [
      "explicit month/day, no inferred weekday/year",
      "explicit date; neighboring day tiles are diagram context"
@@ -423,7 +423,7 @@
     "line": 3,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 105.159,
+    "score": 105.16,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -455,7 +455,7 @@
     "line": 4,
     "selected_main": "points_plain",
     "selected_strip": "phrase",
-    "score": 97.178,
+    "score": 97.175,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -492,7 +492,7 @@
     "line": 5,
     "selected_main": "points_plain",
     "selected_strip": "evidence",
-    "score": 97.159,
+    "score": 97.16,
     "reason": [
      "converter default card",
      "converter default strip"
@@ -529,7 +529,7 @@
     "line": 6,
     "selected_main": "points_plain",
     "selected_strip": "phrase",
-    "score": 97.178,
+    "score": 97.175,
     "reason": [
      "converter default card",
      "converter default strip"
