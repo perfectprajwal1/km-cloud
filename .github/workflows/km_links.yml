@@ -1,0 +1,48 @@
+name: KM links
+# Read-only: turn recorded post ids into public permalinks for one reel.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'JSON: {"tiktok_buffer":"..","facebook":"..","instagram":"..","threads":".."}'
+        required: true
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch permalinks
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          ids = json.loads(os.environ["IDS"]); out = {}
+          def get(url):
+              try:
+                  with urllib.request.urlopen(url, timeout=40) as r: return json.loads(r.read().decode())
+              except Exception as e: return {"error": str(e)[:200]}
+          if ids.get("instagram") and os.environ.get("IG_TOKEN"):
+              out["instagram"] = get("https://graph.instagram.com/v21.0/%s?fields=permalink&access_token=%s" % (ids["instagram"], os.environ["IG_TOKEN"]))
+          if ids.get("threads") and os.environ.get("THREADS_TOKEN"):
+              out["threads"] = get("https://graph.threads.com/v1.0/%s?fields=permalink&access_token=%s" % (ids["threads"], os.environ["THREADS_TOKEN"]))
+          if ids.get("facebook") and os.environ.get("FB_PAGE_TOKEN"):
+              out["facebook"] = get("https://graph.facebook.com/v21.0/%s?fields=permalink_url&access_token=%s" % (ids["facebook"], os.environ["FB_PAGE_TOKEN"]))
+          key = os.environ.get("BUFFER_API_KEY","")
+          if ids.get("tiktok_buffer") and key:
+              q = '{ post(input:{id:"%s"}) { id status externalLink } }' % ids["tiktok_buffer"]
+              req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": q}).encode(), method="POST")
+              req.add_header("Authorization", "Bearer "+key); req.add_header("Content-Type","application/json")
+              try:
+                  with urllib.request.urlopen(req, timeout=40) as r: out["tiktok"] = json.loads(r.read().decode())
+              except Exception as e: out["tiktok"] = {"error": str(e)[:200]}
+          print("LINKS_JSON " + json.dumps(out, ensure_ascii=False))
+          PY
