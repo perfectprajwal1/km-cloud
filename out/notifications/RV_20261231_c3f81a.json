@@ -1,6 +1,7 @@
 {
   "attempt_id": "2fcb67ff-9009-4919-a18a-b498a37ca5d1",
   "body": "Reel RV_20261231_c3f81a - रुस र युक्रेनबीच दोस्रो ४८ घण्टे युद्धविराम लागू, जनवरी १ सम्म कायम रहने\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): tiktok, facebook, instagram, threads.\nNot submitted; safety/connection check needed: youtube.\nDetails: GitHub Actions summary and km-state artifact.",
-  "state": "claimed",
+  "message_id": "",
+  "state": "failed",
   "story_id": "RV_20261231_c3f81a"
 }
