@@ -1,7 +1,6 @@
 {
-  "attempt_id": "467944d6-5865-45e7-aa6f-04aa648cf26f",
-  "body": "Reel RV_20261231_d7b2e4 - राष्ट्रिय एकता तथा मेलमिलाप दिवस : कांग्रेसभित्रै विभाजन\nDrive copy is ready.\nSubmission accepted (final delivery not checked): tiktok, facebook, instagram, threads.\nNot submitted; safety/connection check needed: youtube.\nDetails: GitHub Actions summary and km-state artifact.",
-  "message_id": "",
-  "state": "failed",
+  "attempt_id": "b53ac146-89ef-463d-a1a9-b298188b984c",
+  "body": "Reel RV_20261231_d7b2e4 - राष्ट्रिय एकता तथा मेलमिलाप दिवस : कांग्रेसभित्रै विभाजन\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): facebook, instagram, threads.\nNot submitted; safety/connection check needed: tiktok, youtube, linkedin.\nDetails: GitHub Actions summary and km-state artifact.",
+  "state": "claimed",
   "story_id": "RV_20261231_d7b2e4"
 }
