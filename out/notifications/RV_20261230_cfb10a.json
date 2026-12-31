@@ -1,7 +1,6 @@
 {
-  "attempt_id": "165e6e40-a8ee-4e79-9a35-deb243c85b4c",
+  "attempt_id": "39e88833-bf96-4276-9d34-8c630c5e0b81",
   "body": "Reel RV_20261230_cfb10a - तमु ल्होसार : गुरुङ समुदायले पुरानो वर्ष बिदाइ गरी नयाँ वर्ष मनाउँदै\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): tiktok, facebook, instagram, threads.\nNot submitted; safety/connection check needed: youtube.\nDetails: GitHub Actions summary and km-state artifact.",
-  "message_id": "",
-  "state": "failed",
+  "state": "claimed",
   "story_id": "RV_20261230_cfb10a"
 }
