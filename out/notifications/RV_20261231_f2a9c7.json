@@ -1,6 +1,7 @@
 {
   "attempt_id": "233d2644-eeee-4e33-aef7-8e075920bbff",
   "body": "Reel RV_20261231_f2a9c7 - करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षा सुविधा पाउने\nPosting deferred or reel incomplete. Check the saved run/state logs first.\nDetails: GitHub Actions summary and km-state artifact.",
-  "state": "claimed",
+  "message_id": "",
+  "state": "failed",
   "story_id": "RV_20261231_f2a9c7"
 }
