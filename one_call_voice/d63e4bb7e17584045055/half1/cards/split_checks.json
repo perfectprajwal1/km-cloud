@@ -1,0 +1,70 @@
+{
+  "master_sha256": "e74b76eeacf4119cb413b1563112c676cc9fc7ba757bb58c707d56f46834fbcc",
+  "cuts_sec": [
+    6.290958333333333,
+    13.901916666666667,
+    21.192875
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 6.291,
+      "duration_sec": 6.291,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "मुक्तिनाथ मन्दिर परिसर, पुराङ र रानीपौवा बजार हिउँले ढाकिएका छन्।",
+      "master_start_sec": 6.291,
+      "master_end_sec": 13.902,
+      "duration_sec": 7.611,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "यस मौसममा मुक्तिनाथ क्षेत्रमा यो दोस्रो हिमपात हो।",
+      "master_start_sec": 13.902,
+      "master_end_sec": 21.193,
+      "duration_sec": 7.291,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 4,
+      "expected_text": "हिमपातसँगै तापक्रम माइनस १२ डिग्री सेल्सियसभन्दा तल झरेको छ।",
+      "master_start_sec": 21.193,
+      "master_end_sec": 30.684,
+      "duration_sec": 9.491,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

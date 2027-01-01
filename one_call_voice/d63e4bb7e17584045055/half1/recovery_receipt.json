@@ -1,0 +1,76 @@
+{
+  "original_sha256": "c8db0171494a243b2a07eb763d0df2a43fdcf15870b8abb5c685d848677e654f",
+  "missing_cards": [
+    {
+      "card": 2,
+      "master_sha256": "6fe76f534eb8560b3cefec5108610af08c732532cba38f8354f7b28563ad819f"
+    },
+    {
+      "card": 3,
+      "master_sha256": "261d4482d7b3522f44fa39363954158ebd7862180117990da4798227ac2cc0bb"
+    },
+    {
+      "card": 4,
+      "master_sha256": "caf077e7c8bac5182589b52c715357947ec08191740f70188eaf69c4dfacf6da"
+    }
+  ],
+  "repaired_sha256": "e74b76eeacf4119cb413b1563112c676cc9fc7ba757bb58c707d56f46834fbcc",
+  "cuts_sec": [
+    6.290958333333333,
+    13.901916666666667,
+    21.192875
+  ],
+  "ctc": {
+    "spoken_form_version": "numbers-english-unverified-v4",
+    "alignment_targets": [
+      {
+        "original": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ।",
+        "spoken": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ।",
+        "mapping": []
+      },
+      {
+        "original": "मुक्तिनाथ मन्दिर परिसर, पुराङ र रानीपौवा बजार हिउँले ढाकिएका छन्।",
+        "spoken": "मुक्तिनाथ मन्दिर परिसर, पुराङ र रानीपौवा बजार हिउँले ढाकिएका छन्।",
+        "mapping": []
+      },
+      {
+        "original": "यस मौसममा मुक्तिनाथ क्षेत्रमा यो दोस्रो हिमपात हो।",
+        "spoken": "यस मौसममा मुक्तिनाथ क्षेत्रमा यो दोस्रो हिमपात हो।",
+        "mapping": []
+      },
+      {
+        "original": "हिमपातसँगै तापक्रम माइनस १२ डिग्री सेल्सियसभन्दा तल झरेको छ।",
+        "spoken": "हिमपातसँगै तापक्रम माइनस बाह्र डिग्री सेल्सियसभन्दा तल झरेको छ।",
+        "mapping": [
+          {
+            "original": "१२",
+            "spoken": "बाह्र",
+            "start": 25,
+            "end": 27,
+            "rule": "numbers-english-unverified-v4",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "engine": "km-onnx-int8-1",
+    "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+    "master_sha256": "c8db0171494a243b2a07eb763d0df2a43fdcf15870b8abb5c685d848677e654f",
+    "greedy": "बारी हिम्पात पछि मुस्ताङको मुख्तिनातक्षेत्र सिताममै बनेको छ ",
+    "present_indices": [
+      0
+    ],
+    "missing_indices": [
+      1,
+      2,
+      3
+    ],
+    "transcript_char_match": 0.8846153846153846,
+    "scores": [
+      -0.7247653847902863
+    ],
+    "cuts_sec": [],
+    "boundaries": [],
+    "gates": "provisional thresholds; card listening review still required"
+  }
+}

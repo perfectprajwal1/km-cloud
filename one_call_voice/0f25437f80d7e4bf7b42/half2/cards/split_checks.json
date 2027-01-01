@@ -1,0 +1,55 @@
+{
+  "master_sha256": "dca851b454da5dbfd7fef9e690d5e91eaab8231a8041bb8fb8f06c06025bdc93",
+  "cuts_sec": [
+    6.152875,
+    11.756250000000001
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "राष्ट्रिय गौरवको यो आयोजना नेपाली सेनाको व्यवस्थापनमा बनिरहेको छ।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 6.153,
+      "duration_sec": 6.153,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "आयोजना दशकभन्दा लामो समयदेखि निर्माणाधीन छ।",
+      "master_start_sec": 6.153,
+      "master_end_sec": 11.756,
+      "duration_sec": 5.603,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "फास्ट ट्र्याक तीन वर्षमा सकिएला जस्तो लाग्छ? कमेन्टमा भन्नुस्।",
+      "master_start_sec": 11.756,
+      "master_end_sec": 18.451,
+      "duration_sec": 6.695,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

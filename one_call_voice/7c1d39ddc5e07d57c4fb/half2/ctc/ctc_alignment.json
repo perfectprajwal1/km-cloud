@@ -1,0 +1,85 @@
+{
+  "spoken_form_version": "numbers-english-unverified-v4",
+  "alignment_targets": [
+    {
+      "original": "विशेष अदालत ऐन २०५९ को दफा ७ को खण्ड (घ) अनुसार यो आदेश गरिएको हो।",
+      "spoken": "विशेष अदालत ऐन दुई हजार उनसट्ठी को दफा सात को खण्ड (घ) अनुसार यो आदेश गरिएको हो।",
+      "mapping": [
+        {
+          "original": "२०५९",
+          "spoken": "दुई हजार उनसट्ठी",
+          "start": 15,
+          "end": 19,
+          "rule": "numbers-english-unverified-v4",
+          "note": ""
+        },
+        {
+          "original": "७",
+          "spoken": "सात",
+          "start": 27,
+          "end": 28,
+          "rule": "numbers-english-unverified-v4",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "original": "आदेश विशेष अदालत अध्यक्ष वासुदेव आचार्यको इजलासबाट भएको हो।",
+      "spoken": "आदेश विशेष अदालत अध्यक्ष वासुदेव आचार्यको इजलासबाट भएको हो।",
+      "mapping": []
+    },
+    {
+      "original": "अदालतको यो आदेशबारे तपाईंको बुझाइ के हो? कमेन्टमा भन्नुस्।",
+      "spoken": "अदालतको यो आदेशबारे तपाईंको बुझाइ के हो? कमेन्टमा भन्नुस्।",
+      "mapping": []
+    }
+  ],
+  "engine": "km-onnx-int8-1",
+  "model_revision": "d1dc1c34a3f2387d00d4bfe351e940cb7c06fb80",
+  "master_sha256": "89abaf232a767c6b6eb0c90a33d53e98c60f1faac447ed79787725b5eafdb04b",
+  "greedy": "विशेश अदालत अयन दुई हजार उनान्साट्ठीको दफा सातहरको खण्ड घ अनुसार यो आदेश गरिएको होआदेश विशेष अदालत अदक्ष बाशुदेभ आचारिएको इजलासबाट भएको हो ",
+  "present_indices": [
+    0,
+    1
+  ],
+  "missing_indices": [
+    2
+  ],
+  "transcript_char_match": 0.8898678414096917,
+  "scores": [
+    -1.1161856002670902,
+    -1.0306155187895456
+  ],
+  "cuts_sec": [
+    9.164166666666667
+  ],
+  "boundaries": [
+    {
+      "left_anchor": 7.244202242231639,
+      "right_anchor": 11.08643105579096,
+      "scores": [
+        -1.1161856002670902,
+        -1.0306155187895456
+      ],
+      "candidates": [
+        {
+          "cut": 9.164166666666667,
+          "valley_start": 7.344166666666667,
+          "valley_end": 10.984166666666667,
+          "quiet_sec": 3.64,
+          "rms": 5.195030835138923e-05,
+          "cost": -3.6399770003531073
+        }
+      ],
+      "selected": {
+        "cut": 9.164166666666667,
+        "valley_start": 7.344166666666667,
+        "valley_end": 10.984166666666667,
+        "quiet_sec": 3.64,
+        "rms": 5.195030835138923e-05,
+        "cost": -3.6399770003531073
+      }
+    }
+  ],
+  "gates": "provisional thresholds; card listening review still required"
+}

@@ -1,0 +1,70 @@
+{
+  "master_sha256": "bbb91169cbd662161a30496d86ede59831309830b8bcc868b3968f6486bf4101",
+  "cuts_sec": [
+    8.322625,
+    15.935458333333333,
+    22.472791666666666
+  ],
+  "cards": [
+    {
+      "card": 1,
+      "expected_text": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्।",
+      "master_start_sec": 0.0,
+      "master_end_sec": 8.323,
+      "duration_sec": 8.323,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 2,
+      "expected_text": "संसदीय समितिको बैठकमा उनले सरकारको प्रतिबद्धता भए मात्रै यो सम्भव हुने बताए।",
+      "master_start_sec": 8.323,
+      "master_end_sec": 15.935,
+      "duration_sec": 7.613,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 3,
+      "expected_text": "कानुनी अड्चन र विशेष ऐन नपाउँदा काममा ढिलाइ भएको उनको भनाइ छ।",
+      "master_start_sec": 15.935,
+      "master_end_sec": 22.473,
+      "duration_sec": 6.537,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    },
+    {
+      "card": 4,
+      "expected_text": "नेपाली सेनाले यो आयोजना आफैं माग नगरेको र व्यापारिक स्वार्थ नभएको उनले स्पष्ट पारे।",
+      "master_start_sec": 22.473,
+      "master_end_sec": 29.851,
+      "duration_sec": 7.378,
+      "script_adjacent_repeats": [],
+      "spoken_text_verified": false,
+      "spoken_repeat_check": "NOT VERIFIED. Listen for repeats, especially बैठकले. Waveform cannot reliably identify words.",
+      "soft_fallback": false,
+      "sample_preserving": true,
+      "boundary_in_silence": true,
+      "quality_notes": []
+    }
+  ],
+  "soft_fallback": false,
+  "sample_preserving": true,
+  "fallback_note": "",
+  "check_result": "Known line-to-audio cuts used; source samples preserved. Spoken word identity remains unverified."
+}

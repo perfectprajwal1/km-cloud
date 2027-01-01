@@ -263,8 +263,8 @@
       "ph": 100
      },
      "icons": {
-      "law": "<path pathLength=\"1\" d=\"M12 3v18M7 21h10M5 7h14\"/><path pathLength=\"1\" d=\"M5 7l-3 6a3 3 0 006 0z\"/><path pathLength=\"1\" d=\"M19 7l-3 6a3 3 0 006 0z\"/>",
-      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>",
+      "law": "<path pathLength=\"1\" d=\"M12 3v18M7 21h10M5 7h14\"/><path pathLength=\"1\" d=\"M5 7l-3 6a3 3 0 006 0z\"/><path pathLength=\"1\" d=\"M19 7l-3 6a3 3 0 006 0z\"/>"
      }
     }
    }
