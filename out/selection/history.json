@@ -1,79 +1,6 @@
 {
   "reels": [
     {
-      "content_hash": "e58f56b3fd2511f841618da46934f59d8908f2d69f73fe3b78e36d33c4461ca8",
-      "eligible": [
-        "main:engage",
-        "main:hook",
-        "main:points_plain",
-        "strip:evidence",
-        "strip:phrase",
-        "strip:place",
-        "strip:track"
-      ],
-      "id": "RV_20261021_fvq9fa",
-      "missed": {
-        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
-      },
-      "plan_hash": "f597dfa17e7f3fa9b5824018c3ff20667506f3c5221206613754dcb1eb6a1021",
-      "rendered_at": 1792582706.5617213,
-      "selected": [
-        "main:hook",
-        "strip:place",
-        "main:points_plain",
-        "strip:evidence",
-        "main:points_plain",
-        "strip:track",
-        "main:points_plain",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:place",
-        "main:points_plain",
-        "strip:evidence",
-        "main:engage"
-      ]
-    },
-    {
-      "content_hash": "5c61d884877fdc5cf1cd758c486ecb65007cdc87198c847a1a415618f3e0f55c",
-      "eligible": [
-        "main:bignum",
-        "main:engage",
-        "main:hook",
-        "main:points_plain",
-        "main:scale",
-        "strip:evidence",
-        "strip:phrase",
-        "strip:place",
-        "strip:stat",
-        "strip:units"
-      ],
-      "id": "RV_20261021_dkk3wi",
-      "missed": {
-        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
-        "main:scale": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher",
-        "strip:stat": "fit/repetition/rarity: another legal pair scored higher"
-      },
-      "plan_hash": "028fd4797336e6d283502447baaadaeadd7628bd3c89f9e6f1d66be2cf816771",
-      "rendered_at": 1792620472.0898037,
-      "selected": [
-        "main:hook",
-        "strip:place",
-        "main:points_plain",
-        "strip:evidence",
-        "main:bignum",
-        "strip:units",
-        "main:points_plain",
-        "strip:phrase",
-        "main:points_plain",
-        "strip:evidence",
-        "main:points_plain",
-        "strip:phrase",
-        "main:engage"
-      ]
-    },
-    {
       "content_hash": "002d294ceb109205e01a0b39366392dd967805965b60455b181d1cf48e823298",
       "eligible": [
         "main:bignum",
@@ -745,6 +672,76 @@
         "strip:phrase",
         "main:engage"
       ]
+    },
+    {
+      "content_hash": "c640c9ca0adcd29a5a28e850ecfc0e20f8a43ff2f4830502079c47930fe2e194",
+      "eligible": [
+        "main:bignum",
+        "main:engage",
+        "main:hook",
+        "main:points_plain",
+        "main:scale",
+        "strip:evidence",
+        "strip:phrase",
+        "strip:place",
+        "strip:stat"
+      ],
+      "id": "RV_20270101_a4c9e1",
+      "missed": {
+        "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
+        "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+      },
+      "plan_hash": "c9f2ab023a2441b0a2c187903bbec6d7e09d5bc9ee574aa479f3ad649c48b0ae",
+      "rendered_at": 1798800090.4719522,
+      "selected": [
+        "main:hook",
+        "strip:place",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:phrase",
+        "main:scale",
+        "strip:stat",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:phrase",
+        "main:engage"
+      ]
+    },
+    {
+      "content_hash": "e704eae0162a8390244bedcccbe471ce589fbf51c04dbade892881c9fea90ac2",
+      "eligible": [
+        "main:engage",
+        "main:hook",
+        "main:points_plain",
+        "strip:evidence",
+        "strip:phrase"
+      ],
+      "id": "RV_20270101_c1e5a3",
+      "missed": {
+        "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+        "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+      },
+      "plan_hash": "4f51aa760f7efd2b4ec52ebd9bbc1195664b577c94b5ae853da945e3996c97f4",
+      "rendered_at": 1798802940.2145238,
+      "selected": [
+        "main:hook",
+        "strip:phrase",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:phrase",
+        "main:points_plain",
+        "strip:evidence",
+        "main:points_plain",
+        "strip:phrase",
+        "main:engage"
+      ]
     }
   ],
   "seen": {
@@ -790,28 +787,30 @@
     "RV_20261230_cfb10a:244b0073777fd9f1d1a05de4c05ed11ef6d84f92dafce3a1e6ceb1d440fcd312": "9d3e63b72c7150008163de77e61322595160a64dd65946ef4c2fb86d1062fa44",
     "RV_20261231_c3f81a:8a9d8cc8fa180d24ef1951e465710fb39d384ac1e7067590ee417c4db032479e": "b075330a1e44a883833ad1e3d5c6ed7f2228646d62b87e79afb2fed7e159ce45",
     "RV_20261231_d7b2e4:49107ebaf6d7e8fb0bc25bc55d4bf98cc6e2c2d0c8de7817a8465a2fa9cfa8d3": "713a27f953985449056e270f88b21b99904815038e1c3c2c99d310a6c9dc0b84",
-    "RV_20261231_f2a9c7:d4281dc950a1c02af4f1c5cedf79f3f58e7f4ac2db030d250ce9073d1b633639": "f90afba8fb799be27ab49fe3e64d17640b5030a1b5826fb32797a667212c0e52"
+    "RV_20261231_f2a9c7:d4281dc950a1c02af4f1c5cedf79f3f58e7f4ac2db030d250ce9073d1b633639": "f90afba8fb799be27ab49fe3e64d17640b5030a1b5826fb32797a667212c0e52",
+    "RV_20270101_a4c9e1:c640c9ca0adcd29a5a28e850ecfc0e20f8a43ff2f4830502079c47930fe2e194": "c9f2ab023a2441b0a2c187903bbec6d7e09d5bc9ee574aa479f3ad649c48b0ae",
+    "RV_20270101_c1e5a3:e704eae0162a8390244bedcccbe471ce589fbf51c04dbade892881c9fea90ac2": "4f51aa760f7efd2b4ec52ebd9bbc1195664b577c94b5ae853da945e3996c97f4"
   },
   "used_total": {
     "main:bignum": 20,
     "main:date": 9,
-    "main:engage": 43,
-    "main:hook": 43,
+    "main:engage": 45,
+    "main:hook": 45,
     "main:next": 1,
     "main:place": 5,
-    "main:points_plain": 156,
-    "main:scale": 22,
+    "main:points_plain": 165,
+    "main:scale": 23,
     "main:versus": 1,
     "strip:calendar": 5,
     "strip:compare": 1,
-    "strip:evidence": 84,
+    "strip:evidence": 89,
     "strip:incident": 3,
     "strip:money": 1,
-    "strip:phrase": 68,
-    "strip:place": 30,
+    "strip:phrase": 73,
+    "strip:place": 31,
     "strip:quote": 3,
     "strip:schedule": 10,
-    "strip:stat": 26,
+    "strip:stat": 27,
     "strip:track": 2,
     "strip:units": 11,
     "strip:voiceprint": 2,
