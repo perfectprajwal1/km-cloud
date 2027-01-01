@@ -1,7 +1,6 @@
 {
-  "attempt_id": "f0c271c2-9623-49fa-b4de-91f5d771907d",
-  "body": "Reel RV_20270101_c1e5a3 - फास्ट ट्र्याक तीन वर्षभित्र सक्ने प्रधानसेनापतिको ग्यारेन्टी\nPosting deferred or reel incomplete. Check the saved run/state logs first.\nDetails: GitHub Actions summary and km-state artifact.",
-  "message_id": "",
-  "state": "failed",
+  "attempt_id": "4c025ac6-530e-4846-a925-0bbde00fb985",
+  "body": "Reel RV_20270101_c1e5a3 - फास्ट ट्र्याक तीन वर्षभित्र सक्ने प्रधानसेनापतिको ग्यारेन्टी\nDrive copy is ready.\nSubmission accepted (final delivery not checked): facebook, instagram, threads.\nNot submitted; safety/connection check needed: tiktok, youtube, linkedin.\nDetails: GitHub Actions summary and km-state artifact.",
+  "state": "claimed",
   "story_id": "RV_20270101_c1e5a3"
 }
