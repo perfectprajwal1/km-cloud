@@ -1,7 +1,6 @@
 {
-  "attempt_id": "6d0b257a-7f9b-4a2a-a6e8-6bbfd506d289",
+  "attempt_id": "8ea4e3ff-79fb-40a6-8673-447222fa91e5",
   "body": "Reel RV_20270101_b7d2f8 - विशेष अदालतले माधवकुमार नेपालसँग १ करोड धरौटी माग्यो\nPosting deferred or reel incomplete. Check the saved run/state logs first.\nDetails: GitHub Actions summary and km-state artifact.",
-  "message_id": "",
-  "state": "failed",
+  "state": "claimed",
   "story_id": "RV_20270101_b7d2f8"
 }
