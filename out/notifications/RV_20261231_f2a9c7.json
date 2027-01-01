@@ -1,6 +1,7 @@
 {
   "attempt_id": "664fc187-d34e-4b20-b1fa-d5d4f2998d2f",
   "body": "Reel RV_20261231_f2a9c7 - करार कर्मचारीले माघ १ गतेदेखि सञ्चय कोष र सामाजिक सुरक्षा सुविधा पाउने\nSkipped by design, not a failure (already accepted, or YouTube one-a-day): facebook, instagram, threads.\nNot submitted; safety/connection check needed: tiktok, youtube, linkedin.\nDetails: GitHub Actions summary and km-state artifact.",
-  "state": "claimed",
+  "message_id": "",
+  "state": "failed",
   "story_id": "RV_20261231_f2a9c7"
 }
