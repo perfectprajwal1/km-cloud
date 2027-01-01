@@ -1,0 +1,661 @@
+{
+ "id": "RV_20270101_c1e5a3",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "फास्ट ट्र्याक तीन वर्षमा सकिएला जस्तो लाग्छ?",
+ "pinned_comment": "फास्ट ट्र्याक तीन वर्षमा सकिएला जस्तो लाग्छ?",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "तीन वर्षभित्र सक्ने ग्यारेन्टी",
+   "sub": "",
+   "km_default": true,
+   "vo": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_c1e5a3_01_98f8c2.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "तीन",
+        "key": false,
+        "at": 0.217
+       },
+       {
+        "t": "वर्षभित्र",
+        "key": false,
+        "at": 0.252
+       },
+       {
+        "t": "सक्ने",
+        "key": false,
+        "at": 0.291
+       },
+       {
+        "t": "ग्यारेन्टी",
+        "key": true,
+        "at": 0.326
+       }
+      ],
+      "icon": "star",
+      "at": 0.217
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 98
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "सरकारको प्रतिबद्धता चाहियो",
+   "points": [
+    "संसदीय समितिको बैठकमा उनले सरकारको प्रतिबद्धता भए मात्रै यो"
+   ],
+   "km_default": true,
+   "vo": "संसदीय समितिको बैठकमा उनले सरकारको प्रतिबद्धता भए मात्रै यो सम्भव हुने बताए।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_c1e5a3_02_7c1528.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "संसदीय समितिको बैठकमा उनले सरकारको प्रतिबद्धता भए "
+       },
+       {
+        "t": "मात्रै",
+        "hl": true,
+        "at": 0.576
+       },
+       {
+        "t": " यो "
+       },
+       {
+        "t": "सम्भव हुने बताए",
+        "hl": true,
+        "at": 0.682
+       },
+       {
+        "t": "।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "कानुनी अड्चनले ढिलाइ",
+   "points": [
+    "कानुनी अड्चन र विशेष ऐन नपाउँदा काममा ढिलाइ भएको उनको भनाइ छ"
+   ],
+   "km_default": true,
+   "vo": "कानुनी अड्चन र विशेष ऐन नपाउँदा काममा ढिलाइ भएको उनको भनाइ छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_c1e5a3_03_385d88.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "कानुनी अड्चन",
+        "hl": true,
+        "at": 0.05
+       },
+       {
+        "t": " र विशेष ऐन नपाउँदा काममा "
+       },
+       {
+        "t": "ढिलाइ",
+        "hl": true,
+        "at": 0.548
+       },
+       {
+        "t": " भएको उनको भनाइ छ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "सेनाले मागेको होइन",
+   "points": [
+    "नेपाली सेनाले यो आयोजना आफैं माग नगरेको र व्यापारिक स्वार्थ"
+   ],
+   "km_default": true,
+   "vo": "नेपाली सेनाले यो आयोजना आफैं माग नगरेको र व्यापारिक स्वार्थ नभएको उनले स्पष्ट पारे।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_c1e5a3_04_c40f2e.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "सेनाले",
+        "key": true,
+        "at": 0.106
+       },
+       {
+        "t": "मागेको",
+        "key": false,
+        "at": 0.33
+       },
+       {
+        "t": "होइन",
+        "key": false,
+        "at": 0.6
+       }
+      ],
+      "icon": "star",
+      "at": 0.106
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "राष्ट्रिय गौरवको आयोजना",
+   "points": [
+    "राष्ट्रिय गौरवको यो आयोजना नेपाली सेनाको व्यवस्थापनमा"
+   ],
+   "km_default": true,
+   "vo": "राष्ट्रिय गौरवको यो आयोजना नेपाली सेनाको व्यवस्थापनमा बनिरहेको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_c1e5a3_05_43ef83.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "राष्ट्रिय गौरवको",
+        "hl": true,
+        "at": 0.05
+       },
+       {
+        "t": " यो "
+       },
+       {
+        "t": "आयोजना",
+        "hl": true,
+        "at": 0.296
+       },
+       {
+        "t": " नेपाली सेनाको व्यवस्थापनमा बनिरहेको छ।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "दशकभन्दा लामो निर्माण",
+   "points": [
+    "आयोजना दशकभन्दा लामो समयदेखि निर्माणाधीन छ"
+   ],
+   "km_default": true,
+   "vo": "आयोजना दशकभन्दा लामो समयदेखि निर्माणाधीन छ।",
+   "dark": true,
+   "voice_tone": "curious",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_c1e5a3_06_ecb786.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "दशकभन्दा",
+        "key": true,
+        "at": 0.148
+       },
+       {
+        "t": "लामो",
+        "key": false,
+        "at": 0.261
+       },
+       {
+        "t": "निर्माण",
+        "key": false,
+        "at": 0.424
+       }
+      ],
+      "icon": "star",
+      "at": 0.148
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "फास्ट ट्र्याक तीन वर्षमा सकिएला जस्तो लाग्छ?",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "फास्ट ट्र्याक तीन वर्षमा सकिएला जस्तो लाग्छ? कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "e704eae0162a8390244bedcccbe471ce589fbf51c04dbade892881c9fea90ac2",
+  "plan_hash": "4f51aa760f7efd2b4ec52ebd9bbc1195664b577c94b5ae853da945e3996c97f4",
+  "selected": [
+   "main:hook",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:engage",
+   "main:hook",
+   "main:points_plain",
+   "strip:evidence",
+   "strip:phrase"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "phrase",
+    "score": 161.518,
+    "reason": [
+     "converter default card",
+     "literal short statement, no inferred relationship"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "text",
+       "text": "तीन वर्षभित्र सक्ने ग्यारेन्टी",
+       "start": 30,
+       "end": 60
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 2,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 105.17,
+    "reason": [
+     "converter default card",
+     "literal narration with emphasis"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "t",
+       "text": "संसदीय समितिको बैठकमा उनले सरकारको प्रतिबद्धता भए",
+       "start": 0,
+       "end": 49
+      },
+      {
+       "field": "t",
+       "text": "मात्रै",
+       "start": 50,
+       "end": 56
+      },
+      {
+       "field": "t",
+       "text": "यो",
+       "start": 57,
+       "end": 59
+      },
+      {
+       "field": "t",
+       "text": "सम्भव हुने बताए",
+       "start": 60,
+       "end": 75
+      },
+      {
+       "field": "t",
+       "text": "।",
+       "start": 75,
+       "end": 76
+      }
+     ]
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 3,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 89.17,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition",
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 4,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.18,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 97.17,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 6,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.18,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 7,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:bignum": "source structure absent or extractor could not prove required meaning",
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:date": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "main:scale": "source structure absent or extractor could not prove required meaning",
+   "strip:stat": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:place": "source structure absent or extractor could not prove required meaning",
+   "strip:calendar": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:units": "source structure absent or extractor could not prove required meaning",
+   "strip:waffle": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:schedule": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "873a8ebb68c4e146b151d28f68cac0c498124fb83df3433ae9bc4242de550ab4"
+ }
+}

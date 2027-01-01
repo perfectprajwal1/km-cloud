@@ -1,0 +1,307 @@
+REVIEW ID: RV_20270101_b7d2f8
+TOPIC: विशेष अदालतले माधवकुमार नेपालसँग १ करोड धरौटी माग्यो
+MODEL: assistant_draft
+STORY ID: ST_e63bd93147
+DATE: 2027-01-01T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.ratopati.com/story/615508/on-what-basis-was-a-bail-of-rs-10-million-demanded-from-former-prime-minister-madhav-kumar-nepal
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ। रिजाल क्यानिङ एण्ड कम्पनीको हदबन्दी छुट जग्गा सट्टापट्टा प्रकरणको भ्रष्टाचार मुद्दामा बिहीबार यो आदेश भएको हो। अदालतले १ करोड नगद धरौटी वा सोही बराबरको बैंक जमानत मागेको छ। धरौटी वा जमानत बुझाउन नसके थुनुवा पुर्जी जारी गरी कारागार पठाउन आदेश दिइएको छ। विशेष अदालत ऐन २०५९ को दफा ७ को खण्ड (घ) अनुसार यो आदेश गरिएको हो। आदेश विशेष अदालत अध्यक्ष वासुदेव आचार्यको इजलासबाट भएको हो।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "१ करोड धरौटी"
+    },
+    "caption_text": "१ करोड धरौटी",
+    "big_hook_text": "१ करोड धरौटी",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "जग्गा सट्टापट्टा मुद्दा"
+    },
+    "caption_text": "जग्गा सट्टापट्टा मुद्दा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "नगद वा बैंक जमानत"
+    },
+    "caption_text": "नगद वा बैंक जमानत",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "नबुझाए थुनुवा पुर्जी"
+    },
+    "caption_text": "नबुझाए थुनुवा पुर्जी",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "दफा ७ (घ) अनुसार"
+    },
+    "caption_text": "दफा ७ (घ) अनुसार",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "अध्यक्ष आचार्यको इजलास"
+    },
+    "caption_text": "अध्यक्ष आचार्यको इजलास",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20270101_b7d2f8",
+  "story_id": "ST_e63bd93147",
+  "comment_prompt": "अदालतको यो आदेशबारे तपाईंको बुझाइ के हो?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Jan 1 against Ratopati and Lokantar: the Special Court ordered Rs 1 crore cash bail or an equal bank guarantee on Thursday in the Rijal Canning land-swap corruption case, ordered a detention warrant if it is not posted, and cited section 7(d) of the Special Court Act 2059, from a bench chaired by Basudev Acharya. Only the court order is reported; no allegation against him is stated as fact and the outcome of the case is not predicted. No invented detail. Approval column left blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+माधव नेपालसँग १ करोड धरौटीको आदेश
+
+--- PINNED COMMENT (Nepali question) ---
+अदालतको यो आदेशबारे तपाईंको बुझाइ के हो?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "१ करोड धरौटी"
+    }
+  },
+  {
+    "text": "रिजाल क्यानिङ एण्ड कम्पनीको हदबन्दी छुट जग्गा सट्टापट्टा प्रकरणको भ्रष्टाचार मुद्दामा बिहीबार यो आदेश भएको हो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "जग्गा सट्टापट्टा मुद्दा"
+    }
+  },
+  {
+    "text": "अदालतले १ करोड नगद धरौटी वा सोही बराबरको बैंक जमानत मागेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "नगद वा बैंक जमानत"
+    }
+  },
+  {
+    "text": "धरौटी वा जमानत बुझाउन नसके थुनुवा पुर्जी जारी गरी कारागार पठाउन आदेश दिइएको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "नबुझाए थुनुवा पुर्जी"
+    }
+  },
+  {
+    "text": "विशेष अदालत ऐन २०५९ को दफा ७ को खण्ड (घ) अनुसार यो आदेश गरिएको हो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "दफा ७ (घ) अनुसार"
+    }
+  },
+  {
+    "text": "आदेश विशेष अदालत अध्यक्ष वासुदेव आचार्यको इजलासबाट भएको हो।",
+    "voice": "curious",
+    "pose": "curious",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "अध्यक्ष आचार्यको इजलास"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: १ करोड धरौटी"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: जग्गा सट्टापट्टा मुद्दा"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: नगद वा बैंक जमानत"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: नबुझाए थुनुवा पुर्जी"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: दफा ७ (घ) अनुसार"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: अध्यक्ष आचार्यको इजलास"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "विशेष अदालतले माधवकुमार नेपालसँग १ करोड धरौटी माग्यो",
+  "youtube_description": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ। #NepalNews #MadhavKumarNepal #SpecialCourt #khabarminutenepal",
+  "youtube_tags": [
+    "माधवकुमार नेपाल",
+    "विशेष अदालत",
+    "धरौटी"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#MadhavKumarNepal",
+    "#SpecialCourt",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ। #NepalNews #MadhavKumarNepal #SpecialCourt #khabarminutenepal",
+  "instagram_caption": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ। #NepalNews #MadhavKumarNepal #SpecialCourt #khabarminutenepal",
+  "facebook_post": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ। #NepalNews #MadhavKumarNepal #SpecialCourt #khabarminutenepal",
+  "threads_post": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ। #NepalNews #MadhavKumarNepal #SpecialCourt #khabarminutenepal",
+  "linkedin_post": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ। #NepalNews #MadhavKumarNepal #SpecialCourt #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Ratopati: Dec 31, 2026. https://www.ratopati.com/story/615508/on-what-basis-was-a-bail-of-rs-10-million-demanded-from-former-prime-minister-madhav-kumar-nepal
+Lokantar: Dec 31, 2026. https://lokaantar.com/story/336731/2026/12/31/current-affairs/madhav-nepal-bail

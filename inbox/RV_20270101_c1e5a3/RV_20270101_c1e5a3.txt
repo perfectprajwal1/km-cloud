@@ -1,0 +1,307 @@
+REVIEW ID: RV_20270101_c1e5a3
+TOPIC: फास्ट ट्र्याक तीन वर्षभित्र सक्ने प्रधानसेनापतिको ग्यारेन्टी
+MODEL: assistant_draft
+STORY ID: ST_5371cfad05
+DATE: 2027-01-01T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://www.ratopati.com/story/615467/what-did-the-army-chief-say-in-the-state-affairs-committee-regarding-the-fast-track-full-text
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्। संसदीय समितिको बैठकमा उनले सरकारको प्रतिबद्धता भए मात्रै यो सम्भव हुने बताए। कानुनी अड्चन र विशेष ऐन नपाउँदा काममा ढिलाइ भएको उनको भनाइ छ। नेपाली सेनाले यो आयोजना आफैं माग नगरेको र व्यापारिक स्वार्थ नभएको उनले स्पष्ट पारे। राष्ट्रिय गौरवको यो आयोजना नेपाली सेनाको व्यवस्थापनमा बनिरहेको छ। आयोजना दशकभन्दा लामो समयदेखि निर्माणाधीन छ।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "तीन वर्षभित्र सक्ने ग्यारेन्टी"
+    },
+    "caption_text": "तीन वर्षभित्र सक्ने ग्यारेन्टी",
+    "big_hook_text": "तीन वर्षभित्र सक्ने ग्यारेन्टी",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सरकारको प्रतिबद्धता चाहियो"
+    },
+    "caption_text": "सरकारको प्रतिबद्धता चाहियो",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "कानुनी अड्चनले ढिलाइ"
+    },
+    "caption_text": "कानुनी अड्चनले ढिलाइ",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सेनाले मागेको होइन"
+    },
+    "caption_text": "सेनाले मागेको होइन",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "राष्ट्रिय गौरवको आयोजना"
+    },
+    "caption_text": "राष्ट्रिय गौरवको आयोजना",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "दशकभन्दा लामो निर्माण"
+    },
+    "caption_text": "दशकभन्दा लामो निर्माण",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20270101_c1e5a3",
+  "story_id": "ST_5371cfad05",
+  "comment_prompt": "फास्ट ट्र्याक तीन वर्षमा सकिएला जस्तो लाग्छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Jan 1 against Ratopati's full text of the committee remarks and Setopati's report of the same meeting: the army chief guaranteed completion within three years if the government commits, blamed legal hurdles and the absence of a special act for the delay, and said the army did not ask for the project and has no commercial interest. The explosives shortage reported by Setopati is left out because it rests on a single source. No invented detail. Approval column left blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+फास्ट ट्र्याक : तीन वर्षको ग्यारेन्टी
+
+--- PINNED COMMENT (Nepali question) ---
+फास्ट ट्र्याक तीन वर्षमा सकिएला जस्तो लाग्छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "तीन वर्षभित्र सक्ने ग्यारेन्टी"
+    }
+  },
+  {
+    "text": "संसदीय समितिको बैठकमा उनले सरकारको प्रतिबद्धता भए मात्रै यो सम्भव हुने बताए।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सरकारको प्रतिबद्धता चाहियो"
+    }
+  },
+  {
+    "text": "कानुनी अड्चन र विशेष ऐन नपाउँदा काममा ढिलाइ भएको उनको भनाइ छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "कानुनी अड्चनले ढिलाइ"
+    }
+  },
+  {
+    "text": "नेपाली सेनाले यो आयोजना आफैं माग नगरेको र व्यापारिक स्वार्थ नभएको उनले स्पष्ट पारे।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सेनाले मागेको होइन"
+    }
+  },
+  {
+    "text": "राष्ट्रिय गौरवको यो आयोजना नेपाली सेनाको व्यवस्थापनमा बनिरहेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "राष्ट्रिय गौरवको आयोजना"
+    }
+  },
+  {
+    "text": "आयोजना दशकभन्दा लामो समयदेखि निर्माणाधीन छ।",
+    "voice": "curious",
+    "pose": "curious",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "दशकभन्दा लामो निर्माण"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: तीन वर्षभित्र सक्ने ग्यारेन्टी"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: सरकारको प्रतिबद्धता चाहियो"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: कानुनी अड्चनले ढिलाइ"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: सेनाले मागेको होइन"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: राष्ट्रिय गौरवको आयोजना"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: दशकभन्दा लामो निर्माण"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "फास्ट ट्र्याक तीन वर्षभित्र सक्ने प्रधानसेनापतिको ग्यारेन्टी",
+  "youtube_description": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्। #NepalNews #FastTrack #NepalArmy #khabarminutenepal",
+  "youtube_tags": [
+    "फास्ट ट्र्याक",
+    "प्रधानसेनापति",
+    "संसदीय समिति"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#FastTrack",
+    "#NepalArmy",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्। #NepalNews #FastTrack #NepalArmy #khabarminutenepal",
+  "instagram_caption": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्। #NepalNews #FastTrack #NepalArmy #khabarminutenepal",
+  "facebook_post": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्। #NepalNews #FastTrack #NepalArmy #khabarminutenepal",
+  "threads_post": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्। #NepalNews #FastTrack #NepalArmy #khabarminutenepal",
+  "linkedin_post": "काठमाडौं–तराई–मधेस द्रुतमार्ग तीन वर्षभित्र सक्ने ग्यारेन्टी प्रधानसेनापति अशोकराज सिग्देलले दिएका छन्। #NepalNews #FastTrack #NepalArmy #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Ratopati: Dec 31, 2026. https://www.ratopati.com/story/615467/what-did-the-army-chief-say-in-the-state-affairs-committee-regarding-the-fast-track-full-text
+Setopati: Dec 31, 2026. https://en.setopati.com/political/167803

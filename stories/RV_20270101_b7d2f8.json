@@ -1,0 +1,631 @@
+{
+ "id": "RV_20270101_b7d2f8",
+ "sample": false,
+ "voice": "ne-NP-SagarNeural",
+ "rate": "+6%",
+ "pitch": "-2Hz",
+ "source_spoken": "",
+ "comment_prompt": "अदालतको यो आदेशबारे तपाईंको बुझाइ के हो?",
+ "pinned_comment": "अदालतको यो आदेशबारे तपाईंको बुझाइ के हो?",
+ "cards": [
+  {
+   "type": "hook",
+   "headline": "१ करोड धरौटी",
+   "sub": "",
+   "km_default": true,
+   "vo": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_b7d2f8_01_374b72.png",
+    "anim": {
+     "kind": "stat",
+     "stat": {
+      "prefix": "",
+      "num": 1.0,
+      "numText": "१",
+      "unit": "करोड रुपैयाँ",
+      "decimals": 0,
+      "comma": false,
+      "percent": null,
+      "label": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ",
+      "at": 0.328
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "num": 210,
+      "label": 44
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "जग्गा सट्टापट्टा मुद्दा",
+   "points": [
+    "रिजाल क्यानिङ एण्ड कम्पनीको हदबन्दी छुट जग्गा सट्टापट्टा"
+   ],
+   "km_default": true,
+   "vo": "रिजाल क्यानिङ एण्ड कम्पनीको हदबन्दी छुट जग्गा सट्टापट्टा प्रकरणको भ्रष्टाचार मुद्दामा बिहीबार यो आदेश भएको हो।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_b7d2f8_02_68b3cb.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "रिजाल क्यानिङ एण्ड कम्पनीको हदबन्दी छुट "
+       },
+       {
+        "t": "जग्गा सट्टापट्टा",
+        "hl": true,
+        "at": 0.341
+       },
+       {
+        "t": " प्रकरणको भ्रष्टाचार "
+       },
+       {
+        "t": "मुद्दामा",
+        "hl": true,
+        "at": 0.61
+       },
+       {
+        "t": " बिहीबार यो आदेश भएको हो।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "number": "१ करोड",
+   "headline": "अदालतले १ करोड नगद धरौटी वा सोही बराबरको बैंक जमानत मागेको छ",
+   "sub": "",
+   "type": "scale",
+   "vo": "अदालतले १ करोड नगद धरौटी वा सोही बराबरको बैंक जमानत मागेको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_b7d2f8_03_ea04c7.png",
+    "anim": {
+     "kind": "stat",
+     "stat": {
+      "prefix": "",
+      "num": 1.0,
+      "numText": "१",
+      "unit": "करोड",
+      "decimals": 0,
+      "comma": false,
+      "percent": null,
+      "label": "अदालतले १ करोड नगद धरौटी वा सोही बराबरको बैंक जमानत मागेको छ",
+      "at": 0.092
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "num": 210,
+      "label": 44
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "नबुझाए थुनुवा पुर्जी",
+   "points": [
+    "धरौटी वा जमानत बुझाउन नसके थुनुवा पुर्जी जारी गरी कारागार"
+   ],
+   "km_default": true,
+   "vo": "धरौटी वा जमानत बुझाउन नसके थुनुवा पुर्जी जारी गरी कारागार पठाउन आदेश दिइएको छ।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_b7d2f8_04_9b84da.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "नबुझाए",
+        "key": true,
+        "at": 0.06
+       },
+       {
+        "t": "थुनुवा",
+        "key": false,
+        "at": 0.247
+       },
+       {
+        "t": "पुर्जी",
+        "key": false,
+        "at": 0.295
+       }
+      ],
+      "icon": "star",
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "दफा ७ (घ) अनुसार",
+   "points": [
+    "विशेष अदालत ऐन २०५९ को दफा ७ को खण्ड (घ) अनुसार यो आदेश"
+   ],
+   "km_default": true,
+   "vo": "विशेष अदालत ऐन २०५९ को दफा ७ को खण्ड (घ) अनुसार यो आदेश गरिएको हो।",
+   "dark": true,
+   "voice_tone": "neutral_talking",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_b7d2f8_05_533f25.png",
+    "anim": {
+     "kind": "evidence",
+     "evidence": {
+      "parts": [
+       {
+        "t": "विशेष अदालत ऐन २०५९ को दफा ७ को खण्ड (घ) "
+       },
+       {
+        "t": "अनुसार",
+        "hl": true,
+        "at": 0.547
+       },
+       {
+        "t": " यो आदेश गरिएको हो।"
+       }
+      ],
+      "at": 0.06
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {},
+     "icons": {
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "points",
+   "title": "अध्यक्ष आचार्यको इजलास",
+   "points": [
+    "आदेश विशेष अदालत अध्यक्ष वासुदेव आचार्यको इजलासबाट भएको हो"
+   ],
+   "km_default": true,
+   "vo": "आदेश विशेष अदालत अध्यक्ष वासुदेव आचार्यको इजलासबाट भएको हो।",
+   "dark": true,
+   "voice_tone": "curious",
+   "strip": {
+    "kind": "graphic",
+    "label": "",
+    "src": "../public/strips/RV_20270101_b7d2f8_06_395891.png",
+    "anim": {
+     "kind": "phrase",
+     "phrase": {
+      "words": [
+       {
+        "t": "अध्यक्ष",
+        "key": false,
+        "at": 0.216
+       },
+       {
+        "t": "आचार्यको",
+        "key": true,
+        "at": 0.362
+       },
+       {
+        "t": "इजलास",
+        "key": false,
+        "at": 0.444
+       }
+      ],
+      "icon": "law",
+      "at": 0.216
+     },
+     "v": 3,
+     "dark": true,
+     "fit": {
+      "ph": 100
+     },
+     "icons": {
+      "law": "<path pathLength=\"1\" d=\"M12 3v18M7 21h10M5 7h14\"/><path pathLength=\"1\" d=\"M5 7l-3 6a3 3 0 006 0z\"/><path pathLength=\"1\" d=\"M19 7l-3 6a3 3 0 006 0z\"/>",
+      "star": "<path pathLength=\"1\" d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.2 6.5 20.2l1-6.2L3 9.6l6.2-.9z\"/>"
+     }
+    }
+   }
+  },
+  {
+   "type": "engage",
+   "dark": true,
+   "question": "अदालतको यो आदेशबारे तपाईंको बुझाइ के हो?",
+   "cta": "कमेन्टमा भन्नुस्",
+   "key": "",
+   "vo": "अदालतको यो आदेशबारे तपाईंको बुझाइ के हो? कमेन्टमा भन्नुस्।",
+   "voice_tone": "curious",
+   "sfx": {
+    "land": "Message.mp3",
+    "cta": "Click.mp3"
+   },
+   "strip": {
+    "kind": "none"
+   }
+  }
+ ],
+ "selection": {
+  "extractor_revision": "festival-time-venue-2+default-pool-1+decimal-1",
+  "version": "1.0",
+  "content_hash": "8873e8a160536a5e4c5be76a1fb0048ce640b96c49c2efaadbf6d68d7e457626",
+  "plan_hash": "871f501db0001be948ade1d06593609a01d59799c14523471b0abd03d52ad224",
+  "selected": [
+   "main:hook",
+   "strip:stat",
+   "main:points_plain",
+   "strip:evidence",
+   "main:scale",
+   "strip:stat",
+   "main:points_plain",
+   "strip:phrase",
+   "main:points_plain",
+   "strip:evidence",
+   "main:points_plain",
+   "strip:phrase",
+   "main:engage"
+  ],
+  "eligible": [
+   "main:bignum",
+   "main:engage",
+   "main:hook",
+   "main:points_plain",
+   "main:scale",
+   "strip:evidence",
+   "strip:phrase",
+   "strip:stat"
+  ],
+  "lines": [
+   {
+    "line": 1,
+    "selected_main": "hook",
+    "selected_strip": "stat",
+    "score": 184.041,
+    "reason": [
+     "converter default card",
+     "narrated quantity"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:hook",
+     "strip:evidence",
+     "strip:phrase",
+     "strip:stat"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": [
+      {
+       "field": "value",
+       "text": "१ करोड रुपैयाँ",
+       "start": 52,
+       "end": 66
+      },
+      {
+       "field": "label",
+       "text": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग १ करोड रुपैयाँ धरौटी मागेको छ",
+       "start": 0,
+       "end": 81
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 2,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 105.17,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 3,
+    "selected_main": "scale",
+    "selected_strip": "stat",
+    "score": 147.516,
+    "reason": [
+     "narrated quantity, non-counting",
+     "narrated quantity"
+    ],
+    "penalties": [
+     "duplicate emphasis"
+    ],
+    "eligible": [
+     "main:bignum",
+     "main:points_plain",
+     "main:scale",
+     "strip:evidence",
+     "strip:phrase",
+     "strip:stat"
+    ],
+    "evidence": {
+     "main": [
+      {
+       "field": "number",
+       "text": "१ करोड",
+       "start": 8,
+       "end": 14
+      },
+      {
+       "field": "headline",
+       "text": "अदालतले १ करोड नगद धरौटी वा सोही बराबरको बैंक जमानत मागेको छ",
+       "start": 0,
+       "end": 60
+      }
+     ],
+     "strip": [
+      {
+       "field": "value",
+       "text": "१ करोड",
+       "start": 8,
+       "end": 14
+      },
+      {
+       "field": "label",
+       "text": "अदालतले १ करोड नगद धरौटी वा सोही बराबरको बैंक जमानत मागेको छ",
+       "start": 0,
+       "end": 60
+      }
+     ]
+    },
+    "rejected": [],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "main:bignum": "fit/repetition/rarity: another legal pair scored higher",
+     "main:points_plain": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher",
+     "strip:phrase": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 4,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 105.18,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 5,
+    "selected_main": "points_plain",
+    "selected_strip": "evidence",
+    "score": 97.17,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {}
+   },
+   {
+    "line": 6,
+    "selected_main": "points_plain",
+    "selected_strip": "phrase",
+    "score": 97.18,
+    "reason": [
+     "converter default card",
+     "converter default strip"
+    ],
+    "penalties": [
+     "adjacent repetition"
+    ],
+    "eligible": [
+     "main:points_plain",
+     "strip:evidence",
+     "strip:phrase"
+    ],
+    "evidence": {
+     "main": [],
+     "strip": []
+    },
+    "rejected": [
+     {
+      "design": "main:points_plain",
+      "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+     }
+    ],
+    "extraction_signals": {
+     "clock_markers": false,
+     "named_period_markers": false,
+     "venue_markers": false,
+     "shared_role_markers": false
+    },
+    "missed_reasons": {
+     "strip:evidence": "fit/repetition/rarity: another legal pair scored higher"
+    }
+   },
+   {
+    "line": 7,
+    "selected_main": "engage",
+    "selected_strip": "none",
+    "reason": "original engagement wording preserved",
+    "eligible": [
+     "main:engage"
+    ],
+    "evidence": []
+   }
+  ],
+  "extractor_failures": [
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   },
+   {
+    "design": "main:points_plain",
+    "reason": "extractor limitation or no supported structure: inspect extraction_signals; no rich main candidate selected"
+   }
+  ],
+  "status": "planned",
+  "not_eligible": {
+   "main:versus": "source structure absent or extractor could not prove required meaning",
+   "main:date": "source structure absent or extractor could not prove required meaning",
+   "main:group": "source structure absent or extractor could not prove required meaning",
+   "main:place": "source structure absent or extractor could not prove required meaning",
+   "main:quote": "source structure absent or extractor could not prove required meaning",
+   "main:points": "source structure absent or extractor could not prove required meaning",
+   "main:change": "source structure absent or extractor could not prove required meaning",
+   "main:next": "source structure absent or extractor could not prove required meaning",
+   "strip:concept": "source structure absent or extractor could not prove required meaning",
+   "strip:place": "source structure absent or extractor could not prove required meaning",
+   "strip:calendar": "source structure absent or extractor could not prove required meaning",
+   "strip:track": "source structure absent or extractor could not prove required meaning",
+   "strip:units": "source structure absent or extractor could not prove required meaning",
+   "strip:waffle": "source structure absent or extractor could not prove required meaning",
+   "strip:chain": "source structure absent or extractor could not prove required meaning",
+   "strip:who": "source structure absent or extractor could not prove required meaning",
+   "strip:voiceprint": "source structure absent or extractor could not prove required meaning",
+   "strip:compare": "source structure absent or extractor could not prove required meaning",
+   "strip:roster": "source structure absent or extractor could not prove required meaning",
+   "strip:schedule": "source structure absent or extractor could not prove required meaning",
+   "strip:rule": "source structure absent or extractor could not prove required meaning",
+   "strip:result": "source structure absent or extractor could not prove required meaning",
+   "strip:money": "source structure absent or extractor could not prove required meaning",
+   "strip:contrast": "source structure absent or extractor could not prove required meaning",
+   "strip:movement": "source structure absent or extractor could not prove required meaning",
+   "strip:lawstage": "source structure absent or extractor could not prove required meaning",
+   "strip:verdict": "source structure absent or extractor could not prove required meaning",
+   "strip:hook": "source structure absent or extractor could not prove required meaning",
+   "strip:quote": "source structure absent or extractor could not prove required meaning",
+   "strip:incident": "source structure absent or extractor could not prove required meaning"
+  },
+  "render_seal": "f3810c938601f8b4b31514ae6cc07da3c7a82e4ff1d57a2580f6a815a341e07b"
+ }
+}

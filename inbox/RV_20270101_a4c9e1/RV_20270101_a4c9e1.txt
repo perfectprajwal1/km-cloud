@@ -1,0 +1,307 @@
+REVIEW ID: RV_20270101_a4c9e1
+TOPIC: हिमपातपछि सेताम्मे मुक्तिनाथ, अफसिजनमै पर्यटक बढ्ने आशा
+MODEL: assistant_draft
+STORY ID: ST_56f2c03caa
+DATE: 2027-01-01T07:30:00.000000+05:45
+RISK: NORMAL
+CATEGORY: news
+SOURCE: https://nepallive.com/story/355731
+ARTICLE GROUNDING: MANUAL SOURCE CROSS-CHECK
+FACT CHECK: MANUAL SOURCE CHECK ONLY; N8N NOT RUN
+
+--- SCRIPT ---
+भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ। मुक्तिनाथ मन्दिर परिसर, पुराङ र रानीपौवा बजार हिउँले ढाकिएका छन्। यस मौसममा मुक्तिनाथ क्षेत्रमा यो दोस्रो हिमपात हो। हिमपातसँगै तापक्रम माइनस १२ डिग्री सेल्सियसभन्दा तल झरेको छ। सवारीसाधन चिप्लिने जोखिमका कारण खिङ्गा क्षेत्रमा यात्रु रोकिएका छन्। अफसिजनमै पर्यटक बढ्ने आशा पर्यटन व्यवसायीले गरेका छन्।
+
+--- VISUAL WORKBOOK / SHOTS ---
+[
+  {
+    "line_id": 1,
+    "beat": "hook",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "हिमपातले सेताम्मे मुक्तिनाथ"
+    },
+    "caption_text": "हिमपातले सेताम्मे मुक्तिनाथ",
+    "big_hook_text": "हिमपातले सेताम्मे मुक्तिनाथ",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": true,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 2,
+    "beat": "context",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "पुराङ र रानीपौवा पनि"
+    },
+    "caption_text": "पुराङ र रानीपौवा पनि",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 3,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "सिजनको दोस्रो हिमपात"
+    },
+    "caption_text": "सिजनको दोस्रो हिमपात",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 4,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "तापक्रम माइनस १२"
+    },
+    "caption_text": "तापक्रम माइनस १२",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 5,
+    "beat": "detail",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "खिङ्गामा यात्रु रोकिए"
+    },
+    "caption_text": "खिङ्गामा यात्रु रोकिए",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  },
+  {
+    "line_id": 6,
+    "beat": "closing",
+    "visual": {
+      "type": "TEXT_PLATE",
+      "text": "पर्यटक बढ्ने आशा"
+    },
+    "caption_text": "पर्यटक बढ्ने आशा",
+    "big_hook_text": "",
+    "pip_mode": "off",
+    "source_evidence": "Cross-checked Jan 1, 2027 across the sources listed in FACT-CHECK SOURCES.",
+    "sfx": {
+      "bed": "none",
+      "transition": "none",
+      "pops": [],
+      "hook_impact": false,
+      "serious_clock_motif": false
+    }
+  }
+]
+
+--- FULL WORKBOOK JSON ---
+{
+  "id": "RV_20270101_a4c9e1",
+  "story_id": "ST_56f2c03caa",
+  "comment_prompt": "यो हिउँमा मुक्तिनाथ जाने योजना तपाईंको छ?"
+}
+
+--- WARNINGS ---
+DRAFT FOR REVIEW ONLY. Cross-checked Jan 1 against Nepal Live and Gorkhapatra: heavy snowfall since Monday blanketed the Muktinath temple area, Purang and Ranipauwa, the temperature fell below minus 12 Celsius, vehicles were stopped at Khinga for safety, and businesses hope for off-season visitors. Nepal Live counts this as the season's second snowfall; no other detail is used. No invented detail. Approval column left blank. N8N NOT RUN; no Gemini calls.
+
+--- ALTERNATE HOOK ---
+मुक्तिनाथमा हिउँ, तापक्रम माइनस १२
+
+--- PINNED COMMENT (Nepali question) ---
+यो हिउँमा मुक्तिनाथ जाने योजना तपाईंको छ?
+
+--- TAGGED LINES (text/voice/pose/broll, JSON) ---
+[
+  {
+    "text": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 1,
+      "beat": "hook",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "हिमपातले सेताम्मे मुक्तिनाथ"
+    }
+  },
+  {
+    "text": "मुक्तिनाथ मन्दिर परिसर, पुराङ र रानीपौवा बजार हिउँले ढाकिएका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 2,
+      "beat": "context",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "पुराङ र रानीपौवा पनि"
+    }
+  },
+  {
+    "text": "यस मौसममा मुक्तिनाथ क्षेत्रमा यो दोस्रो हिमपात हो।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 3,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "सिजनको दोस्रो हिमपात"
+    }
+  },
+  {
+    "text": "हिमपातसँगै तापक्रम माइनस १२ डिग्री सेल्सियसभन्दा तल झरेको छ।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 4,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "तापक्रम माइनस १२"
+    }
+  },
+  {
+    "text": "सवारीसाधन चिप्लिने जोखिमका कारण खिङ्गा क्षेत्रमा यात्रु रोकिएका छन्।",
+    "voice": "neutral_talking",
+    "pose": "neutral_talking",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 5,
+      "beat": "detail",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "खिङ्गामा यात्रु रोकिए"
+    }
+  },
+  {
+    "text": "अफसिजनमै पर्यटक बढ्ने आशा पर्यटन व्यवसायीले गरेका छन्।",
+    "voice": "curious",
+    "pose": "curious",
+    "broll": "",
+    "broll_kind": "text_plate",
+    "broll_plan": {
+      "line_id": 6,
+      "beat": "closing",
+      "layer": "plate",
+      "visual_type": "TEXT_PLATE",
+      "asset_kind": "text_plate",
+      "quality": "story_fact",
+      "primary_query": "",
+      "motion_text": "पर्यटक बढ्ने आशा"
+    }
+  }
+]
+
+--- B-ROLL PLAN (per line) ---
+[
+  {
+    "line_id": 1,
+    "shot": "text plate: हिमपातले सेताम्मे मुक्तिनाथ"
+  },
+  {
+    "line_id": 2,
+    "shot": "text plate: पुराङ र रानीपौवा पनि"
+  },
+  {
+    "line_id": 3,
+    "shot": "text plate: सिजनको दोस्रो हिमपात"
+  },
+  {
+    "line_id": 4,
+    "shot": "text plate: तापक्रम माइनस १२"
+  },
+  {
+    "line_id": 5,
+    "shot": "text plate: खिङ्गामा यात्रु रोकिए"
+  },
+  {
+    "line_id": 6,
+    "shot": "text plate: पर्यटक बढ्ने आशा"
+  }
+]
+
+--- PLATFORM PACK (JSON) ---
+{
+  "youtube_title": "हिमपातपछि सेताम्मे मुक्तिनाथ, अफसिजनमै पर्यटक बढ्ने आशा",
+  "youtube_description": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ। #NepalNews #Muktinath #Mustang #khabarminutenepal",
+  "youtube_tags": [
+    "मुक्तिनाथ",
+    "हिमपात",
+    "मुस्ताङ"
+  ],
+  "hashtags": [
+    "#NepalNews",
+    "#Muktinath",
+    "#Mustang",
+    "#khabarminutenepal"
+  ],
+  "tiktok_caption": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ। #NepalNews #Muktinath #Mustang #khabarminutenepal",
+  "instagram_caption": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ। #NepalNews #Muktinath #Mustang #khabarminutenepal",
+  "facebook_post": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ। #NepalNews #Muktinath #Mustang #khabarminutenepal",
+  "threads_post": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ। #NepalNews #Muktinath #Mustang #khabarminutenepal",
+  "linkedin_post": "भारी हिमपातपछि मुस्ताङको मुक्तिनाथ क्षेत्र सेताम्मे बनेको छ। #NepalNews #Muktinath #Mustang #khabarminutenepal"
+}
+
+--- FACT-CHECK SOURCES ---
+Nepal Live: Jan 1, 2027. https://nepallive.com/story/355731
+Gorkhapatra: Dec 31, 2026. https://gorkhapatraonline.com/news/234466
